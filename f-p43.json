@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "events-replace",
+      "scope": "server",
+      "name": "Correct an event in place (events.replace, track with replace: true; POST /v1/events?replace=1, scope events:correct)",
+      "route": "POST /v1/events"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "events-replace": "replace: async ("
+      }
+    }
+  }
+}
