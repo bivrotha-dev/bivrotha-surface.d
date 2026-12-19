@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "transformation-ops",
+      "scope": "server",
+      "name": "Transformation failures, replay, stats, shadow runs, tests on recent events and the secrets an hmac op names",
+      "route": "GET /api/v1/transformations/{id}/failures, POST /api/v1/transformations/{id}/failures/replay, GET /api/v1/transformations/{id}/stats, GET /api/v1/transformations/{id}/versions/{version}/shadow, POST /api/v1/transformations/{id}/versions/{version}/shadow, DELETE /api/v1/transformations/{id}/versions/{version}/shadow, GET /api/v1/transformation-secrets, PUT /api/v1/transformation-secrets/{name}, DELETE /api/v1/transformation-secrets/{name}"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "transformation-ops": "replayFailures: (id: string, ids: string[])"
+      }
+    }
+  }
+}
