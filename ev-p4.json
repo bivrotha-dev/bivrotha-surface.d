@@ -1,0 +1,89 @@
+{
+  "features": [
+    {
+      "id": "event-id-from",
+      "name": "Deterministic event ids: eventIdFrom(namespace, ...parts), a UUIDv5 every SDK derives the same way",
+      "route": "POST /v1/events",
+      "scope": null
+    },
+    {
+      "id": "dedupe-key",
+      "name": "dedupeKey on send options: one fact, one event, whichever system reports it",
+      "route": "POST /v1/events",
+      "scope": null
+    },
+    {
+      "id": "receipt-replayed",
+      "name": "replayed and payloadMismatches on the result of a batch or import; payloadMatches, duplicateOf and firstReceivedAt on a duplicate receipt",
+      "route": "POST /v1/batch",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "event-id-from": "export function eventIdFrom(",
+        "dedupe-key": "dedupeKey?: string;"
+      }
+    },
+    "node": {
+      "symbols": {
+        "event-id-from": "export function eventIdFrom(",
+        "dedupe-key": "dedupeKey?: string;",
+        "receipt-replayed": "payloadMismatches: number;"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "event-id-from": "export function eventIdFrom(",
+        "dedupe-key": "dedupeKey?: string;"
+      }
+    },
+    "swift": { "symbols": { "event-id-from": "func eventIdFrom(" } },
+    "kotlin": { "symbols": { "event-id-from": "fun eventIdFrom(" } },
+    "flutter": { "symbols": { "event-id-from": "String eventIdFrom(" } },
+    "unity": { "symbols": { "event-id-from": "public static string EventIdFrom(" } },
+    "py": {
+      "symbols": {
+        "event-id-from": "def event_id_from(",
+        "receipt-replayed": "payload_mismatches"
+      }
+    },
+    "go": {
+      "symbols": {
+        "event-id-from": "func EventIDFrom(",
+        "receipt-replayed": "PayloadMismatches"
+      }
+    },
+    "ruby": {
+      "symbols": {
+        "event-id-from": "def event_id_from(",
+        "receipt-replayed": "payload_mismatches"
+      }
+    },
+    "php": {
+      "symbols": {
+        "event-id-from": "function eventIdFrom(",
+        "receipt-replayed": "payloadMismatches"
+      }
+    },
+    "java": {
+      "symbols": {
+        "event-id-from": "public static String eventIdFrom(",
+        "receipt-replayed": "payloadMismatches"
+      }
+    },
+    "dotnet": {
+      "symbols": {
+        "event-id-from": "public static string EventIdFrom(",
+        "receipt-replayed": "PayloadMismatches"
+      }
+    },
+    "rust": {
+      "symbols": {
+        "event-id-from": "pub fn event_id_from(",
+        "receipt-replayed": "payload_mismatches"
+      }
+    }
+  }
+}
