@@ -1,0 +1,39 @@
+{
+  "features": [
+    {
+      "id": "flush-timer",
+      "name": "Scheduled flush and backoff retry",
+      "route": null,
+      "scope": "client"
+    },
+    {
+      "id": "remote-rules",
+      "name": "Remote sampling, deny lists and redaction",
+      "route": "GET /v1/sdk-config",
+      "scope": "client"
+    },
+    {
+      "id": "typed-events",
+      "name": "Typed events (names and attributes checked at compile time)",
+      "route": null,
+      "scope": "client"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "flush-timer": "flushIntervalMs",
+        "remote-rules": "export function rejectReason(",
+        "typed-events": "export type TrackFn<E extends EventMap>"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "flush-timer": "flushIntervalMs",
+        "remote-rules": "export function rejectReason(",
+        "typed-events": "export type TrackArgs<E extends EventMap>",
+        "session": "$session_id"
+      }
+    }
+  }
+}
