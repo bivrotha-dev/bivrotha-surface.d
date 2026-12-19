@@ -1,0 +1,42 @@
+{
+  "features": [
+    {
+      "id": "preference-definitions",
+      "scope": "client",
+      "name": "Read the org's preference vocabulary with the visitor's preferences (labels, translations, group, order, field definitions)",
+      "route": "GET /v1/profiles/{subject}/preferences (include=definitions)"
+    },
+    {
+      "id": "price-bands",
+      "scope": "server",
+      "name": "Price band types for the price_band and price_bands preferences",
+      "route": null
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "preference-definitions": "definitions?: boolean;"
+      },
+      "since": {
+        "preference-definitions": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "preference-definitions": "definitions?: boolean;"
+      },
+      "since": {
+        "preference-definitions": "unreleased"
+      }
+    },
+    "node": {
+      "symbols": {
+        "price-bands": "export type CategoryPriceBand"
+      },
+      "since": {
+        "price-bands": "unreleased"
+      }
+    }
+  }
+}
