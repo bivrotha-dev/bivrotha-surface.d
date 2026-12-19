@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "rules-registry",
+      "name": "Rule and reason codes as data: what each means and what to do",
+      "route": "GET /v1/rules",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "rules-registry": "rules = ("
+      }
+    }
+  }
+}
