@@ -1,0 +1,27 @@
+{
+  "routes": {
+    "importStatus": "/v1/import/status"
+  },
+  "features": [
+    {
+      "id": "import-status",
+      "name": "Backlog of imported events: queued, oldest, processed in the last minute, estimated drain time",
+      "route": "GET /v1/import/status",
+      "scope": "server"
+    },
+    {
+      "id": "import-pacing",
+      "name": "importEvents waits for the import events bucket (RateLimit-Remaining) and resends a 429 chunk after Retry-After",
+      "route": "POST /v1/import",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "import-status": "async importStatus(",
+        "import-pacing": "#sendImportChunk("
+      }
+    }
+  }
+}
