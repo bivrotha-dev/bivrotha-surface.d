@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "app-attest",
+      "scope": "client",
+      "name": "App attestation for a property in write mode attested (challenge, platform proof, app token)",
+      "route": "POST /v1/app-tokens"
+    }
+  ],
+  "sdks": {
+    "react-native": {
+      "symbols": {
+        "app-attest": "export class AppTokens"
+      },
+      "since": {
+        "app-attest": "unreleased"
+      }
+    }
+  }
+}
