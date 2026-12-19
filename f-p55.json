@@ -1,0 +1,16 @@
+{
+  "features": [
+    {"id": "app-context", "scope": "client", "name": "Typed app context (context.surface, app, os, device, screen, network, campaign)", "route": "POST /v1/batch (context)"},
+    {"id": "session-id", "scope": "client", "name": "Session id sent as context.sessionId, rolled on the property's session timeout (sdk-config sessionTimeoutSeconds)", "route": "GET /v1/sdk-config"},
+    {"id": "context-passthrough", "scope": "server", "name": "A caller-given typed context and session id are passed through on events", "route": "POST /v1/events (context)"}
+  ],
+  "sdks": {
+    "js": {"symbols": {"app-context": "surface: opts.surface ?? \"web\"", "session-id": "cfg.sessionTimeoutSeconds"}},
+    "react-native": {"symbols": {"app-context": "function hostContext(", "session-id": "this.#cfg.sessionTimeoutSeconds"}},
+    "swift": {"symbols": {"app-context": "installSource", "session-id": "sessionTimeoutSeconds"}},
+    "kotlin": {"symbols": {"app-context": "installSource", "session-id": "sessionTimeoutSeconds"}},
+    "flutter": {"symbols": {"app-context": "installSource", "session-id": "sessionTimeoutSeconds"}},
+    "unity": {"symbols": {"app-context": "installSource", "session-id": "sessionTimeoutSeconds"}},
+    "node": {"symbols": {"context-passthrough": "function typedContext("}}
+  }
+}
