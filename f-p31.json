@@ -1,0 +1,65 @@
+{
+  "features": [
+    {
+      "id": "batch-sent-at",
+      "scope": "client",
+      "name": "Batch-level sentAt, stamped when the batch is sent",
+      "route": "POST /v1/batch"
+    },
+    {
+      "id": "worker-entry",
+      "scope": "client",
+      "name": "Service-worker entry (no DOM)",
+      "route": null
+    },
+    {
+      "id": "route-template-screens",
+      "scope": "client",
+      "name": "Route-template screens for file-based routers",
+      "route": null
+    },
+    {
+      "id": "feature-switches",
+      "scope": "client",
+      "name": "Remote feature switches (sdk-config features)",
+      "route": "GET /v1/sdk-config"
+    },
+    {
+      "id": "initial-consent",
+      "scope": "client",
+      "name": "Start in the consent state the app already holds",
+      "route": null
+    },
+    {
+      "id": "expired-drop",
+      "scope": "client",
+      "name": "Drop queued events older than the edge accepts (droppedExpired)",
+      "route": null
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "batch-sent-at": "sentAt: new Date().toISOString()",
+        "worker-entry": "export function createWorkerClient(",
+        "expired-drop": "droppedExpired(): number;"
+      }
+    },
+    "react-native": {
+      "support": {
+        "expo": ">=50",
+        "reactNative": ">=0.73",
+        "architecture": "old and new (no native code)",
+        "runtime": "Expo Go and development builds",
+        "engines": "Hermes and JSC"
+      },
+      "symbols": {
+        "batch-sent-at": "body: JSON.stringify({ events, sentAt })",
+        "route-template-screens": "export function segmentScreenTracker(",
+        "feature-switches": "feature(name: string): boolean {",
+        "initial-consent": "personalization?: boolean;",
+        "expired-drop": "get droppedExpired(): number {"
+      }
+    }
+  }
+}
