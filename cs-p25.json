@@ -1,0 +1,50 @@
+{
+  "features": [
+    {
+      "id": "wrong-region-halt",
+      "scope": "client",
+      "name": "Halt on 421 wrong_region (status(), wrongRegion(), onError once, remembered for the session)",
+      "route": "POST /v1/batch"
+    },
+    {
+      "id": "wrong-region-error",
+      "scope": "server",
+      "name": "Typed non-retryable WrongRegionError (region, edgeRegion, endpoint); the client stops and fails later edge calls with it",
+      "route": "POST /v1/batch"
+    },
+    {
+      "id": "transfer-impact",
+      "scope": "server",
+      "name": "Transfer-impact summary (version, effective, markdown, url)",
+      "route": "GET /api/v1/legal/transfer-impact"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "wrong-region-halt": "wrongRegion(): WrongRegion | undefined;"
+      },
+      "since": {
+        "wrong-region-halt": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "wrong-region-halt": "wrongRegion(): WrongRegion | undefined {"
+      },
+      "since": {
+        "wrong-region-halt": "unreleased"
+      }
+    },
+    "node": {
+      "symbols": {
+        "wrong-region-error": "export class WrongRegionError",
+        "transfer-impact": "getLegalTransferImpact: [\"GET\", \"/legal/transfer-impact\"]"
+      },
+      "since": {
+        "wrong-region-error": "unreleased",
+        "transfer-impact": "unreleased"
+      }
+    }
+  }
+}
