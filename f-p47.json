@@ -1,0 +1,16 @@
+{
+  "features": [
+    {"id": "size-conversions", "scope": "server", "name": "The size conversion table behind the size aspect type, per garment domain and scale (GET /aspects/size-conversions)", "route": "GET /api/v1/aspects/size-conversions"},
+    {"id": "aspect-size-values", "scope": "client", "name": "Typed size values: AspectSize ({system, value, scale?, width?, length?}) for size aspects", "route": null}
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {"size-conversions": "sizeConversions: (q: SizeConversionsQuery)"},
+      "since": {"size-conversions": "unreleased"}
+    },
+    "js": {
+      "symbols": {"aspect-size-values": "AspectSize"},
+      "since": {"aspect-size-values": "unreleased"}
+    }
+  }
+}
