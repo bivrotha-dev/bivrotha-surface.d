@@ -1,0 +1,24 @@
+{
+  "features": [
+    {
+      "id": "context-region",
+      "scope": "server",
+      "name": "Stated end-user location (country, subdivision) on events, reads and recommend, for the region's consent default",
+      "route": "POST /v1/events (context.country, context.subdivision), GET /v1/profiles/{subject}/features, GET /v1/segments/{id}/membership/{subject}, POST /v1/recommend"
+    },
+    {
+      "id": "gpc-stored",
+      "scope": "server",
+      "name": "The end user's Global Privacy Control signal sent on events (context.gpc) and stored with consent.set({gpc}); false clears it",
+      "route": "POST /v1/events (context.gpc), PUT /v1/consent/{subject}"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "context-region": "subdivision?: string;",
+        "gpc-stored": "gpc?: boolean;"
+      }
+    }
+  }
+}
