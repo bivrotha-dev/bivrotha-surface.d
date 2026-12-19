@@ -13,6 +13,12 @@
       "route": "POST /v1/handoff/issue"
     },
     {
+      "id": "surface",
+      "scope": "client",
+      "name": "Surface as a dimension: context.surface is any word of 1 to 32 characters (a-z, 0-9, _ and -), settable at init and per call, and sent on recommend requests",
+      "route": "POST /v1/batch, POST /v1/recommend"
+    },
+    {
       "id": "spatial-events",
       "scope": "client",
       "name": "Spatial events (space_entered, space_left, object_inspected, try_on) from a 3D or game client, with context.surface world",
@@ -25,6 +31,10 @@
         "handoff-first-party": {
           "symbol": "export function createFirstPartyHandoff(",
           "since": "unreleased"
+        },
+        "surface": {
+          "symbol": "to?.surface ? { surface: to.surface }",
+          "since": "unreleased"
         }
       }
     },
@@ -33,6 +43,10 @@
         "handoff-first-party-server": {
           "symbol": "readonly handoff = {",
           "since": "unreleased"
+        },
+        "surface": {
+          "symbol": "export type Surface = string;",
+          "since": "unreleased"
         }
       }
     },
@@ -40,6 +54,22 @@
       "symbols": {
         "handoff-first-party": {
           "symbol": "export function createFirstPartyHandoff(",
+          "since": "unreleased"
+        },
+        "surface": {
+          "symbol": "if (to?.surface) context.surface = to.surface;",
+          "since": "unreleased"
+        }
+      }
+    },
+    "unity": {
+      "symbols": {
+        "surface": {
+          "symbol": "string? surface = null",
+          "since": "unreleased"
+        },
+        "spatial-events": {
+          "symbol": "public Task SpaceEntered(",
           "since": "unreleased"
         }
       }
