@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "dry-run-outcome",
+      "name": "Dry run: what consent and identity would do with an event, nothing stored",
+      "route": "POST /v1/events?dryRun=1",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "dry-run-outcome": "dryRun: async ("
+      }
+    }
+  }
+}
