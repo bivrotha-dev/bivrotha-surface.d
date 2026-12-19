@@ -1,0 +1,43 @@
+{
+  "features": [
+    {
+      "id": "flag-purpose",
+      "name": "Operational flags (purpose necessary) served without personalization consent; exposures need analytics consent",
+      "route": "GET /v1/flags",
+      "scope": "client"
+    },
+    {
+      "id": "flag-bucket-id",
+      "name": "Stable bucket id: bucket_by first_seen_id keeps a variant across signup (bucketId, first seen id)",
+      "route": "GET /v1/flags",
+      "scope": "client"
+    },
+    {
+      "id": "flag-subject-lookup",
+      "name": "Audiences, stored traits, prediction scores and preferences of a subject for flag rules (resolve, lookup cache)",
+      "route": "GET /v1/flags",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "flag-purpose": "purpose?: \"personalization\" | \"necessary\";",
+        "flag-bucket-id": "bucket_id?: string | undefined;"
+      }
+    },
+    "node": {
+      "symbols": {
+        "flag-purpose": "purpose?: \"personalization\" | \"necessary\";",
+        "flag-bucket-id": "bucketId?: string | undefined;",
+        "flag-subject-lookup": "async resolve(user: FlagUser): Promise<FlagUser> {"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "flag-purpose": "purpose?: \"personalization\" | \"necessary\";",
+        "flag-bucket-id": "bucket_id?: string | undefined;"
+      }
+    }
+  }
+}
