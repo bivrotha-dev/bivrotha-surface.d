@@ -1,0 +1,12 @@
+{
+  "features": [
+    {"id": "identifier-kinds", "scope": "server", "name": "Org-defined identifier kinds on events (subject.identifiers {kind, value, verified})", "route": "POST /v1/events (subject.identifiers)"}
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "identifier-kinds": "verified?: boolean;"
+      }
+    }
+  }
+}
