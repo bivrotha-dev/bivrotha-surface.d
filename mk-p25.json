@@ -1,0 +1,21 @@
+{
+  "features": [
+    {
+      "id": "item-variant",
+      "name": "Variant of a catalog item for item experiments (local, no exposure)",
+      "route": "GET /v1/flags"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "item-variant": "export function variantForItem("
+      }
+    },
+    "node": {
+      "symbols": {
+        "item-variant": "export function variantForItem("
+      }
+    }
+  }
+}
