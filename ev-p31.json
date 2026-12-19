@@ -1,0 +1,33 @@
+{
+  "features": [
+    {
+      "id": "trait-operators",
+      "scope": "server",
+      "name": "Trait operators on traits and identify: setOnce, inc, append, remove, unset (applied once per event id)",
+      "route": "POST /v1/traits, POST /v1/identify"
+    },
+    {
+      "id": "trait-operators-client",
+      "scope": "client",
+      "name": "Trait operators on identify (and traits on mobile): setOnce, inc, append, remove, unset",
+      "route": "POST /v1/batch (identify, traits)"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "trait-operators": "setOnce?: Record<string, TraitScalar | TraitScalar[]>;"
+      }
+    },
+    "js": {
+      "symbols": {
+        "trait-operators-client": "setOnce?: Record<string, TraitScalar | TraitScalar[]>;"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "trait-operators-client": "setOnce?: Record<string, TraitScalar | TraitScalar[]>;"
+      }
+    }
+  }
+}
