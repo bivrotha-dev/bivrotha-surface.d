@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "event-seq",
+      "scope": "server",
+      "name": "Optional per-subject sequence number on an event (seq), which orders trait writes ahead of occurredAt",
+      "route": "POST /v1/events (envelope field seq)"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "event-seq": "seq?: number | string;"
+      }
+    }
+  }
+}
