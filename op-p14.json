@@ -1,0 +1,8 @@
+{
+  "features": [
+    {"id": "support", "scope": "server", "name": "Support: published channels and targets, report a problem with request context, list and read tickets", "route": "GET /api/v1/support, POST /api/v1/support/tickets, GET /api/v1/support/tickets, GET /api/v1/support/tickets/{id}"}
+  ],
+  "sdks": {
+    "node": {"symbols": {"support": "readonly support = {"}}
+  }
+}
