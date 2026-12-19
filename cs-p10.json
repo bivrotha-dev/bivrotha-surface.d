@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "erase-cap",
+      "scope": "server",
+      "name": "429 erase_rate_limited (the key's hourly erase cap) is surfaced at once with Retry-After, not retried",
+      "route": "POST /v1/consent/revoke, DELETE /v1/consent/{subject}"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "erase-cap": "erase_rate_limited"
+      }
+    }
+  }
+}
