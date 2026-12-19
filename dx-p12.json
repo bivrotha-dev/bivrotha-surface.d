@@ -1,0 +1,33 @@
+{
+  "features": [
+    {
+      "id": "typed-register",
+      "name": "Typed events and flags from one generated file (TypeScript `Register`)",
+      "route": null
+    },
+    {
+      "id": "validate-warn",
+      "name": "Development check of events against their schemas (warns, never blocks)",
+      "route": null
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "typed-register": "export interface Register {}",
+        "validate-warn": "validate?: \"warn\" | false;"
+      }
+    },
+    "node": {
+      "symbols": {
+        "typed-register": "export interface Register {}",
+        "validate-warn": "validate?: \"throw\" | \"warn\" | false;"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "typed-register": "export interface Register {}"
+      }
+    }
+  }
+}
