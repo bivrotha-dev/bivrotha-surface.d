@@ -1,0 +1,68 @@
+{
+  "features": [
+    {
+      "id": "traits-batch",
+      "scope": "server",
+      "name": "Traits for many subjects in one request: traitsBatch, 1000 rows per request",
+      "route": "POST /v1/traits/batch"
+    },
+    {
+      "id": "trait-scope",
+      "scope": "server",
+      "name": "Trait writes for one property only: scope property on traits and identify",
+      "route": "POST /v1/traits, POST /v1/identify"
+    },
+    {
+      "id": "trait-scope-client",
+      "scope": "client",
+      "name": "Trait writes for one property only: scope property on identify (and traits on mobile)",
+      "route": "POST /v1/batch (identify, traits)"
+    },
+    {
+      "id": "profile-property",
+      "scope": "server",
+      "name": "Profile read with each trait as one property holds it: property self or an id",
+      "route": "GET /v1/profiles/{subject}"
+    },
+    {
+      "id": "profile-property-client",
+      "scope": "client",
+      "name": "Profile read with each trait as this property holds it: property self",
+      "route": "GET /v1/profiles/{subject}"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "traits-batch": "async traitsBatch(",
+        "trait-scope": "scope?: TraitScope;",
+        "profile-property": "property?: string;"
+      },
+      "since": {
+        "traits-batch": "unreleased",
+        "trait-scope": "unreleased",
+        "profile-property": "unreleased"
+      }
+    },
+    "js": {
+      "symbols": {
+        "trait-scope-client": "scope?: TraitScope;",
+        "profile-property-client": "property?: string;"
+      },
+      "since": {
+        "trait-scope-client": "unreleased",
+        "profile-property-client": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "trait-scope-client": "scope?: TraitScope;",
+        "profile-property-client": "property?: string;"
+      },
+      "since": {
+        "trait-scope-client": "unreleased",
+        "profile-property-client": "unreleased"
+      }
+    }
+  }
+}
