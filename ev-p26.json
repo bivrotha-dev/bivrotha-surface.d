@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "url-strip",
+      "name": "Sensitive URL parameters removed from the page URL and referrer (remote config urlStripParams; browser only, the mobile SDKs send no query or fragment)",
+      "route": "GET /v1/sdk-config",
+      "scope": "client"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "url-strip": {
+          "symbol": "export function stripUrlParams(",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}
