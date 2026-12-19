@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "milestones",
+      "scope": "server",
+      "name": "Milestones: first-time events in stage order, and the milestone audience condition",
+      "route": "GET|PUT|DELETE /api/v1/milestones"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "milestones": "({ type: \"milestone\"; key: string } & AudienceCond)"
+      },
+      "since": {
+        "milestones": "unreleased"
+      }
+    }
+  }
+}
