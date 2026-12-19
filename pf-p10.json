@@ -1,0 +1,45 @@
+{
+  "features": [
+    {
+      "id": "event-context-role",
+      "scope": "client",
+      "name": "Role, forSelf, recipient and wearer on an event (context.role, context.forSelf, context.recipient, context.wearer; setRole)",
+      "route": "POST /v1/events"
+    },
+    {
+      "id": "wearers",
+      "scope": "client",
+      "name": "A person's wearers: named sub-profiles with their own sizes (list, set, remove)",
+      "route": "PUT /v1/profiles/{subject}/wearers/{wearerId}"
+    },
+    {
+      "id": "recommend-wearer",
+      "scope": "client",
+      "name": "Rank for one wearer (recommend wearer, answer wearer and wearerConfidence)",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "event-context-role": "setRole(role?: string): void;",
+        "wearers": "wearers: {",
+        "recommend-wearer": "wearer?: string;"
+      }
+    },
+    "node": {
+      "symbols": {
+        "event-context-role": "recipient?: Recipient;",
+        "wearers": "readonly wearers = {",
+        "recommend-wearer": "wearerConfidence?: number;"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "event-context-role": "setRole(role?: string): void {",
+        "wearers": "readonly wearers = {",
+        "recommend-wearer": "wearerConfidence?: number;"
+      }
+    }
+  }
+}
