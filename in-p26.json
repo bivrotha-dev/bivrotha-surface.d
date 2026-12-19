@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "warehouse-checks",
+      "scope": "server",
+      "name": "Warehouse connection test and model preview (steps with the missing grant; sample rows with the event each would become)",
+      "route": "POST /api/v1/warehouse/connections/{id}/test, POST /api/v1/warehouse/connections/test, POST /api/v1/warehouse/models/preview, GET /api/v1/warehouse/checks/{id}"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "warehouse-checks": "readonly warehouse = {"
+      }
+    }
+  }
+}
