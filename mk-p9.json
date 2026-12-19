@@ -1,0 +1,42 @@
+{
+  "features": [
+    {
+      "id": "recommend-scope",
+      "name": "Recommend scope.owner: stay inside one catalog owner, empty_scope",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "recommend-preferences",
+      "name": "Recommend preference rules (preferences: key -> mode, weight) and the keys that lifted an item",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "recommend-session",
+      "name": "Recommend session intent (brands, price range, avoid, anchors, persist)",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "recommend-scope": "scope?: { owner: string };",
+        "recommend-preferences": "preferences?: Record<string, RecommendPreferenceRule>;",
+        "recommend-session": "session?: RecommendSession;"
+      }
+    },
+    "node": {
+      "symbols": {
+        "recommend-scope": "scope?: { owner: string };",
+        "recommend-preferences": "preferences?: Record<string, RecommendPreferenceRule>;",
+        "recommend-session": "session?: RecommendSession;"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "recommend-scope": "scope?: { owner: string };",
+        "recommend-preferences": "preferences?: Record<string, RecommendPreferenceRule>;",
+        "recommend-session": "session?: RecommendSession;"
+      }
+    }
+  }
+}
