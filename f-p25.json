@@ -1,0 +1,19 @@
+{
+  "features": [
+    {
+      "id": "deprecation-warning",
+      "name": "One-time warning with a stable BV-DEP code for a deprecated symbol (sdk/deprecations.json)",
+      "route": null
+    },
+    {
+      "id": "deprecations-list",
+      "scope": "server",
+      "name": "List the deprecated routes, parameters, fields and event names the org still uses",
+      "route": "GET /api/v1/deprecations"
+    }
+  ],
+  "sdks": {
+    "js": {"symbols": {"deprecation-warning": "export function warnOnce("}},
+    "node": {"symbols": {"deprecation-warning": "export function warnOnce(", "deprecations-list": "readonly deprecations = {"}}
+  }
+}
