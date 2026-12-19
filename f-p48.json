@@ -1,0 +1,9 @@
+{
+  "features": [
+    {"id": "taxonomy-proposals", "scope": "server", "name": "Propose taxonomy nodes in batches (up to 500) and list their review state", "route": "POST/GET /api/v1/taxonomy/proposals"},
+    {"id": "mapping-match", "scope": "server", "name": "Value-matched mappings: match (equals, oneOf, prefix, contains), valueMap, bulk crosswalk and coverage", "route": "PUT /api/v1/mappings"}
+  ],
+  "sdks": {
+    "node": {"symbols": {"taxonomy-proposals": "propose: (nodes: ProposedNode[])", "mapping-match": "coverage: ("}}
+  }
+}
