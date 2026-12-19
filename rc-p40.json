@@ -1,0 +1,19 @@
+{
+  "features": [
+    {
+      "id": "recommend-device",
+      "name": "Recommend call states the device class (context.device) the answer log keeps",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "recommend-device": "context?: { country?: string; subdivision?: string; device?: string }"
+      },
+      "since": {
+        "recommend-device": "unreleased"
+      }
+    }
+  }
+}
