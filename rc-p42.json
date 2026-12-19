@@ -3,6 +3,6 @@
     {"id": "recommend-evaluate", "scope": "server", "name": "Offline evaluation of a recommendation slot configuration against the current one (evaluate, evaluation, evaluations, waitEvaluation)", "route": "POST /api/v1/recommend/evaluations, GET /api/v1/recommend/evaluations[/{id}]"}
   ],
   "sdks": {
-    "node": {"symbols": {"recommend-evaluate": "readonly recommend = {"}}
+    "node": {"symbols": {"recommend-evaluate": {"symbol": "readonly recommend = {", "since": "unreleased"}}}
   }
 }

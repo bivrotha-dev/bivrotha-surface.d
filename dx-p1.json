@@ -4,7 +4,7 @@
       "dir": "react",
       "label": "React",
       "name": "@bivrotha/react",
-      "install": "npm i @bivrotha/react",
+      "install": "npm i @bivrotha/sdk @bivrotha/react (install @bivrotha/sdk as a peer, see [one copy of the SDK](#one-copy-of-the-sdk))",
       "registryKind": "npm",
       "registryUrl": "https://registry.npmjs.org/@bivrotha%2Freact"
     },
@@ -12,7 +12,7 @@
       "dir": "next",
       "label": "Next.js",
       "name": "@bivrotha/next",
-      "install": "npm i @bivrotha/next",
+      "install": "npm i @bivrotha/sdk @bivrotha/react @bivrotha/next (install @bivrotha/sdk as a peer, see [one copy of the SDK](#one-copy-of-the-sdk))",
       "registryKind": "npm",
       "registryUrl": "https://registry.npmjs.org/@bivrotha%2Fnext"
     },
@@ -20,7 +20,7 @@
       "dir": "vue",
       "label": "Vue",
       "name": "@bivrotha/vue",
-      "install": "npm i @bivrotha/vue",
+      "install": "npm i @bivrotha/sdk @bivrotha/vue (install @bivrotha/sdk as a peer, see [one copy of the SDK](#one-copy-of-the-sdk))",
       "registryKind": "npm",
       "registryUrl": "https://registry.npmjs.org/@bivrotha%2Fvue"
     },
@@ -28,7 +28,7 @@
       "dir": "svelte",
       "label": "Svelte",
       "name": "@bivrotha/svelte",
-      "install": "npm i @bivrotha/svelte",
+      "install": "npm i @bivrotha/sdk @bivrotha/svelte (install @bivrotha/sdk as a peer, see [one copy of the SDK](#one-copy-of-the-sdk))",
       "registryKind": "npm",
       "registryUrl": "https://registry.npmjs.org/@bivrotha%2Fsvelte"
     },

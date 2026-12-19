@@ -9,6 +9,7 @@
   ],
   "sdks": {
     "node": {
+      "since": {"trait-value": "unreleased", "trait-null-removes": "unreleased", "trait-remove": "unreleased", "trait-history": "unreleased", "profile-panel": "unreleased", "profile-maturity": "unreleased"},
       "symbols": {
         "trait-value": "export function traitValue(",
         "trait-null-removes": "send null itself, not a wrapper",

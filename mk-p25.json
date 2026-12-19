@@ -8,11 +8,13 @@
   ],
   "sdks": {
     "js": {
+      "since": {"item-variant": "unreleased"},
       "symbols": {
         "item-variant": "export function variantForItem("
       }
     },
     "node": {
+      "since": {"item-variant": "unreleased"},
       "symbols": {
         "item-variant": "export function variantForItem("
       }

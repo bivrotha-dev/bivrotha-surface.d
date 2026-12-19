@@ -4,6 +4,7 @@
   ],
   "sdks": {
     "node": {
+      "since": {"identifier-kinds": "unreleased"},
       "symbols": {
         "identifier-kinds": "verified?: boolean;"
       }

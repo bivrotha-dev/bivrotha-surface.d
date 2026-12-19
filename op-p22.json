@@ -4,6 +4,6 @@
     {"id": "status-probes", "scope": "server", "name": "External prober windows and per-SLO monthly attainment history", "route": "GET /api/v1/status/probes, GET /api/v1/status/slos/{id}/history"}
   ],
   "sdks": {
-    "node": {"symbols": {"sla": "claimSla: (period: string)", "status-probes": "readonly status = {"}}
+    "node": {"symbols": {"sla": {"symbol": "claimSla: (period: string)", "since": "unreleased"}, "status-probes": {"symbol": "readonly status = {", "since": "unreleased"}}}
   }
 }

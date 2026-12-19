@@ -13,7 +13,7 @@
     }
   ],
   "sdks": {
-    "js": {"symbols": {"deprecation-warning": "export function warnOnce("}},
-    "node": {"symbols": {"deprecation-warning": "export function warnOnce(", "deprecations-list": "readonly deprecations = {"}}
+    "js": {"symbols": {"deprecation-warning": {"symbol": "export function warnOnce(", "since": "unreleased"}}},
+    "node": {"symbols": {"deprecation-warning": {"symbol": "export function warnOnce(", "since": "unreleased"}, "deprecations-list": {"symbol": "readonly deprecations = {", "since": "unreleased"}}}
   }
 }

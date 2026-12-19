@@ -13,8 +13,8 @@
     }
   ],
   "sdks": {
-    "js": { "symbols": { "region": "REGIONS[opts.region]" } },
-    "node": { "symbols": { "region": "REGIONS[o.region" } },
-    "react-native": { "symbols": { "region": "REGIONS[this.#o.region]" } }
+    "js": { "symbols": { "region": {"symbol": "REGIONS[opts.region]", "since": "unreleased"} } },
+    "node": { "symbols": { "region": {"symbol": "REGIONS[o.region", "since": "unreleased"} } },
+    "react-native": { "symbols": { "region": {"symbol": "REGIONS[this.#o.region]", "since": "unreleased"} } }
   }
 }

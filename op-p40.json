@@ -9,6 +9,7 @@
   ],
   "sdks": {
     "node": {
+      "since": {"property-readiness": "unreleased"},
       "symbols": {
         "property-readiness": "readiness: (id: string, o: { orgId?: string; fail?: boolean } = {})"
       }

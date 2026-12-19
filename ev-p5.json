@@ -13,26 +13,27 @@
     }
   ],
   "sdks": {
-    "js": { "symbols": { "batch-defaults": "toWireBatch" } },
-    "react-native": { "symbols": { "batch-defaults": "toWireBatch" } },
-    "node": { "symbols": { "wait-processed": "waitQuery", "batch-defaults": "BatchDefaults" } },
-    "swift": { "symbols": { "batch-defaults": "func toWireBatch(" } },
-    "kotlin": { "symbols": { "batch-defaults": "fun toWireBatch(" } },
-    "flutter": { "symbols": { "batch-defaults": "toWireBatch(" } },
-    "unity": { "symbols": { "batch-defaults": "ToWireBatch(" } },
-    "py": { "symbols": { "wait-processed": "timeout_ms", "batch-defaults": "defaults=None" } },
+    "js": { "symbols": { "batch-defaults": {"symbol": "toWireBatch", "since": "unreleased"} } },
+    "react-native": { "symbols": { "batch-defaults": {"symbol": "toWireBatch", "since": "unreleased"} } },
+    "node": { "symbols": { "wait-processed": {"symbol": "waitQuery", "since": "unreleased"}, "batch-defaults": {"symbol": "BatchDefaults", "since": "unreleased"} } },
+    "swift": { "symbols": { "batch-defaults": {"symbol": "func toWireBatch(", "since": "unreleased"} } },
+    "kotlin": { "symbols": { "batch-defaults": {"symbol": "fun toWireBatch(", "since": "unreleased"} } },
+    "flutter": { "symbols": { "batch-defaults": {"symbol": "toWireBatch(", "since": "unreleased"} } },
+    "unity": { "symbols": { "batch-defaults": {"symbol": "ToWireBatch(", "since": "unreleased"} } },
+    "py": { "symbols": { "wait-processed": {"symbol": "timeout_ms", "since": "unreleased"}, "batch-defaults": {"symbol": "defaults=None", "since": "unreleased"} } },
     "go": {
+      "since": {"wait-processed": "unreleased", "batch-defaults": "unreleased"},
       "symbols": {
         "wait-processed": "func WaitProcessed(",
         "batch-defaults": "type BatchDefaults struct"
       }
     },
-    "ruby": { "symbols": { "wait-processed": "timeout_ms:", "batch-defaults": "defaults: nil" } },
-    "php": { "symbols": { "wait-processed": "waitProcessed", "batch-defaults": "$defaults" } },
-    "java": { "symbols": { "wait-processed": "waitProcessed(", "batch-defaults": "BatchDefaults" } },
-    "dotnet": { "symbols": { "wait-processed": "WaitProcessed(", "batch-defaults": "BatchDefaults" } },
+    "ruby": { "symbols": { "wait-processed": {"symbol": "timeout_ms:", "since": "unreleased"}, "batch-defaults": {"symbol": "defaults: nil", "since": "unreleased"} } },
+    "php": { "symbols": { "wait-processed": {"symbol": "waitProcessed", "since": "unreleased"}, "batch-defaults": {"symbol": "$defaults", "since": "unreleased"} } },
+    "java": { "symbols": { "wait-processed": {"symbol": "waitProcessed(", "since": "unreleased"}, "batch-defaults": {"symbol": "BatchDefaults", "since": "unreleased"} } },
+    "dotnet": { "symbols": { "wait-processed": {"symbol": "WaitProcessed(", "since": "unreleased"}, "batch-defaults": {"symbol": "BatchDefaults", "since": "unreleased"} } },
     "rust": {
-      "symbols": { "wait-processed": "pub fn wait_processed(", "batch-defaults": "pub struct BatchDefaults" }
+      "symbols": { "wait-processed": {"symbol": "pub fn wait_processed(", "since": "unreleased"}, "batch-defaults": {"symbol": "pub struct BatchDefaults", "since": "unreleased"} }
     }
   }
 }

@@ -1,0 +1,12 @@
+{
+  "sdks": {
+    "rust": {
+      "symbols": {
+        "consent-get": {
+          "symbol": "pub fn consent(",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}

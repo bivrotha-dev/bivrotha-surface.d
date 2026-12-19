@@ -3,6 +3,6 @@
     {"id": "aspect-changes", "scope": "server", "name": "Aspect map version and change feed (what each release changed, what affects the org)", "route": "GET /api/v1/aspects/changes"}
   ],
   "sdks": {
-    "node": {"symbols": {"aspect-changes": "allChanges: (q: AspectChangesQuery"}}
+    "node": {"symbols": {"aspect-changes": {"symbol": "allChanges: (q: AspectChangesQuery", "since": "unreleased"}}}
   }
 }

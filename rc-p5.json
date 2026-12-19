@@ -8,16 +8,19 @@
   ],
   "sdks": {
     "js": {
+      "since": {"recommend-feedback": "unreleased"},
       "symbols": {
         "recommend-feedback": "viewedItemIds?: string[];"
       }
     },
     "node": {
+      "since": {"recommend-feedback": "unreleased"},
       "symbols": {
         "recommend-feedback": "viewedItemIds?: string[];"
       }
     },
     "react-native": {
+      "since": {"recommend-feedback": "unreleased"},
       "symbols": {
         "recommend-feedback": "viewedItemIds?: string[];"
       }

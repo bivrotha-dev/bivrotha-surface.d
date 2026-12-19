@@ -5,12 +5,12 @@
     {"id": "context-passthrough", "scope": "server", "name": "A caller-given typed context and session id are passed through on events", "route": "POST /v1/events (context)"}
   ],
   "sdks": {
-    "js": {"symbols": {"app-context": "surface: opts.surface ?? \"web\"", "session-id": "cfg.sessionTimeoutSeconds"}},
-    "react-native": {"symbols": {"app-context": "function hostContext(", "session-id": "this.#cfg.sessionTimeoutSeconds"}},
-    "swift": {"symbols": {"app-context": "installSource", "session-id": "sessionTimeoutSeconds"}},
-    "kotlin": {"symbols": {"app-context": "installSource", "session-id": "sessionTimeoutSeconds"}},
-    "flutter": {"symbols": {"app-context": "installSource", "session-id": "sessionTimeoutSeconds"}},
-    "unity": {"symbols": {"app-context": "installSource", "session-id": "sessionTimeoutSeconds"}},
-    "node": {"symbols": {"context-passthrough": "function typedContext("}}
+    "js": {"symbols": {"app-context": {"symbol": "surface: opts.surface ?? \"web\"", "since": "unreleased"}, "session-id": {"symbol": "cfg.sessionTimeoutSeconds", "since": "unreleased"}}},
+    "react-native": {"symbols": {"app-context": {"symbol": "function hostContext(", "since": "unreleased"}, "session-id": {"symbol": "this.#cfg.sessionTimeoutSeconds", "since": "unreleased"}}},
+    "swift": {"symbols": {"app-context": {"symbol": "installSource", "since": "unreleased"}, "session-id": {"symbol": "sessionTimeoutSeconds", "since": "unreleased"}}},
+    "kotlin": {"symbols": {"app-context": {"symbol": "installSource", "since": "unreleased"}, "session-id": {"symbol": "sessionTimeoutSeconds", "since": "unreleased"}}},
+    "flutter": {"symbols": {"app-context": {"symbol": "installSource", "since": "unreleased"}, "session-id": {"symbol": "sessionTimeoutSeconds", "since": "unreleased"}}},
+    "unity": {"symbols": {"app-context": {"symbol": "installSource", "since": "unreleased"}, "session-id": {"symbol": "sessionTimeoutSeconds", "since": "unreleased"}}},
+    "node": {"symbols": {"context-passthrough": {"symbol": "function typedContext(", "since": "unreleased"}}}
   }
 }

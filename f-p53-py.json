@@ -1,0 +1,12 @@
+{
+  "sdks": {
+    "py": {
+      "symbols": {
+        "consent-get": {
+          "symbol": "def consent_get(",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}

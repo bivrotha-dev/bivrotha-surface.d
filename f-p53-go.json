@@ -1,0 +1,12 @@
+{
+  "sdks": {
+    "go": {
+      "symbols": {
+        "consent-get": {
+          "symbol": "func (c *Client) Consent(",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}

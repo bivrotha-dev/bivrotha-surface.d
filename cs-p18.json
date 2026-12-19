@@ -21,6 +21,7 @@
   ],
   "sdks": {
     "node": {
+      "since": {"dsr-export": "unreleased", "dsr-evidence": "unreleased", "dsr-bulk": "unreleased"},
       "symbols": {
         "dsr-export": "exportStream(",
         "dsr-evidence": "export function verifyDsrEvidence(",

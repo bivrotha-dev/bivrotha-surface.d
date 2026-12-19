@@ -5,6 +5,7 @@
   ],
   "sdks": {
     "node": {
+      "since": {"integration-verify": "unreleased", "catalog-maturity": "unreleased"},
       "symbols": {
         "integration-verify": "verifyIntegration(",
         "catalog-maturity": "export type Maturity = \"fixture\" | \"verified\" | \"ga\";"

@@ -6,9 +6,9 @@
   ],
   "sdks": {
     "node": {"symbols": {
-      "consent-signed-write": "sign?: ConsentSigner",
-      "consent-keys": "readonly consentKeys = {"
+      "consent-signed-write": {"symbol": "sign?: ConsentSigner", "since": "unreleased"},
+      "consent-keys": {"symbol": "readonly consentKeys = {", "since": "unreleased"}
     }},
-    "js": {"symbols": {"consent-category-map": "categoryMap?: Record<string, string[]>;"}}
+    "js": {"symbols": {"consent-category-map": {"symbol": "categoryMap?: Record<string, string[]>;", "since": "unreleased"}}}
   }
 }

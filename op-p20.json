@@ -9,6 +9,7 @@
   ],
   "sdks": {
     "node": {
+      "since": {"event-counts": "unreleased"},
       "symbols": {
         "event-counts": "counts: (opts: EventCountsOptions"
       }

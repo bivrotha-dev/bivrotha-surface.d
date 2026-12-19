@@ -21,12 +21,14 @@
   ],
   "sdks": {
     "js": {
+      "since": {"event-id-from": "unreleased", "dedupe-key": "unreleased"},
       "symbols": {
         "event-id-from": "export function eventIdFrom(",
         "dedupe-key": "dedupeKey?: string;"
       }
     },
     "node": {
+      "since": {"event-id-from": "unreleased", "dedupe-key": "unreleased", "receipt-replayed": "unreleased"},
       "symbols": {
         "event-id-from": "export function eventIdFrom(",
         "dedupe-key": "dedupeKey?: string;",
@@ -34,52 +36,60 @@
       }
     },
     "react-native": {
+      "since": {"event-id-from": "unreleased", "dedupe-key": "unreleased"},
       "symbols": {
         "event-id-from": "export function eventIdFrom(",
         "dedupe-key": "dedupeKey?: string;"
       }
     },
-    "swift": { "symbols": { "event-id-from": "func eventIdFrom(" } },
-    "kotlin": { "symbols": { "event-id-from": "fun eventIdFrom(" } },
-    "flutter": { "symbols": { "event-id-from": "String eventIdFrom(" } },
-    "unity": { "symbols": { "event-id-from": "public static string EventIdFrom(" } },
+    "swift": { "symbols": { "event-id-from": {"symbol": "func eventIdFrom(", "since": "unreleased"} } },
+    "kotlin": { "symbols": { "event-id-from": {"symbol": "fun eventIdFrom(", "since": "unreleased"} } },
+    "flutter": { "symbols": { "event-id-from": {"symbol": "String eventIdFrom(", "since": "unreleased"} } },
+    "unity": { "symbols": { "event-id-from": {"symbol": "public static string EventIdFrom(", "since": "unreleased"} } },
     "py": {
+      "since": {"event-id-from": "unreleased", "receipt-replayed": "unreleased"},
       "symbols": {
         "event-id-from": "def event_id_from(",
         "receipt-replayed": "payload_mismatches"
       }
     },
     "go": {
+      "since": {"event-id-from": "unreleased", "receipt-replayed": "unreleased"},
       "symbols": {
         "event-id-from": "func EventIDFrom(",
         "receipt-replayed": "PayloadMismatches"
       }
     },
     "ruby": {
+      "since": {"event-id-from": "unreleased", "receipt-replayed": "unreleased"},
       "symbols": {
         "event-id-from": "def event_id_from(",
         "receipt-replayed": "payload_mismatches"
       }
     },
     "php": {
+      "since": {"event-id-from": "unreleased", "receipt-replayed": "unreleased"},
       "symbols": {
         "event-id-from": "function eventIdFrom(",
         "receipt-replayed": "payloadMismatches"
       }
     },
     "java": {
+      "since": {"event-id-from": "unreleased", "receipt-replayed": "unreleased"},
       "symbols": {
         "event-id-from": "public static String eventIdFrom(",
         "receipt-replayed": "payloadMismatches"
       }
     },
     "dotnet": {
+      "since": {"event-id-from": "unreleased", "receipt-replayed": "unreleased"},
       "symbols": {
         "event-id-from": "public static string EventIdFrom(",
         "receipt-replayed": "PayloadMismatches"
       }
     },
     "rust": {
+      "since": {"event-id-from": "unreleased", "receipt-replayed": "unreleased"},
       "symbols": {
         "event-id-from": "pub fn event_id_from(",
         "receipt-replayed": "payload_mismatches"

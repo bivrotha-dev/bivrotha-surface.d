@@ -8,16 +8,19 @@
   ],
   "sdks": {
     "node": {
+      "since": {"event-group": "unreleased"},
       "symbols": {
         "event-group": "groupId?: string"
       }
     },
     "js": {
+      "since": {"event-group": "unreleased"},
       "symbols": {
         "event-group": "export interface TrackOptions"
       }
     },
     "react-native": {
+      "since": {"event-group": "unreleased"},
       "symbols": {
         "event-group": "groupId?: string"
       }

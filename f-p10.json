@@ -3,8 +3,8 @@
     {"id": "actor", "name": "Actor on events (who caused it: person, staff, system, automation, agent)", "route": "POST /v1/events or /v1/batch (actor)"}
   ],
   "sdks": {
-    "js": {"symbols": {"actor": "export interface Actor {"}},
-    "node": {"symbols": {"actor": "export interface Actor {"}},
-    "react-native": {"symbols": {"actor": "export interface Actor {"}}
+    "js": {"symbols": {"actor": {"symbol": "export interface Actor {", "since": "unreleased"}}},
+    "node": {"symbols": {"actor": {"symbol": "export interface Actor {", "since": "unreleased"}}},
+    "react-native": {"symbols": {"actor": {"symbol": "export interface Actor {", "since": "unreleased"}}}
   }
 }

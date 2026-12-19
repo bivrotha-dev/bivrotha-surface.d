@@ -1,0 +1,5 @@
+{
+  "sdks": {
+    "dotnet": {"symbols": {"consent-get": {"symbol": "public Task<JsonElement> GetConsentAsync(string subject", "since": "unreleased"}}}
+  }
+}
