@@ -1,0 +1,35 @@
+{
+  "features": [
+    {
+      "id": "event-exclude-from",
+      "name": "Keep an event out of aggregates: the excludeFrom track option",
+      "route": "POST /v1/events",
+      "scope": "server"
+    },
+    {
+      "id": "event-exclude-from-browser",
+      "name": "The excludeFrom track option in the browser SDK",
+      "route": "POST /v1/batch",
+      "scope": "client"
+    },
+    {
+      "id": "event-exclude",
+      "name": "Keep a stored event out of aggregates after the fact (events.exclude)",
+      "route": "PATCH /v1/events/{id}",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "event-exclude-from": "excludeFrom?: ExcludeFrom[];",
+        "event-exclude": "exclude: (eventId: string, excludeFrom: ExcludeFrom[])"
+      }
+    },
+    "js": {
+      "symbols": {
+        "event-exclude-from-browser": "export interface TrackOptions"
+      }
+    }
+  }
+}
