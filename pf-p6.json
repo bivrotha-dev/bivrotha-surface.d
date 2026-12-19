@@ -1,0 +1,31 @@
+{
+  "features": [
+    {
+      "id": "profile-conditional",
+      "name": "Conditional profile reads (If-None-Match with the document etag; a 304 returns the kept document and costs no lookup)",
+      "route": "GET /v1/profiles/{subject}",
+      "scope": "server"
+    },
+    {
+      "id": "profile-after-event",
+      "name": "Read your own write (afterEvent, waitMs on the profile document)",
+      "route": "GET /v1/profiles/{subject}",
+      "scope": "server"
+    },
+    {
+      "id": "profile-batch-chunking",
+      "name": "Batch lookup of any number of subjects, chunked 1,000 (cheap sections) or 100 (25 with explain)",
+      "route": "POST /v1/profiles/lookup",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "profile-conditional": "readonly #docs = new Map<string, { etag: string; doc: Profile }>();",
+        "profile-after-event": "afterEvent?: string;",
+        "profile-batch-chunking": "async profiles(subjects: string[], opts: ProfileOptions = {})"
+      }
+    }
+  }
+}
