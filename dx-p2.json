@@ -1,0 +1,20 @@
+{
+  "regions": {
+    "us": "https://edge.bivrotha.com",
+    "eu": "https://edge-eu.bivrotha.com",
+    "uk": "https://edge-uk.bivrotha.com",
+    "apac": "https://edge-apac.bivrotha.com"
+  },
+  "features": [
+    {
+      "id": "region",
+      "name": "Region option (base URL from the generated REGIONS table; an explicit base URL wins)",
+      "route": null
+    }
+  ],
+  "sdks": {
+    "js": { "symbols": { "region": "REGIONS[opts.region]" } },
+    "node": { "symbols": { "region": "REGIONS[o.region" } },
+    "react-native": { "symbols": { "region": "REGIONS[this.#o.region]" } }
+  }
+}
