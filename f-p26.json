@@ -1,0 +1,15 @@
+{
+  "features": [
+    {
+      "id": "api-version",
+      "scope": "server",
+      "name": "apiVersion option: sends the API-Version header (a contract date) on every call; it asserts a minimum and never selects behaviour",
+      "route": null
+    }
+  ],
+  "sdks": {
+    "node": { "symbols": { "api-version": "apiVersion?: string;" } },
+    "py": { "symbols": { "api-version": "api_version: str | None = None" } },
+    "go": { "symbols": { "api-version": "APIVersion string" } }
+  }
+}
