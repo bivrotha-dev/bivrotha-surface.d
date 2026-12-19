@@ -1,0 +1,31 @@
+{
+  "features": [
+    {
+      "id": "dsr-export",
+      "scope": "server",
+      "name": "Complete subject export behind a signed expiring link (link, streamed lines)",
+      "route": "POST /api/v1/dsr/{id}/export, GET /api/v1/dsr/{id}/export/download"
+    },
+    {
+      "id": "dsr-evidence",
+      "scope": "server",
+      "name": "Offline verification of signed DSR evidence (verifyDsrEvidence)",
+      "route": "GET /.well-known/bivrotha-evidence-keys.json"
+    },
+    {
+      "id": "dsr-bulk",
+      "scope": "server",
+      "name": "Bulk data-subject requests (submit, status with results, wait)",
+      "route": "POST /api/v1/dsr/bulk, GET /api/v1/dsr/bulk[/{jobId}]"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "dsr-export": "exportStream(",
+        "dsr-evidence": "export function verifyDsrEvidence(",
+        "dsr-bulk": "waitBulk:"
+      }
+    }
+  }
+}
