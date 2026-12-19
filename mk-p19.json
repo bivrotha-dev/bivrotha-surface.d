@@ -1,0 +1,26 @@
+{
+  "features": [
+    {
+      "id": "interactive",
+      "name": "Non-interactive events (a server sends interactive false: not the customer acting)",
+      "route": "POST /v1/events or /v1/batch (interactive)"
+    },
+    {
+      "id": "recommend-actor",
+      "name": "Actor on a recommend request (an agent caller gets no recently viewed)",
+      "route": "POST /v1/recommend (actor)"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "interactive": "interactive?: false;",
+        "recommend-actor": "export interface RecommendRequest {"
+      },
+      "since": {
+        "interactive": "unreleased",
+        "recommend-actor": "unreleased"
+      }
+    }
+  }
+}
