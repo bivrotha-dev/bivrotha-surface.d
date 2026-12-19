@@ -1,0 +1,26 @@
+{
+  "features": [
+    {
+      "id": "event-group",
+      "name": "Name the group (store, team, account) an event is about: groupId on track",
+      "route": "POST /v1/events"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "event-group": "groupId?: string"
+      }
+    },
+    "js": {
+      "symbols": {
+        "event-group": "export interface TrackOptions"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "event-group": "groupId?: string"
+      }
+    }
+  }
+}
