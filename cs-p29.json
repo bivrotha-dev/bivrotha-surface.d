@@ -1,0 +1,12 @@
+{
+  "routes": {
+    "profileContacts": "/v1/profiles/{subject}/contacts",
+    "profileContact": "/v1/profiles/{subject}/contacts/{id}"
+  },
+  "features": [
+    {"id": "contacts", "scope": "server", "name": "Contacts of a subject, masked (list, remove); identify replaces", "route": "GET /v1/profiles/{subject}/contacts, DELETE /v1/profiles/{subject}/contacts/{id}"}
+  ],
+  "sdks": {
+    "node": {"symbols": {"contacts": "readonly contacts = {"}}
+  }
+}
