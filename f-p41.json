@@ -1,0 +1,57 @@
+{
+  "features": [
+    {
+      "id": "push-registration",
+      "name": "Push token registration on the profile: setPushToken(token, provider, options) sends the reserved $push_token event (apns, fcm or a relay; options deviceId, platform, appId, subscribed)",
+      "route": "POST /v1/batch ($push_token)",
+      "scope": "client"
+    },
+    {
+      "id": "push-subscribed",
+      "name": "setPushSubscribed(bool) switches the registered token off or on",
+      "route": "POST /v1/batch ($push_token)",
+      "scope": "client"
+    },
+    {
+      "id": "push-opened",
+      "name": "trackPushOpened(payload) reports push_opened with the message, journey and step ids read from the notification data",
+      "route": "POST /v1/batch (push_opened)",
+      "scope": "client"
+    }
+  ],
+  "sdks": {
+    "react-native": {
+      "symbols": {
+        "push-registration": "export interface PushTokenOptions",
+        "push-subscribed": "export function setPushSubscribed(",
+        "push-opened": "export async function trackPushOpened("
+      },
+      "since": {
+        "push-registration": "unreleased",
+        "push-subscribed": "unreleased",
+        "push-opened": "unreleased"
+      }
+    },
+    "swift": {
+      "symbols": {
+        "push-registration": "func setPushToken(",
+        "push-subscribed": "func setPushSubscribed(",
+        "push-opened": "func trackPushOpened("
+      }
+    },
+    "kotlin": {
+      "symbols": {
+        "push-registration": "fun setPushToken(",
+        "push-subscribed": "fun setPushSubscribed(",
+        "push-opened": "fun trackPushOpened("
+      }
+    },
+    "flutter": {
+      "symbols": {
+        "push-registration": "Future<void> setPushToken(",
+        "push-subscribed": "Future<void> setPushSubscribed(",
+        "push-opened": "Future<bool> trackPushOpened("
+      }
+    }
+  }
+}
