@@ -1,0 +1,46 @@
+{
+  "features": [
+    {
+      "id": "flags-sync",
+      "name": "Flag read without waiting (flagSync): from the rule set in memory, else the fallback",
+      "route": null
+    },
+    {
+      "id": "flags-bootstrap",
+      "name": "Flags bootstrapped by the server: first read needs no request",
+      "route": null
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "flags-sync": { "symbol": "flagSync<K extends FlagKey>(", "since": "unreleased" },
+        "flags-bootstrap": { "symbol": "bootstrap?: {", "since": "unreleased" }
+      }
+    },
+    "node": {
+      "symbols": {
+        "flags-stream": { "symbol": "ROUTES.flagsStream", "since": "unreleased" },
+        "flags-sync": { "symbol": "flagSync<K extends FlagKey>(", "since": "unreleased" },
+        "flags-bootstrap": { "symbol": "async flagsDocument(", "since": "unreleased" }
+      }
+    },
+    "next": {
+      "symbols": {
+        "flags-bootstrap": { "symbol": "export async function serverBootstrap(", "since": "unreleased" }
+      }
+    },
+    "react": {
+      "symbols": {
+        "flags-sync": { "symbol": "export function useFlagValueResult", "since": "unreleased" },
+        "flags-bootstrap": { "symbol": "const bootVariants = (", "since": "unreleased" }
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "flags-sync": { "symbol": "flagSync<K extends FlagKey>(", "since": "unreleased" },
+        "flags-bootstrap": { "symbol": "bootstrap?: { flags?:", "since": "unreleased" }
+      }
+    }
+  }
+}
