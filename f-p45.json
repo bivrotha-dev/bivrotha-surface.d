@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "prediction-scores-lookup",
+      "scope": "server",
+      "name": "Bulk prediction scores: one model, up to 1,000 subjects, in request order (status, reason, band, percentile)",
+      "route": "POST /v1/predictions/scores/lookup"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "prediction-scores-lookup": "scores(name: string, subjects: string[])"
+      },
+      "since": {
+        "prediction-scores-lookup": "unreleased"
+      }
+    }
+  }
+}
