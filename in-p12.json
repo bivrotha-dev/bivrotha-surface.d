@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "destination-preview",
+      "scope": "server",
+      "name": "Preview the request a destination would send for a sample event, secrets masked, nothing sent",
+      "route": "POST /api/v1/destinations/{id}/preview"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "destination-preview": "preview: (id: string, event?: Json)"
+      }
+    }
+  }
+}
