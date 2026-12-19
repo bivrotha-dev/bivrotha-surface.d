@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "profile-change-settings",
+      "name": "Read and set the org's profile change thresholds (interest crossing, score move); a destination's crosses line is recorded on top",
+      "route": "GET/PUT /api/v1/profiles/change-settings",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "profile-change-settings": "readonly profileChangeSettings = {"
+      }
+    }
+  }
+}
