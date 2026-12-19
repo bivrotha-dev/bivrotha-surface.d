@@ -1,0 +1,41 @@
+{
+  "features": [
+    {
+      "id": "pref-entries",
+      "scope": "client",
+      "name": "List preference entries with their own weight, expiry and note; add and remove without sending the whole list (PATCH)",
+      "route": "PATCH /v1/profiles/{subject}/preferences"
+    },
+    {
+      "id": "pref-hide-items",
+      "scope": "client",
+      "name": "Hide items for a person (hidden_items): hide(), and read the hide list a page at a time",
+      "route": "GET /v1/profiles/{subject}/preferences/hidden-items"
+    },
+    {
+      "id": "pref-entries-server",
+      "scope": "server",
+      "name": "Server: add and remove list preference entries, and read a subject's hide list",
+      "route": "PATCH /v1/profiles/{subject}/preferences"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "pref-entries": { "symbol": "add: (", "since": "unreleased" },
+        "pref-hide-items": { "symbol": "async hiddenItems(", "since": "unreleased" }
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "pref-entries": { "symbol": "add: (", "since": "unreleased" },
+        "pref-hide-items": { "symbol": "hiddenItems: (", "since": "unreleased" }
+      }
+    },
+    "node": {
+      "symbols": {
+        "pref-entries-server": { "symbol": "hiddenItems: (", "since": "unreleased" }
+      }
+    }
+  }
+}
