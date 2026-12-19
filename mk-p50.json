@@ -1,0 +1,48 @@
+{
+  "features": [
+    {
+      "id": "handoff-first-party",
+      "scope": "client",
+      "name": "First-party handoff: a link between two properties of one organisation carries a token (bv_h) that joins the anonymous ids on arrival, when the person has agreed to personalization there",
+      "route": "POST /v1/handoff/issue, POST /v1/handoff/redeem"
+    },
+    {
+      "id": "handoff-first-party-server",
+      "scope": "server",
+      "name": "First-party handoff token for a link in an email or message: handoff.issue(subject, audienceProperty, ttlSeconds)",
+      "route": "POST /v1/handoff/issue"
+    },
+    {
+      "id": "spatial-events",
+      "scope": "client",
+      "name": "Spatial events (space_entered, space_left, object_inspected, try_on) from a 3D or game client, with context.surface world",
+      "route": "POST /v1/batch"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "handoff-first-party": {
+          "symbol": "export function createFirstPartyHandoff(",
+          "since": "unreleased"
+        }
+      }
+    },
+    "node": {
+      "symbols": {
+        "handoff-first-party-server": {
+          "symbol": "readonly handoff = {",
+          "since": "unreleased"
+        }
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "handoff-first-party": {
+          "symbol": "export function createFirstPartyHandoff(",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}
