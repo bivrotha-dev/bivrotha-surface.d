@@ -1,0 +1,24 @@
+{
+  "features": [
+    {
+      "id": "destination-stats",
+      "scope": "server",
+      "name": "Destination delivery statistics per day, with reason codes and queue lag",
+      "route": "GET /api/v1/destinations/{id}/stats"
+    },
+    {
+      "id": "destination-delivery",
+      "scope": "server",
+      "name": "One destination delivery with its attempts and captured bodies",
+      "route": "GET /api/v1/destinations/{id}/deliveries/{deliveryId}"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "destination-stats": "stats: (id: string, days?: number)",
+        "destination-delivery": "delivery: (id: string, deliveryId: string)"
+      }
+    }
+  }
+}
