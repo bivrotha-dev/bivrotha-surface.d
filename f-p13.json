@@ -1,0 +1,8 @@
+{
+  "features": [
+    {"id": "catalog-item-status", "scope": "server", "name": "Catalog item lifecycle (status active, reserved, sold, ended; soldAt) on catalog.upsert and catalog.patch, and the status field of recommend answers (RC-21)", "route": "PUT and PATCH /api/v1/catalogs/items (status, soldAt)"}
+  ],
+  "sdks": {
+    "node": {"symbols": {"catalog-item-status": {"symbol": "export type CatalogItemStatus =", "since": "unreleased"}}}
+  }
+}
