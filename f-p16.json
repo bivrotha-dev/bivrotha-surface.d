@@ -1,0 +1,18 @@
+{
+  "features": [
+    {"id": "account-only-subject", "scope": "server", "name": "Server events with only an account id (subject {accountId})", "route": "POST /v1/events"},
+    {"id": "purpose-inherit", "scope": "server", "name": "Send without purposes (the edge applies stored consent)", "route": "POST /v1/events"},
+    {"id": "atomic-batch", "scope": "server", "name": "All-or-nothing batch and import (?atomic=1)", "route": "POST /v1/batch, POST /v1/import"},
+    {"id": "receipt-counters", "scope": "server", "name": "Typed receipts with all nine counters", "route": "POST /v1/batch, POST /v1/import"}
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "account-only-subject": "...(s.anonymousId ? { propertyIdScoped: s.anonymousId } : {}),",
+        "purpose-inherit": "purpose?: Purpose | \"inherit\";",
+        "atomic-batch": "export interface BatchOptions {",
+        "receipt-counters": "export interface Receipts extends ReceiptCounters {"
+      }
+    }
+  }
+}
