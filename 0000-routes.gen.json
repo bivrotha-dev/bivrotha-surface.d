@@ -36,6 +36,7 @@
     "limits": "/v1/limits",
     "aliasBatch": "/v1/alias/batch",
     "predictionScoresLookup": "/v1/predictions/scores/lookup",
-    "whoami": "/v1/whoami"
+    "whoami": "/v1/whoami",
+    "recommendBatch": "/v1/recommend/batch"
   }
 }
