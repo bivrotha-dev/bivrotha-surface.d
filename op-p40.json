@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "property-readiness",
+      "scope": "server",
+      "name": "Property readiness checklist (onboarding and operational steps with fix links)",
+      "route": "GET /api/v1/properties/{id}/readiness"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "property-readiness": "readiness: (id: string, o: { orgId?: string; fail?: boolean } = {})"
+      }
+    }
+  }
+}
