@@ -5,12 +5,23 @@
       "scope": "server",
       "name": "The profile document's freshness section (when each part was last computed, when the next prediction and audience run is due), asked for with include=freshness",
       "route": "GET /v1/profiles/{subject}"
+    },
+    {
+      "id": "profile-freshness-client",
+      "scope": "client",
+      "name": "The ProfileFreshness type for the freshness section of a profile document asked for with include=freshness",
+      "route": "GET /v1/profiles/{subject}"
     }
   ],
   "sdks": {
     "node": {
       "symbols": {
         "profile-freshness": "export interface ProfileFreshness {"
+      }
+    },
+    "js": {
+      "symbols": {
+        "profile-freshness-client": "export interface ProfileFreshness {"
       }
     }
   }
