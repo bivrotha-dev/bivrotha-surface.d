@@ -1,0 +1,24 @@
+{
+  "features": [
+    {
+      "id": "destination-patch",
+      "scope": "server",
+      "name": "Change part of a destination: config merges key by key (rotate one secret, null removes a key), consent, test and delivery fields",
+      "route": "PATCH /api/v1/destinations/{id}"
+    },
+    {
+      "id": "destination-test-subject",
+      "scope": "server",
+      "name": "Test send as a named person, so the destination's consent gate runs",
+      "route": "POST /api/v1/destinations/{id}/test"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "destination-patch": "patch: (id: string, body: DestinationPatch)",
+        "destination-test-subject": "test: (id: string, body: DestinationTest = {})"
+      }
+    }
+  }
+}
