@@ -1,0 +1,15 @@
+{
+  "features": [
+    {
+      "id": "profile-scope",
+      "scope": "client",
+      "name": "Profile reads take scope merged (default) or property (only what the key's property built), checked before the call; the `behavior` section",
+      "route": "GET /v1/profiles/{subject}"
+    }
+  ],
+  "sdks": {
+    "js": { "symbols": { "profile-scope": "fail('scope is \"merged\" or \"property\"')" } },
+    "node": { "symbols": { "profile-scope": "out.push([\"scope\", o.scope])" } },
+    "react-native": { "symbols": { "profile-scope": "if (o.scope) q.push(`scope=${o.scope}`)" } }
+  }
+}
