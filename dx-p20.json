@@ -1,0 +1,85 @@
+{
+  "features": [
+    {
+      "id": "sdk-version-guidance",
+      "name": "Version guidance from the remote config: one warning (sdk_below_min_supported, sdk_update_recommended) and sdkStatus()",
+      "route": "GET /v1/sdk-config"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "provenance": "bivrotha-js",
+      "minSupported": "0.2.0",
+      "symbols": {
+        "sdk-version-guidance": "sdkStatus(): SdkStatus"
+      },
+      "since": {
+        "sdk-version-guidance": "unreleased"
+      }
+    },
+    "node": {
+      "provenance": "bivrotha-node",
+      "minSupported": "0.2.0",
+      "symbols": {
+        "sdk-version-guidance": "sdkStatus(): SdkStatus"
+      },
+      "since": {
+        "sdk-version-guidance": "unreleased"
+      }
+    },
+    "react-native": {
+      "provenance": "bivrotha-react-native",
+      "minSupported": "0.2.0",
+      "symbols": {
+        "sdk-version-guidance": "sdkStatus(): SdkStatus"
+      },
+      "since": {
+        "sdk-version-guidance": "unreleased"
+      }
+    },
+    "swift": {
+      "provenance": "bivrotha-swift",
+      "minSupported": "0.2.0"
+    },
+    "kotlin": {
+      "provenance": "bivrotha-kotlin",
+      "minSupported": "0.2.0"
+    },
+    "flutter": {
+      "provenance": "bivrotha-flutter",
+      "minSupported": "0.2.0"
+    },
+    "unity": {
+      "provenance": "bivrotha-unity",
+      "minSupported": "0.2.0"
+    },
+    "py": {
+      "provenance": "bivrotha-py",
+      "minSupported": "0.2.0"
+    },
+    "go": {
+      "provenance": "bivrotha-go",
+      "minSupported": "0.2.0"
+    },
+    "ruby": {
+      "provenance": "bivrotha-ruby",
+      "minSupported": "0.2.0"
+    },
+    "php": {
+      "provenance": "bivrotha-php",
+      "minSupported": "0.2.0"
+    },
+    "java": {
+      "provenance": "bivrotha-java",
+      "minSupported": "0.2.0"
+    },
+    "dotnet": {
+      "provenance": "bivrotha-dotnet",
+      "minSupported": "0.2.0"
+    },
+    "rust": {
+      "provenance": "bivrotha-rust",
+      "minSupported": "0.2.0"
+    }
+  }
+}
