@@ -1,0 +1,28 @@
+{
+  "features": [
+    {
+      "id": "destination-data-flow",
+      "name": "Per-destination data-flow record (events per purpose, country and field name, vendor and role; csv and markdown)",
+      "route": "GET /api/v1/destinations/{id}/data-flow",
+      "scope": "server"
+    },
+    {
+      "id": "destination-connect-session",
+      "name": "Hosted connect session: a single-use link where a group's tenant creates its own destination",
+      "route": "POST /api/v1/destinations/connect-sessions",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "destination-data-flow": "dataFlow: (id: string, query: FlowQuery = {})",
+        "destination-connect-session": "connectSession: (body: {"
+      },
+      "since": {
+        "destination-data-flow": "unreleased",
+        "destination-connect-session": "unreleased"
+      }
+    }
+  }
+}
