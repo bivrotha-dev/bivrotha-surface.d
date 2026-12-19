@@ -1,0 +1,33 @@
+{
+  "features": [
+    {
+      "id": "recommend-get",
+      "name": "Anonymous recommend as a cacheable GET (no subject): query, ETag revalidation, client answer cache",
+      "route": "GET /v1/recommend"
+    },
+    {
+      "id": "recommend-client-marker",
+      "name": "X-Bivrotha-Client: <name>/<version> on recommend calls",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "recommend-get": "export function recommendQuery(",
+        "recommend-client-marker": "x-bivrotha-client"
+      }
+    },
+    "node": {
+      "symbols": {
+        "recommend-get": "recommendCache?: boolean;"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "recommend-get": "export function recommendQuery(",
+        "recommend-client-marker": "x-bivrotha-client"
+      }
+    }
+  }
+}
