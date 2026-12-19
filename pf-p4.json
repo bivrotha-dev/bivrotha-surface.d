@@ -1,0 +1,24 @@
+{
+  "features": [
+    {
+      "id": "profile-state-rules",
+      "scope": "server",
+      "name": "Intent and lifecycle rules per org and per property (get, set, clear)",
+      "route": "GET/PUT/DELETE /api/v1/profiles/state-rules"
+    },
+    {
+      "id": "profile-state-section",
+      "scope": "server",
+      "name": "Profile document section `state`: the org's own intent and lifecycle with value, code and since",
+      "route": "GET /v1/profiles/{subject}"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "profile-state-rules": "readonly profileStateRules = {",
+        "profile-state-section": "export interface ProfileStateValue<V extends string> {"
+      }
+    }
+  }
+}
