@@ -1,0 +1,72 @@
+{
+  "features": [
+    {
+      "id": "recommend-response",
+      "name": "One readable recommend response: items, recId, strategy, variant, fallback, personalized, removed",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "recommend-hook",
+      "name": "React Native useRecommendations hook: items, recId, reportShown (once per recId), reportClicked",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "card-template",
+      "name": "Card template: the site's own markup rendered once per recommended item",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "recommend-response": "export function withResponse<",
+        "card-template": "export function renderTemplate("
+      }
+    },
+    "node": {
+      "symbols": {
+        "recommend-response": "recommend(req: RecommendRequest)"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "recommend-response": "async recommendations(",
+        "recommend-hook": "export function useRecommendations<"
+      }
+    },
+    "swift": {
+      "symbols": {
+        "recommend-response": "public func recommendations("
+      }
+    },
+    "kotlin": {
+      "symbols": {
+        "recommend-response": "fun recommendations("
+      }
+    },
+    "flutter": {
+      "symbols": {
+        "recommend-response": "Future<Recommendations> recommendations("
+      }
+    },
+    "unity": {
+      "symbols": {
+        "recommend-response": "RecommendationsAsync("
+      }
+    },
+    "widgets": {
+      "label": "Widgets (@bivrotha/widgets)",
+      "kind": "browser",
+      "registry": "npm `@bivrotha/widgets`",
+      "manifest": {
+        "file": "package.json",
+        "version": "\"version\": \"(.+?)\""
+      },
+      "symbols": {
+        "recommend": "recommend(o: RecommendOpts)",
+        "recommend-response": "export type Recs",
+        "card-template": "export const cardTemplate"
+      }
+    }
+  }
+}
