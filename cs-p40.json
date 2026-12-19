@@ -1,0 +1,33 @@
+{
+  "features": [
+    {
+      "id": "visitor-token-revoke",
+      "scope": "server",
+      "name": "Visitor token revocation (a subject's tokens stop working)",
+      "route": "DELETE /v1/visitor-tokens"
+    },
+    {
+      "id": "visitor-token-refresh",
+      "scope": "client",
+      "name": "Visitor token refresh (one retry with a fresh token; reset revokes the old one)",
+      "route": "POST /v1/visitor-tokens/revoke"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "visitor-token-refresh": "visitor_token_revoked"
+      }
+    },
+    "node": {
+      "symbols": {
+        "visitor-token-revoke": "revokeVisitorTokens("
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "visitor-token-refresh": "onVisitorTokenExpired"
+      }
+    }
+  }
+}
