@@ -1,0 +1,217 @@
+{
+  "sdks": {
+    "dotnet": {
+      "since": {
+        "error-retry": "0.4.1",
+        "trace": "unreleased"
+      }
+    },
+    "flutter": {
+      "since": {
+        "app-context": "unreleased",
+        "error-retry": "0.4.1",
+        "recommend-response": "0.4.1",
+        "session-id": "unreleased",
+        "trace": "unreleased"
+      }
+    },
+    "go": {
+      "since": {
+        "error-retry": "0.4.1",
+        "trace": "unreleased"
+      }
+    },
+    "java": {
+      "since": {
+        "error-retry": "0.4.1",
+        "trace": "unreleased"
+      }
+    },
+    "js": {
+      "since": {
+        "actor": "0.4.1",
+        "app-context": "0.4.1",
+        "batch-sent-at": "0.4.1",
+        "card-template": "0.2.0",
+        "cmp-category-map": "0.4.1",
+        "consent-category-map": "0.4.1",
+        "consent-cookie": "unreleased",
+        "credential-prefix": "0.4.1",
+        "deprecation-warning": "0.4.1",
+        "error-retry": "0.4.1",
+        "event-exclude-from-browser": "0.4.1",
+        "event-group": "0.4.1",
+        "expired-drop": "0.4.1",
+        "flag-bucket-id": "0.4.1",
+        "flag-purpose": "0.2.0",
+        "item-vectors": "0.4.1",
+        "preference-clear-source": "0.4.1",
+        "preference-warnings": "0.4.1",
+        "preferences-group": "0.4.1",
+        "preferences-pause": "0.4.1",
+        "preferences-topics": "0.4.1",
+        "profile-sections": "0.4.1",
+        "rate-limit-backoff": "0.4.1",
+        "recommend-feedback": "0.4.1",
+        "recommend-response": "0.4.1",
+        "region": "0.4.1",
+        "schema-version-pin": "0.4.1",
+        "session-id": "0.4.1",
+        "test-mode": "0.4.1",
+        "trace": "0.4.1",
+        "worker-entry": "0.4.1"
+      }
+    },
+    "kotlin": {
+      "since": {
+        "app-context": "unreleased",
+        "error-retry": "0.4.1",
+        "recommend-response": "0.4.1",
+        "session-id": "unreleased",
+        "trace": "unreleased"
+      }
+    },
+    "node": {
+      "since": {
+        "account-export": "0.4.0",
+        "actor": "0.4.0",
+        "aspect-changes": "0.4.0",
+        "audit.revert": "0.4.0",
+        "catalog-maturity": "0.4.0",
+        "change-detail-types": "0.4.0",
+        "consent-keys": "0.4.0",
+        "consent-signed-write": "0.4.0",
+        "contacts": "0.4.0",
+        "context-passthrough": "0.4.0",
+        "context-region": "0.4.0",
+        "credential-prefix": "unreleased",
+        "deprecation-warning": "0.4.0",
+        "deprecations-list": "0.4.0",
+        "destination-delivery": "0.4.0",
+        "destination-stats": "0.4.0",
+        "dry-run": "0.3.0",
+        "dry-run-outcome": "0.4.0",
+        "dsr-bulk": "0.4.0",
+        "dsr-evidence": "0.4.0",
+        "dsr-export": "unreleased",
+        "effects": "0.4.0",
+        "error-retry": "0.4.0",
+        "event-exclude": "0.2.0",
+        "event-exclude-from": "unreleased",
+        "event-group": "0.4.0",
+        "flag-bucket-id": "0.4.0",
+        "flag-purpose": "0.4.0",
+        "flag-subject-lookup": "0.4.0",
+        "gpc-stored": "0.3.0",
+        "group-list-filters": "0.4.0",
+        "identifier-kinds": "0.3.0",
+        "integration-verify": "0.4.0",
+        "item-fields": "unreleased",
+        "item-vectors": "0.4.0",
+        "policy-version": "0.4.0",
+        "preference-clear-source": "0.4.0",
+        "preference-set-at": "0.4.0",
+        "preference-warnings-server": "0.4.0",
+        "preferences-batch": "0.4.0",
+        "profile-sections": "0.4.0",
+        "rate-limit-state": "unreleased",
+        "recommend-feedback": "0.4.0",
+        "recommend-response": "0.3.0",
+        "region": "0.4.0",
+        "revoke-scope": "0.4.0",
+        "schema-version-pin": "0.4.0",
+        "sensitive-terms": "unreleased",
+        "sensitivity-check": "unreleased",
+        "sla": "0.4.0",
+        "status-probes": "0.4.0",
+        "test-mode": "0.4.0",
+        "trace": "0.4.0",
+        "unsubscribe-token": "0.4.0",
+        "versions.get": "0.4.0",
+        "versions.list": "0.4.0",
+        "versions.revert": "0.4.0",
+        "warehouse-checks": "0.4.0",
+        "whoami": "0.4.0"
+      }
+    },
+    "php": {
+      "since": {
+        "error-retry": "0.4.1",
+        "trace": "unreleased"
+      }
+    },
+    "py": {
+      "since": {
+        "error-retry": "0.4.2",
+        "trace": "unreleased"
+      }
+    },
+    "react-native": {
+      "since": {
+        "actor": "0.5.0",
+        "app-context": "0.5.0",
+        "batch-sent-at": "unreleased",
+        "credential-prefix": "unreleased",
+        "error-retry": "0.5.0",
+        "event-group": "0.5.0",
+        "expired-drop": "unreleased",
+        "feature-switches": "0.5.0",
+        "flag-bucket-id": "0.5.0",
+        "flag-purpose": "0.3.0",
+        "initial-consent": "0.3.0",
+        "item-vectors": "0.5.0",
+        "preference-clear-source": "0.5.0",
+        "preference-warnings": "0.5.0",
+        "preferences-group": "0.5.0",
+        "preferences-pause": "0.5.0",
+        "preferences-topics": "0.5.0",
+        "recommend-feedback": "0.5.0",
+        "recommend-hook": "unreleased",
+        "recommend-response": "0.3.0",
+        "region": "0.5.0",
+        "route-template-screens": "unreleased",
+        "schema-version-pin": "0.5.0",
+        "session-id": "0.5.0",
+        "test-mode": "0.5.0",
+        "trace": "0.5.0"
+      }
+    },
+    "ruby": {
+      "since": {
+        "error-retry": "0.4.1",
+        "trace": "unreleased"
+      }
+    },
+    "rust": {
+      "since": {
+        "error-retry": "0.4.1",
+        "trace": "unreleased"
+      }
+    },
+    "swift": {
+      "since": {
+        "app-context": "unreleased",
+        "error-retry": "0.4.1",
+        "recommend-response": "0.4.1",
+        "session-id": "unreleased",
+        "trace": "unreleased"
+      }
+    },
+    "unity": {
+      "since": {
+        "app-context": "unreleased",
+        "error-retry": "0.4.0",
+        "recommend-response": "0.3.0",
+        "session-id": "unreleased",
+        "trace": "unreleased"
+      }
+    },
+    "widgets": {
+      "since": {
+        "card-template": "0.5.0",
+        "recommend": "0.3.0",
+        "recommend-response": "0.5.0"
+      }
+    }
+  }
+}
