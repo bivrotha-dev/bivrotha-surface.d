@@ -28,7 +28,6 @@
     "segmentMembership": "/v1/segments/{segment}/membership/{subject}",
     "consent": "/v1/consent/{subject}",
     "status": "/v1/status",
-    "eventFates": "/v1/events/fates",
-    "whoami": "/v1/whoami"
+    "eventFates": "/v1/events/fates"
   }
 }
