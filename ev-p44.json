@@ -1,0 +1,25 @@
+{
+  "features": [
+    {
+      "id": "import-run-options",
+      "scope": "server",
+      "name": "Import runs: dryRun (check and store nothing), importId (a label stamped on every event as provenance.importId) and gzip over 64 KiB",
+      "route": "POST /v1/import?dryRun="
+    },
+    {
+      "id": "import-row-errors",
+      "scope": "server",
+      "name": "Import result lists every row that was not accepted (index in the array passed, id, status, reason, fields) across chunks",
+      "route": "POST /v1/import"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "since": {},
+      "symbols": {
+        "import-run-options": "importId?: string;",
+        "import-row-errors": "export interface ImportRowError"
+      }
+    }
+  }
+}
