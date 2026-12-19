@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "group-own-profile",
+      "scope": "server",
+      "name": "A group's own profile on the group read: computed traits, audiences, predictions, interests (profile block)",
+      "route": "GET /v1/groups/{group}"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "group-own-profile": "export interface GroupOwnProfile"
+      }
+    }
+  }
+}
