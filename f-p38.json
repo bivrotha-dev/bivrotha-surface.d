@@ -1,0 +1,49 @@
+{
+ "features": [
+  {
+   "id": "preferences-group",
+   "scope": "client",
+   "name": "Group-scoped preferences with a recorded opt-in (set/get/clear with {group, consent})",
+   "route": "PUT /v1/profiles/{subject}/preferences"
+  },
+  {
+   "id": "preferences-topics",
+   "scope": "client",
+   "name": "Topic registry and topic-by-channel switches (topics, setTopic)",
+   "route": "GET /v1/preferences/topics"
+  },
+  {
+   "id": "preferences-pause",
+   "scope": "client",
+   "name": "Pause and resume every journey send for the visitor (pause, resume)",
+   "route": "PUT /v1/profiles/{subject}/preferences"
+  },
+  {
+   "id": "unsubscribe-token",
+   "scope": "server",
+   "name": "Create a one-click unsubscribe link for a topic and channel (RFC 8058)",
+   "route": "POST /v1/profiles/{subject}/preferences/unsubscribe-token"
+  }
+ ],
+ "sdks": {
+  "js": {
+   "symbols": {
+    "preferences-group": "export interface PreferenceOptions {",
+    "preferences-topics": "async topics(): Promise<TopicList> {",
+    "preferences-pause": "pause: (until: Date | string) =>"
+   }
+  },
+  "node": {
+   "symbols": {
+    "unsubscribe-token": "unsubscribeToken("
+   }
+  },
+  "react-native": {
+   "symbols": {
+    "preferences-group": "export interface PreferenceOptions {",
+    "preferences-topics": "async topics(): Promise<TopicList> {",
+    "preferences-pause": "pause: (until: Date | string) =>"
+   }
+  }
+ }
+}
