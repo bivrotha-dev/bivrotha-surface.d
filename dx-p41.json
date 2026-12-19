@@ -1,0 +1,13 @@
+{
+  "features": [
+    {"id": "limits-state", "scope": "server", "name": "client.limits (a getter property, read as client.limits, not called as limits()) holds the RateLimit-* state and the Bivrotha-Quota-* state (limit, remaining, resetAt) of the last edge answer", "route": null},
+    {"id": "limits-pause", "scope": "server", "name": "Import and alias-batch runs wait until RateLimit-Reset (at most a minute) when RateLimit-Remaining is 0, between requests", "route": null},
+    {"id": "idempotency-key-writes", "scope": "server", "name": "Idempotency-Key on alias, alias batch, import, consent and visitor-token calls: a fresh key per call, the same on every retry", "route": null}
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {"limits-state": "export function parseQuota", "limits-pause": "async pause(): Promise<void>", "idempotency-key-writes": "ROUTES.visitorTokens, { subject, ...opts }, uuid()"},
+      "since": {"limits-state": "unreleased", "limits-pause": "unreleased", "idempotency-key-writes": "unreleased"}
+    }
+  }
+}
