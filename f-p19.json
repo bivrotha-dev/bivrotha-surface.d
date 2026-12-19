@@ -1,0 +1,13 @@
+{
+  "features": [
+    {"id": "app-id", "scope": "client", "name": "App identifier header for public sources (X-Bivrotha-App)", "route": null}
+  ],
+  "sdks": {
+    "js": {"symbols": {"app-id": "\"X-Bivrotha-App\": opts.appId"}},
+    "react-native": {"symbols": {"app-id": "export function withAppId("}},
+    "swift": {"symbols": {"app-id": "X-Bivrotha-App"}},
+    "kotlin": {"symbols": {"app-id": "X-Bivrotha-App"}},
+    "flutter": {"symbols": {"app-id": "X-Bivrotha-App"}},
+    "unity": {"symbols": {"app-id": "X-Bivrotha-App"}}
+  }
+}
