@@ -1,0 +1,28 @@
+{
+  "features": [
+    {
+      "id": "edge-limits",
+      "name": "limits(): the edge's limits document with this credential's scopes, event policy and live rate-bucket state (GET /v1/limits), read once per client",
+      "route": "GET /v1/limits",
+      "scope": "server"
+    },
+    {
+      "id": "server-batch",
+      "name": "Batches of up to 1000 events (flushAt above 100 is kept to serverBatch.maxEvents), gzip over 1 KiB, split by bytes so no request passes the body limit",
+      "route": "POST /v1/batch",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "edge-limits": "limits(): Promise<EdgeLimits>",
+        "server-batch": "export function splitByBytes"
+      },
+      "since": {
+        "edge-limits": "unreleased",
+        "server-batch": "unreleased"
+      }
+    }
+  }
+}
