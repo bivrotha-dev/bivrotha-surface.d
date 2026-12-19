@@ -1,0 +1,46 @@
+{
+  "features": [
+    {
+      "id": "request-hooks",
+      "name": "Injectable fetch and onRequest/onResponse hooks",
+      "route": null
+    },
+    {
+      "id": "request-id",
+      "name": "Client request id (X-Request-Id, or `rid` in the query where a header would force a preflight) sent on every call and carried by errors",
+      "route": null
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "request-hooks": "onRequest?: (r: RequestInfo) => void",
+        "request-id": "requestIdHeader?: boolean"
+      },
+      "since": {
+        "request-hooks": "unreleased",
+        "request-id": "unreleased"
+      }
+    },
+    "node": {
+      "symbols": {
+        "request-hooks": "export class Instrument",
+        "request-id": "onCall?: (c: CallInfo) => void"
+      },
+      "since": {
+        "request-hooks": "unreleased",
+        "request-id": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "request-hooks": "onRequest?: (r: RequestInfo) => void",
+        "request-id": "requestId?: () => string"
+      },
+      "since": {
+        "request-hooks": "unreleased",
+        "request-id": "unreleased"
+      }
+    }
+  }
+}
