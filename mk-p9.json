@@ -30,6 +30,13 @@
         "recommend-preferences": "preferences?: Record<string, RecommendPreferenceRule>;",
         "recommend-session": "session?: RecommendSession;"
       }
+    },
+    "react-native": {
+      "symbols": {
+        "recommend-scope": "scope?: { owner: string };",
+        "recommend-preferences": "preferences?: Record<string, RecommendPreferenceRule>;",
+        "recommend-session": "session?: RecommendSession;"
+      }
     }
   }
 }
