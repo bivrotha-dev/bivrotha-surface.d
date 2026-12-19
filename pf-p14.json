@@ -1,0 +1,21 @@
+{
+  "features": [
+    {
+      "id": "preference-warnings",
+      "scope": "client",
+      "name": "A preference write answers warnings (unknown_interest_node) for not_interested or category entries that look like a node but are not one; nothing is rejected",
+      "route": "PUT /v1/profiles/{subject}/preferences"
+    },
+    {
+      "id": "preference-warnings-server",
+      "scope": "server",
+      "name": "A server preference write returns the edge's warnings (unknown_interest_node) to the caller",
+      "route": "PUT /v1/profiles/{subject}/preferences"
+    }
+  ],
+  "sdks": {
+    "js": {"symbols": {"preference-warnings": "export type PreferenceWarning = {"}},
+    "react-native": {"symbols": {"preference-warnings": "export type PreferenceWarning = {"}},
+    "node": {"symbols": {"preference-warnings-server": "put: async ("}}
+  }
+}
