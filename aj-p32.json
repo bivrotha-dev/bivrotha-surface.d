@@ -1,0 +1,45 @@
+{
+  "features": [
+    {
+      "id": "flag-exposure-option",
+      "name": "Per-call exposure option: read a flag without recording the exposure (exposure: false); flags() / all() record none by default",
+      "route": "GET /v1/flags",
+      "scope": "client"
+    },
+    {
+      "id": "flag-exposed",
+      "name": "Explicit exposed(key): record the exposure at the moment the variant is shown (same dedupe: flag, variant, bucket id)",
+      "route": "GET /v1/flags",
+      "scope": "client"
+    },
+    {
+      "id": "flag-exposure-rule-id",
+      "name": "The $exposure event carries rule_id (the rule that decided, or fallthrough) and, for a group-bucketed flag, group_kind and group_id",
+      "route": "GET /v1/flags",
+      "scope": "client"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "flag-exposure-option": "exposure?: boolean;",
+        "flag-exposed": "async function exposed(",
+        "flag-exposure-rule-id": "rule_id?: string;"
+      }
+    },
+    "node": {
+      "symbols": {
+        "flag-exposure-option": "exposure?: boolean;",
+        "flag-exposed": "async flagExposed(",
+        "flag-exposure-rule-id": "rule_id?: string;"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "flag-exposure-option": "exposure?: boolean;",
+        "flag-exposed": "async exposed(key: string",
+        "flag-exposure-rule-id": "rule_id?: string;"
+      }
+    }
+  }
+}
