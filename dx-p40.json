@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "batch-atomic",
+      "scope": "server",
+      "name": "POST /batch with atomic (all or nothing) and dryRun, and batch_not_atomic naming the requests (DX-88)",
+      "route": "POST /api/v1/batch"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "batch-atomic": "batch(requests: BatchItem[], o: BatchOptions = {})"
+      }
+    }
+  }
+}
