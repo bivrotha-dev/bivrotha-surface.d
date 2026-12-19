@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "destination-resume",
+      "scope": "server",
+      "name": "Resume a paused destination so the events it holds are sent",
+      "route": "POST /api/v1/destinations/{id}/resume"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "destination-resume": "resume: (id: string)"
+      }
+    }
+  }
+}
