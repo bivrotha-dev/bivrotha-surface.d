@@ -1,0 +1,9 @@
+{
+  "features": [
+    {"id": "sla", "scope": "server", "name": "SLA month and credit claims (attainment per covered SLO, claim the credit)", "route": "GET /api/v1/billing/sla, POST /api/v1/billing/sla/claims"},
+    {"id": "status-probes", "scope": "server", "name": "External prober windows and per-SLO monthly attainment history", "route": "GET /api/v1/status/probes, GET /api/v1/status/slos/{id}/history"}
+  ],
+  "sdks": {
+    "node": {"symbols": {"sla": "claimSla: (period: string)", "status-probes": "readonly status = {"}}
+  }
+}
