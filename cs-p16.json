@@ -1,0 +1,15 @@
+{
+  "features": [
+    {"id": "consent-revoke-notice", "scope": "client", "name": "A withdrawal sends a consent.revoke notice (every purpose, or just the withdrawn ones) that the edge applies as a revoke of the visitor's consent", "route": null},
+    {"id": "queue-purge-denied", "scope": "client", "name": "A partial consent withdrawal drops only the queued events whose purposes are all denied; leaving granted clears the queue, the stored ids and sends one notice", "route": null}
+  ],
+  "sdks": {
+    "js": {"symbols": {
+      "consent-revoke-notice": {"symbol": "function sendRevokeNotice(", "since": "unreleased"},
+      "queue-purge-denied": {"symbol": "purge(denied?: ReadonlySet<string>): void", "since": "unreleased"}
+    }},
+    "react-native": {"symbols": {
+      "consent-revoke-notice": {"symbol": "this.#make(\"consent.revoke\", { purposes: [\"personalization\"] })", "since": "unreleased"}
+    }}
+  }
+}
