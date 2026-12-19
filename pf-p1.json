@@ -1,0 +1,28 @@
+{
+  "features": [
+    {
+      "id": "profile-sections",
+      "name": "Profile sections, key globs and per-section limits (interests, lastEvents), checked before the call",
+      "route": "GET /v1/profiles/{subject}"
+    },
+    {
+      "id": "group-list-filters",
+      "scope": "server",
+      "name": "Group list filters (kind, member and role, group trait values)",
+      "route": "GET /v1/groups"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "profile-sections": "applyProfileOptions"
+      }
+    },
+    "node": {
+      "symbols": {
+        "profile-sections": "sectionOptionParams",
+        "group-list-filters": "groupListQuery"
+      }
+    }
+  }
+}
