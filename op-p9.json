@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "whoami",
+      "name": "Check a key: id, scopes, environment, plan, blocked meters and the edge clock",
+      "route": "GET /v1/whoami",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "whoami": "whoami(): Promise<Whoami>"
+      }
+    }
+  }
+}
