@@ -1,0 +1,14 @@
+{
+  "features": [
+    {"id": "integration-verify", "scope": "server", "name": "Integration conformance ping (envelope to sign, verified state)", "route": "POST /api/v1/integrations/{id}/verify"},
+    {"id": "catalog-maturity", "scope": "server", "name": "Catalog maturity (fixture, verified, ga) with apiVersion and lastVerifiedAt", "route": "GET /api/v1/destinations/catalog, /connectors/catalog, /integrations"}
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "integration-verify": "verifyIntegration(",
+        "catalog-maturity": "export type Maturity = \"fixture\" | \"verified\" | \"ga\";"
+      }
+    }
+  }
+}
