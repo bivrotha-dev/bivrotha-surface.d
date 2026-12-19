@@ -1,0 +1,57 @@
+{
+  "features": [
+    {
+      "id": "alias-batch",
+      "scope": "server",
+      "name": "Alias many pairs at once (aliasBatch: per-pair status, observedAt, dryRun)",
+      "route": "POST /v1/alias/batch"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "account-cap": "maxAccountsPerDevice"
+      }
+    },
+    "node": {
+      "symbols": {
+        "alias-batch": "async aliasBatch("
+      }
+    },
+    "py": {
+      "symbols": {
+        "alias-batch": "def alias_batch("
+      }
+    },
+    "go": {
+      "symbols": {
+        "alias-batch": "func (c *Client) AliasBatch("
+      }
+    },
+    "ruby": {
+      "symbols": {
+        "alias-batch": "def alias_batch("
+      }
+    },
+    "php": {
+      "symbols": {
+        "alias-batch": "public function aliasBatch("
+      }
+    },
+    "java": {
+      "symbols": {
+        "alias-batch": "public Map<String, Object> aliasBatch("
+      }
+    },
+    "dotnet": {
+      "symbols": {
+        "alias-batch": "AliasBatchAsync("
+      }
+    },
+    "rust": {
+      "symbols": {
+        "alias-batch": "pub fn alias_batch("
+      }
+    }
+  }
+}

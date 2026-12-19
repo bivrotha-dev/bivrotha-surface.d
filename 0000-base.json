@@ -28,7 +28,7 @@
     {"id": "visitor-token", "name": "Visitor tokens (servers mint; apps send X-Bivrotha-Visitor)", "route": "POST /v1/visitor-tokens"},
     {"id": "in-app", "name": "In-app messages (list, mark read)", "route": "GET /v1/profiles/{subject}/messages"},
     {"id": "preference-history", "scope": "server", "name": "Preference history (who or what set each value)", "route": "GET /v1/profiles/{subject}/preferences/history"},
-    {"id": "account-cap", "name": "Accounts-per-device cap (shared devices)", "route": null},
+    {"id": "account-cap", "scope": "client", "name": "Accounts-per-device cap (shared devices)", "route": null},
     {"id": "alias-group", "scope": "client", "name": "Alias and group", "route": "POST /v1/batch (alias, group)"},
     {"id": "alias-merge", "scope": "server", "name": "Alias with the merge result (profileId, merged, eventsMoved)", "route": "POST /v1/alias"},
     {"id": "event-fate", "scope": "server", "name": "Did it arrive (one event's fate, recent events)", "route": "GET /v1/events/{id}, GET /v1/events"},
