@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "test-lane-clear",
+      "scope": "server",
+      "name": "Clear the test lane: delete the profiles, events, audience memberships and journey instances that test-mode events created (DX-93)",
+      "route": "DELETE /v1/test-data"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "test-lane-clear": {
+          "symbol": "readonly testData = {",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}
