@@ -1,0 +1,24 @@
+{
+  "features": [
+    {
+      "id": "age-band",
+      "scope": "server",
+      "name": "A person's age band stored with consent.set({ageBand}) or identify({ageBand}); below adult makes them a minor, and consent.get reads ageBand, minor, ageOfConsent, needsParental, parentalReceipt and receiptKind",
+      "route": "PUT /v1/consent/{subject}, POST /v1/identify, GET /v1/consent/{subject}"
+    },
+    {
+      "id": "guardian-receipt",
+      "scope": "server",
+      "name": "A guardian's answer for a person below the age of consent with consent.set({ageBand, guardian: {ref, method}}), stored as a parental receipt",
+      "route": "PUT /v1/consent/{subject}"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "age-band": "ageBand?: AgeBand;",
+        "guardian-receipt": "guardian?: Guardian;"
+      }
+    }
+  }
+}
