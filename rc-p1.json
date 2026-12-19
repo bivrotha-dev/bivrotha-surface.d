@@ -1,0 +1,34 @@
+{
+  "features": [
+    {
+      "id": "recommend-lookalike-context",
+      "name": "recommend() takes the lookalike strategy's context and consent and sends them as given",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "recommend-reason-codes",
+      "name": "The closed reason.code list as a type (RecommendReasonCode) and fields as a typed union",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "recommend-lookalike-context": "context?: LookalikeContext;",
+        "recommend-reason-codes": "export type RecommendReasonCode"
+      }
+    },
+    "node": {
+      "symbols": {
+        "recommend-lookalike-context": "consent?: { purposes: string[] };",
+        "recommend-reason-codes": "export type RecommendReasonCode"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "recommend-lookalike-context": "consent?: { purposes: string[] };",
+        "recommend-reason-codes": "export type RecommendReasonCode"
+      }
+    }
+  }
+}
