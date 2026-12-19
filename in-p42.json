@@ -1,0 +1,17 @@
+{
+  "routes": {
+    "handoffIssue": "/v1/handoff/issue",
+    "handoffRedeem": "/v1/handoff/redeem"
+  },
+  "features": [
+    {"id": "handoff", "scope": "client", "name": "Cross-domain handoff: links and forms to your other domains carry an edge-issued token (_bvh), redeemed on arrival; the Network ID is kept under bv_nid", "route": "POST /v1/handoff/issue, POST /v1/handoff/redeem"},
+    {"id": "handoff-app", "scope": "client", "name": "App-to-web handoff: handoffToken(forUrl) adds the token to a link the app opens, redeemHandoff(url) redeems one that opened the app", "route": "POST /v1/handoff/issue, POST /v1/handoff/redeem"}
+  ],
+  "sdks": {
+    "js": {"symbols": {"handoff": "handoff?: HandoffOptions;"}},
+    "react-native": {"symbols": {"handoff-app": "handoffToken("}},
+    "swift": {"symbols": {"handoff-app": "func handoffToken(forUrl"}},
+    "kotlin": {"symbols": {"handoff-app": "fun handoffToken(forUrl"}},
+    "flutter": {"symbols": {"handoff-app": "handoffToken(String forUrl"}}
+  }
+}
