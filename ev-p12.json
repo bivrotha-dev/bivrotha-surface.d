@@ -1,0 +1,24 @@
+{
+  "features": [
+    {
+      "id": "event-fates",
+      "name": "Fates of many events in one call (up to 1000 ids)",
+      "route": "POST /v1/events/fates",
+      "scope": "server"
+    },
+    {
+      "id": "event-list-paging",
+      "name": "List events with filters and cursor paging",
+      "route": "GET /v1/events",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "event-fates": "fates: async (",
+        "event-list-paging": "iterate: ("
+      }
+    }
+  }
+}
