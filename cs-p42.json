@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "sale-share-opt-out",
+      "scope": "server",
+      "name": "The person's opt-out of sale or sharing stored with consent.set({saleShareOptOut}), cleared only by consent.set({saleShareOptIn, noticeVersion}) with a grant, and read as saleShareOptOut on consent.get",
+      "route": "PUT /v1/consent/{subject}, GET /v1/consent/{subject}"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "sale-share-opt-out": "saleShareOptOut?: boolean;"
+      }
+    }
+  }
+}
