@@ -1,0 +1,10 @@
+{
+  "features": [
+    {"id": "item-vectors", "name": "Item vectors in recommend: weights.vector, candidates[].vector, reason.signal, fallback vector_unavailable (typed requests)", "route": "POST /v1/recommend"}
+  ],
+  "sdks": {
+    "js": {"symbols": {"item-vectors": "weights?: { vector?: number }"}},
+    "node": {"symbols": {"item-vectors": "weights?: { vector?: number }"}},
+    "react-native": {"symbols": {"item-vectors": "weights?: { vector?: number }"}}
+  }
+}
