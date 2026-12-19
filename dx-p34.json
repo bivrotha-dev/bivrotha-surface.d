@@ -1,0 +1,66 @@
+{
+  "features": [
+    {
+      "id": "error-retry",
+      "name": "Error type reads retryable and retryAfter from the body; retry loops follow retryable (DX-81)",
+      "route": null
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "error-retry": "retryAfter?: number"
+      }
+    },
+    "node": {
+      "symbols": {
+        "error-retry": "bodyRetryable"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "error-retry": "readonly retryAfter?: number"
+      }
+    },
+    "py": {
+      "symbols": {
+        "error-retry": "self.retry_after"
+      }
+    },
+    "go": {
+      "symbols": {
+        "error-retry": "RetryAfter int"
+      }
+    },
+    "ruby": {
+      "symbols": {
+        "error-retry": ":retry_after"
+      }
+    },
+    "php": {
+      "symbols": {
+        "error-retry": "public readonly int $retryAfter"
+      }
+    },
+    "java": {
+      "symbols": {
+        "error-retry": "public long retryAfter()"
+      }
+    },
+    "dotnet": {
+      "symbols": {
+        "error-retry": "public int RetryAfter"
+      }
+    },
+    "rust": {
+      "symbols": {
+        "error-retry": "pub fn retry_after("
+      }
+    },
+    "flutter": {
+      "symbols": {
+        "error-retry": "bool _retryable("
+      }
+    }
+  }
+}
