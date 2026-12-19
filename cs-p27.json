@@ -1,0 +1,16 @@
+{
+  "features": [
+    {"id": "sensitive-terms", "scope": "server", "name": "Sensitive-term list (terms, languages, strength, version)", "route": "GET /api/v1/consent/sensitive-terms"},
+    {"id": "sensitivity-check", "scope": "server", "name": "Check a payload against the sensitive-term scan without storing it", "route": "POST /api/v1/events/sensitivity-check"},
+    {"id": "item-fields", "scope": "server", "name": "Schema settings subjectMatter: fields that describe an item, not the person", "route": "GET/PUT /api/v1/schemas/settings"}
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "sensitive-terms": "sensitiveTerms(o?: { version?: number })",
+        "sensitivity-check": "checkSensitivity(b: { attributes: Record<string, unknown>; eventName?: string; locale?: string })",
+        "item-fields": "schemaSettings.put(b: { eventName: string; subjectMatter?: Record<string, \"item\"> })"
+      }
+    }
+  }
+}
