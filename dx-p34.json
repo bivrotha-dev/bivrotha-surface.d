@@ -61,6 +61,21 @@
       "symbols": {
         "error-retry": "bool _retryable("
       }
+    },
+    "swift": {
+      "symbols": {
+        "error-retry": "retryAfter: Int?"
+      }
+    },
+    "kotlin": {
+      "symbols": {
+        "error-retry": "val retryAfter: Int?"
+      }
+    },
+    "unity": {
+      "symbols": {
+        "error-retry": "public int? RetryAfter"
+      }
     }
   }
 }
