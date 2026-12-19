@@ -1,0 +1,24 @@
+{
+  "features": [
+    {
+      "id": "device-identifier",
+      "scope": "server",
+      "name": "Device id as a built-in identifier kind (subject.identifiers {kind: device, value}); profile identities carry sharedWith, firstSeen and lastSeen",
+      "route": "POST /v1/events (subject.identifiers)"
+    },
+    {
+      "id": "alias-guest-expired",
+      "scope": "server",
+      "name": "Alias reports previousGuestExpired when an earlier guest profile of the visitor expired",
+      "route": "POST /v1/alias"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "device-identifier": "sharedWith?: number;",
+        "alias-guest-expired": "previousGuestExpired?: boolean;"
+      }
+    }
+  }
+}
