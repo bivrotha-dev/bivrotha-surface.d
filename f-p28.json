@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "dry-run",
+      "scope": "server",
+      "name": "Dry run of a management write (the would-be result, diff, requirements, audit events)",
+      "route": "?dryRun=1 on any non-GET /api/v1 operation"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "dry-run": "dryRun?: boolean"
+      }
+    }
+  }
+}
