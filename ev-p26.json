@@ -1,0 +1,28 @@
+{
+  "features": [
+    {
+      "id": "url-strip",
+      "name": "Sensitive URL parameters removed from the page URL and referrer (remote config urlStripParams)",
+      "route": "GET /v1/sdk-config",
+      "scope": "client"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "url-strip": {
+          "symbol": "export function stripUrlParams(",
+          "since": "unreleased"
+        }
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "url-strip": {
+          "symbol": "export function attributionFromUrl(",
+          "since": "0.1.0"
+        }
+      }
+    }
+  }
+}
