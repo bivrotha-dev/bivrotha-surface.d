@@ -1,0 +1,42 @@
+{
+  "features": [
+    {
+      "id": "read-timeout",
+      "scope": "server",
+      "name": "timeoutMs on edge reads (profile, features, lookup, recommend, lookalike, segment membership) with fallback and serverTiming on the result (OP-63)",
+      "route": null
+    },
+    {
+      "id": "read-timeout-client",
+      "scope": "client",
+      "name": "timeoutMs on edge reads (features, recommend, lookalike, profile) with fallback and serverTiming on the result (OP-63)",
+      "route": null
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "read-timeout": {
+          "symbol": "export function withReadMeta",
+          "since": "unreleased"
+        }
+      }
+    },
+    "js": {
+      "symbols": {
+        "read-timeout-client": {
+          "symbol": "export function readMeta",
+          "since": "unreleased"
+        }
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "read-timeout-client": {
+          "symbol": "export function readMeta",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}
