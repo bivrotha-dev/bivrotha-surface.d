@@ -1,0 +1,26 @@
+{
+  "features": [
+    {
+      "id": "recommend-feedback",
+      "name": "Recommendation feedback attributes: recId, itemIds, viewedItemIds (in view) and click position",
+      "route": "POST /v1/events or /v1/batch"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "recommend-feedback": "viewedItemIds?: string[];"
+      }
+    },
+    "node": {
+      "symbols": {
+        "recommend-feedback": "viewedItemIds?: string[];"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "recommend-feedback": "viewedItemIds?: string[];"
+      }
+    }
+  }
+}
