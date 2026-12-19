@@ -1,0 +1,38 @@
+{
+  "features": [
+    {
+      "id": "dsr-kinds",
+      "scope": "server",
+      "name": "File any of the seven request kinds (rectify, restrict, object, portability) with details",
+      "route": "POST /api/v1/dsr"
+    },
+    {
+      "id": "dsr-decisions",
+      "scope": "server",
+      "name": "Reject, cancel, hold or release a request",
+      "route": "POST /api/v1/dsr/{id}/decision"
+    },
+    {
+      "id": "dsr-extend",
+      "scope": "server",
+      "name": "Extend a request's deadline with a recorded reason",
+      "route": "PATCH /api/v1/dsr/{id}"
+    },
+    {
+      "id": "dsr-jurisdictions",
+      "scope": "server",
+      "name": "Read the jurisdiction table (deadlines, extensions, legal basis)",
+      "route": "GET /api/v1/dsr/jurisdictions"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "dsr-kinds": "create: (b: {",
+        "dsr-decisions": "decide: (",
+        "dsr-extend": "extend: (",
+        "dsr-jurisdictions": "jurisdictions: ("
+      }
+    }
+  }
+}
