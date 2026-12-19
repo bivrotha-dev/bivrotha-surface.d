@@ -1,0 +1,28 @@
+{
+  "features": [
+    {
+      "id": "push-reachable",
+      "name": "Push reachability: setPushToken(token | null) marks the install reachable by push (trait contact.push_token_present)",
+      "route": "POST /v1/batch (identify)",
+      "scope": "client"
+    },
+    {
+      "id": "push-token-identifier",
+      "name": "push_token identifier kind (flags a subject reachable by push; never links people)",
+      "route": "POST /v1/events (identifiers[].kind)",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "react-native": {
+      "symbols": {
+        "push-reachable": "token: string | null,"
+      }
+    },
+    "node": {
+      "symbols": {
+        "push-token-identifier": "\"push_token\""
+      }
+    }
+  }
+}
