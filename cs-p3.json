@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "receipt-consent",
+      "scope": "server",
+      "name": "Why an event was kept or dropped: the receipt's consent block (country, subdivision, policy row, basis, purposes kept and removed), also on an event's fate",
+      "route": "POST /v1/events (receipt.consent), GET /v1/events/{id} (consent), GET /v1/events (consent)"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "receipt-consent": "export interface ReceiptConsent {"
+      }
+    }
+  }
+}
