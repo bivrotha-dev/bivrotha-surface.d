@@ -1,0 +1,36 @@
+{
+  "features": [
+    {
+      "id": "org-limits",
+      "name": "Limits of an org: the rate limits it is held to (plan or operator override) and every resource-count limit with current use",
+      "route": "GET /api/v1/limits",
+      "scope": "server"
+    },
+    {
+      "id": "limit-increase-request",
+      "name": "Ask for a higher rate limit and list the requests",
+      "route": "POST /api/v1/limits/increase-requests",
+      "scope": "server"
+    },
+    {
+      "id": "plan-limit-error",
+      "name": "A create past a plan's limit is a typed error (402 plan_limit_reached) with resource, limit, used, plan and upgradeUrl",
+      "route": null,
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "org-limits": "readonly limits = {",
+        "limit-increase-request": "requestIncrease: (b: {",
+        "plan-limit-error": "export class PlanLimitReachedError"
+      },
+      "since": {
+        "org-limits": "unreleased",
+        "limit-increase-request": "unreleased",
+        "plan-limit-error": "unreleased"
+      }
+    }
+  }
+}
