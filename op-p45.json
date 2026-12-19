@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "account-import",
+      "scope": "server",
+      "name": "Account import: load an account export (format v2) into an empty organisation from a bucket connection or a manifest URL, scope config or all, with the credentials to create again",
+      "route": "POST|GET /api/v1/account/imports, GET|DELETE /api/v1/account/imports/{id}"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "account-import": "readonly accountImport = {"
+      }
+    }
+  }
+}
