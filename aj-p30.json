@@ -1,0 +1,58 @@
+{
+  "features": [
+    {
+      "id": "flag-bucket-group",
+      "name": "Bucket a flag by group (bucket_by group:<kind>): everyone in one group gets one variant; the exposure names group_kind and group_id",
+      "route": "GET /v1/flags",
+      "scope": "client"
+    },
+    {
+      "id": "flag-semver-time-ops",
+      "name": "Flag rule operators semver_gte, semver_lt, semver_eq, before and after, and the min_sdk marker (flags SDK level 3)",
+      "route": "GET /v1/flags",
+      "scope": "client"
+    },
+    {
+      "id": "flag-max-age",
+      "name": "flagsMaxAgeMs: a flag document older than the max age (default 30 s) is revalidated on the next evaluation",
+      "route": "GET /v1/flags",
+      "scope": "client"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "flag-bucket-group": "groups?: Record<string, string> | undefined;",
+        "flag-semver-time-ops": "export const FLAGS_SDK_LEVEL = 3;",
+        "flag-max-age": "flagsMaxAgeMs?: number;"
+      },
+      "since": {
+        "flag-bucket-group": "unreleased",
+        "flag-semver-time-ops": "unreleased",
+        "flag-max-age": "unreleased"
+      }
+    },
+    "node": {
+      "symbols": {
+        "flag-bucket-group": "groups?: Record<string, string> | undefined;",
+        "flag-semver-time-ops": "export const FLAGS_SDK_LEVEL = 3;"
+      },
+      "since": {
+        "flag-bucket-group": "unreleased",
+        "flag-semver-time-ops": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "flag-bucket-group": "export function groupOf(",
+        "flag-semver-time-ops": "export const FLAGS_SDK_LEVEL = 3;",
+        "flag-max-age": "export class FlagsAge {"
+      },
+      "since": {
+        "flag-bucket-group": "unreleased",
+        "flag-semver-time-ops": "unreleased",
+        "flag-max-age": "unreleased"
+      }
+    }
+  }
+}
