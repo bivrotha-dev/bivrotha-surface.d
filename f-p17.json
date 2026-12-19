@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "effects",
+      "scope": "server",
+      "name": "Effects: an event or an import run may update everything and send nothing (all, profile_only, none); detection on late events",
+      "route": "POST /v1/import?effects="
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "effects": "export type Effects ="
+      }
+    }
+  }
+}
