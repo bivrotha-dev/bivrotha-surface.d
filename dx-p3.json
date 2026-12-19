@@ -1,0 +1,33 @@
+{
+  "features": [
+    {
+      "id": "consent-cookie",
+      "name": "Consent choice written to a first-party cookie for the server (bvr_consent)",
+      "route": null,
+      "scope": "client"
+    },
+    {
+      "id": "credential-prefix",
+      "name": "Credential kind checked by prefix (bvp_ public, bvk_ secret, bvpat_ management)",
+      "route": null
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "consent-cookie": "consentCookie?: boolean | string;",
+        "credential-prefix": "secret_key_in_client"
+      }
+    },
+    "node": {
+      "symbols": {
+        "credential-prefix": "not_a_management_token"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "credential-prefix": "secret_key_in_client"
+      }
+    }
+  }
+}
