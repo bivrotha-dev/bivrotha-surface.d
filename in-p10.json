@@ -1,0 +1,21 @@
+{
+  "features": [
+    {
+      "id": "subscriptions",
+      "name": "Per-channel subscription state: setSubscription(channel, state) stops or resumes email, SMS or push messaging for a person (messaging purpose)",
+      "route": "POST /v1/subscriptions",
+      "scope": "client"
+    },
+    {
+      "id": "subscriptions-server",
+      "name": "Set a person's channel state from a server, including bounced (subscriptions.set)",
+      "route": "POST /v1/subscriptions",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "js": { "symbols": { "subscriptions": "async setSubscription(" } },
+    "node": { "symbols": { "subscriptions-server": "readonly subscriptions = {" } },
+    "react-native": { "symbols": { "subscriptions": "async setSubscription(" } }
+  }
+}
