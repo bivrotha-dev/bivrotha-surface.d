@@ -1,0 +1,26 @@
+{
+  "features": [
+    {
+      "id": "schema-version-pin",
+      "name": "Pin an event to a major version of its registered schema (omitted = latest)",
+      "route": "POST /v1/events or /v1/batch (schemaVersion)"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "schema-version-pin": "schemaVersions"
+      }
+    },
+    "node": {
+      "symbols": {
+        "schema-version-pin": "schemaVersions"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "schema-version-pin": "schemaVersions"
+      }
+    }
+  }
+}
