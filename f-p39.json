@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "webhook-rotation",
+      "scope": "server",
+      "name": "Verify a webhook signed with two secrets during a rotation (any v1 in the header matches)",
+      "route": "POST /api/v1/destinations/{id}/rotate-secret"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "webhook-rotation": "export async function verifyWebhook("
+      },
+      "since": {
+        "webhook-rotation": "unreleased"
+      }
+    }
+  }
+}
