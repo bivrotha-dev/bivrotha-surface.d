@@ -1,0 +1,19 @@
+{
+  "features": [
+    {
+      "id": "feature-label",
+      "name": "Feature label: intent and lifecycle come with the org's label next to the number",
+      "route": "GET /v1/profiles/{subject}/features"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "since": {
+        "feature-label": "unreleased"
+      },
+      "symbols": {
+        "feature-label": "async function featuresLabelled("
+      }
+    }
+  }
+}
