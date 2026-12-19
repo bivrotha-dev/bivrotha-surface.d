@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "policy-version",
+      "name": "Policy version on the 202 and on an event's fate",
+      "route": "POST /v1/events",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "policy-version": "policyVersion: number;"
+      }
+    }
+  }
+}
