@@ -12,41 +12,6 @@
       "symbols": {
         "erase-cap": "erase_rate_limited"
       }
-    },
-    "py": {
-      "symbols": {
-        "erase-cap": "erase_rate_limited"
-      }
-    },
-    "go": {
-      "symbols": {
-        "erase-cap": "erase_rate_limited"
-      }
-    },
-    "ruby": {
-      "symbols": {
-        "erase-cap": "erase_rate_limited"
-      }
-    },
-    "php": {
-      "symbols": {
-        "erase-cap": "erase_rate_limited"
-      }
-    },
-    "java": {
-      "symbols": {
-        "erase-cap": "erase_rate_limited"
-      }
-    },
-    "dotnet": {
-      "symbols": {
-        "erase-cap": "erase_rate_limited"
-      }
-    },
-    "rust": {
-      "symbols": {
-        "erase-cap": "erase_rate_limited"
-      }
     }
   }
 }
