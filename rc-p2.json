@@ -65,6 +65,7 @@
       "label": "Widgets (@bivrotha/widgets)",
       "kind": "browser",
       "registry": "npm `@bivrotha/widgets`",
+      "install": "vendor a built file from https://github.com/bivrotha-dev/bivrotha-widgets",
       "manifest": {
         "file": "package.json",
         "version": "\"version\": \"(.+?)\""
