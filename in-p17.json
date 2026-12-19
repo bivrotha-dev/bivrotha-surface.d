@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "connectors-backfill",
+      "scope": "server",
+      "name": "Connector history backfill: start with a restricted read key and follow it (POST/GET /connectors/{connector}/{sourceKey}/backfill)",
+      "route": "POST/GET /api/v1/connectors/{connector}/{sourceKey}/backfill"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "connectors-backfill": "backfillStatus: (connector: string, sourceKey: string, jobId?: string)"
+      }
+    }
+  }
+}
