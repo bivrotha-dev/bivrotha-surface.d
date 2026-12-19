@@ -3,6 +3,6 @@
     {"id": "cmp-category-map", "scope": "client", "name": "Consent gate over banner categories (cmpGate category map and the custom network category ids)", "route": null}
   ],
   "sdks": {
-    "js": {"symbols": {"cmp-category-map": "nativeFirst?: boolean;"}}
+    "js": {"symbols": {"cmp-category-map": {"symbol": "nativeFirst?: boolean;", "since": "unreleased"}}}
   }
 }

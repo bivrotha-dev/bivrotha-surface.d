@@ -9,6 +9,7 @@
   ],
   "sdks": {
     "node": {
+      "since": {"effects": "unreleased"},
       "symbols": {
         "effects": "export type Effects ="
       }

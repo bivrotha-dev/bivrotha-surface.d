@@ -18,38 +18,45 @@
   ],
   "sdks": {
     "js": {
+      "since": {"recommend-response": "0.4.1", "card-template": "unreleased"},
       "symbols": {
         "recommend-response": "export function withResponse<",
         "card-template": "export function renderTemplate("
       }
     },
     "node": {
+      "since": {"recommend-response": "unreleased"},
       "symbols": {
         "recommend-response": "recommend(req: RecommendRequest)"
       }
     },
     "react-native": {
+      "since": {"recommend-response": "0.3.0", "recommend-hook": "unreleased"},
       "symbols": {
         "recommend-response": "async recommendations(",
         "recommend-hook": "export function useRecommendations<"
       }
     },
     "swift": {
+      "since": {"recommend-response": "unreleased"},
       "symbols": {
         "recommend-response": "public func recommendations("
       }
     },
     "kotlin": {
+      "since": {"recommend-response": "unreleased"},
       "symbols": {
         "recommend-response": "fun recommendations("
       }
     },
     "flutter": {
+      "since": {"recommend-response": "unreleased"},
       "symbols": {
         "recommend-response": "Future<Recommendations> recommendations("
       }
     },
     "unity": {
+      "since": {"recommend-response": "unreleased"},
       "symbols": {
         "recommend-response": "RecommendationsAsync("
       }
@@ -62,6 +69,7 @@
         "file": "package.json",
         "version": "\"version\": \"(.+?)\""
       },
+      "since": {"recommend": "unreleased", "recommend-response": "0.5.0", "card-template": "0.5.0"},
       "symbols": {
         "recommend": "recommend(o: RecommendOpts)",
         "recommend-response": "export type Recs",

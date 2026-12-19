@@ -7,6 +7,7 @@
   ],
   "sdks": {
     "node": {
+      "since": {"versions.list": "unreleased", "versions.get": "unreleased", "versions.revert": "unreleased", "audit.revert": "unreleased"},
       "symbols": {
         "versions.list": "readonly versions = {",
         "versions.get": "get: (kind: string, name: string, version: number",

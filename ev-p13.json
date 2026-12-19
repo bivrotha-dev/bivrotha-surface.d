@@ -9,6 +9,7 @@
   ],
   "sdks": {
     "node": {
+      "since": {"rules-registry": "unreleased"},
       "symbols": {
         "rules-registry": "rules = ("
       }

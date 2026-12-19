@@ -1,1 +1,12 @@
-{"sdks": {"ruby": {"symbols": {"consent-get": "def consent_get("}}}}
+{
+  "sdks": {
+    "ruby": {
+      "symbols": {
+        "consent-get": {
+          "symbol": "def consent_get(",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}

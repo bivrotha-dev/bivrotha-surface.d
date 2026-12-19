@@ -26,6 +26,7 @@
   ],
   "sdks": {
     "node": {
+      "since": {"preference-set-at": "unreleased", "preference-clear-source": "unreleased", "preferences-batch": "unreleased", "change-detail-types": "unreleased"},
       "symbols": {
         "preference-set-at": "setAt?: string | Date;",
         "preference-clear-source": "PreferenceClearSource",
@@ -34,11 +35,13 @@
       }
     },
     "js": {
+      "since": {"preference-clear-source": "unreleased"},
       "symbols": {
         "preference-clear-source": "clear: (o: { source?: string } = {})"
       }
     },
     "react-native": {
+      "since": {"preference-clear-source": "unreleased"},
       "symbols": {
         "preference-clear-source": "clear: (o: { source?: string } = {})"
       }

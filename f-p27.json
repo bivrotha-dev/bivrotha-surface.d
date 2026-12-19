@@ -3,19 +3,19 @@
     {"id": "trace", "name": "W3C trace context: a valid traceparent is attached to the event (per event or from the request), an invalid one is not sent", "route": "POST /v1/events"}
   ],
   "sdks": {
-    "js": {"symbols": {"trace": "export function eventTraceparent("}},
-    "node": {"symbols": {"trace": "export function pickTraceparent("}},
-    "react-native": {"symbols": {"trace": "export function eventTraceparent("}},
-    "swift": {"symbols": {"trace": "func validTraceparent("}},
-    "kotlin": {"symbols": {"trace": "fun validTraceparent("}},
-    "flutter": {"symbols": {"trace": "validTraceparent("}},
-    "unity": {"symbols": {"trace": "ValidTraceparent("}},
-    "py": {"symbols": {"trace": "def valid_traceparent("}},
-    "go": {"symbols": {"trace": "func ValidTraceparent("}},
-    "ruby": {"symbols": {"trace": "def valid_traceparent"}},
-    "php": {"symbols": {"trace": "function validTraceparent("}},
-    "java": {"symbols": {"trace": "validTraceparent("}},
-    "dotnet": {"symbols": {"trace": "ValidTraceparent("}},
-    "rust": {"symbols": {"trace": "pub fn valid_traceparent("}}
+    "js": {"symbols": {"trace": {"symbol": "export function eventTraceparent(", "since": "unreleased"}}},
+    "node": {"symbols": {"trace": {"symbol": "export function pickTraceparent(", "since": "unreleased"}}},
+    "react-native": {"symbols": {"trace": {"symbol": "export function eventTraceparent(", "since": "unreleased"}}},
+    "swift": {"symbols": {"trace": {"symbol": "func validTraceparent(", "since": "unreleased"}}},
+    "kotlin": {"symbols": {"trace": {"symbol": "fun validTraceparent(", "since": "unreleased"}}},
+    "flutter": {"symbols": {"trace": {"symbol": "validTraceparent(", "since": "unreleased"}}},
+    "unity": {"symbols": {"trace": {"symbol": "ValidTraceparent(", "since": "unreleased"}}},
+    "py": {"symbols": {"trace": {"symbol": "def valid_traceparent(", "since": "unreleased"}}},
+    "go": {"symbols": {"trace": {"symbol": "func ValidTraceparent(", "since": "unreleased"}}},
+    "ruby": {"symbols": {"trace": {"symbol": "def valid_traceparent", "since": "unreleased"}}},
+    "php": {"symbols": {"trace": {"symbol": "function validTraceparent(", "since": "unreleased"}}},
+    "java": {"symbols": {"trace": {"symbol": "validTraceparent(", "since": "unreleased"}}},
+    "dotnet": {"symbols": {"trace": {"symbol": "ValidTraceparent(", "since": "unreleased"}}},
+    "rust": {"symbols": {"trace": {"symbol": "pub fn valid_traceparent(", "since": "unreleased"}}}
   }
 }

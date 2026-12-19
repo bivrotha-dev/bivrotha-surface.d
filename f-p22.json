@@ -4,7 +4,7 @@
     {"id": "rate-limit-backoff", "scope": "client", "name": "Back off while the edge reports RateLimit-Remaining 0 or answers 429", "route": null}
   ],
   "sdks": {
-    "node": {"symbols": {"rate-limit-state": "export class RateLimitError"}},
-    "js": {"symbols": {"rate-limit-backoff": "ratelimit-remaining"}}
+    "node": {"symbols": {"rate-limit-state": {"symbol": "export class RateLimitError", "since": "unreleased"}}},
+    "js": {"symbols": {"rate-limit-backoff": {"symbol": "ratelimit-remaining", "since": "0.4.1"}}}
   }
 }

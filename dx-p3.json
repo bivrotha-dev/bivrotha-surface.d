@@ -14,17 +14,20 @@
   ],
   "sdks": {
     "js": {
+      "since": {"consent-cookie": "0.4.1", "credential-prefix": "0.4.1"},
       "symbols": {
         "consent-cookie": "consentCookie?: boolean | string;",
         "credential-prefix": "secret_key_in_client"
       }
     },
     "node": {
+      "since": {"credential-prefix": "unreleased"},
       "symbols": {
         "credential-prefix": "not_a_management_token"
       }
     },
     "react-native": {
+      "since": {"credential-prefix": "unreleased"},
       "symbols": {
         "credential-prefix": "secret_key_in_client"
       }

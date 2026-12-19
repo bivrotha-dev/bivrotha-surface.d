@@ -1,1 +1,12 @@
-{"sdks": {"php": {"symbols": {"consent-get": "public function consentGet("}}}}
+{
+  "sdks": {
+    "php": {
+      "symbols": {
+        "consent-get": {
+          "symbol": "public function consentGet(",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}

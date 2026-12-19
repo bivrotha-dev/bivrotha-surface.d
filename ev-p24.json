@@ -9,6 +9,7 @@
   ],
   "sdks": {
     "node": {
+      "since": {"policy-version": "unreleased"},
       "symbols": {
         "policy-version": "policyVersion: number;"
       }

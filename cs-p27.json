@@ -6,10 +6,11 @@
   ],
   "sdks": {
     "node": {
+      "since": {"sensitive-terms": "unreleased", "sensitivity-check": "unreleased", "item-fields": "unreleased"},
       "symbols": {
         "sensitive-terms": "sensitiveTerms(o?: { version?: number })",
         "sensitivity-check": "checkSensitivity(b: { attributes: Record<string, unknown>; eventName?: string; locale?: string })",
-        "item-fields": "schemaSettings.put(b: { eventName: string; subjectMatter?: Record<string, \"item\"> })"
+        "item-fields": "put: (b: { eventName: string; subjectMatter?: Record<string, \"item\">"
       }
     }
   }

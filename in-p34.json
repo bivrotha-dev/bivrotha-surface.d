@@ -8,6 +8,6 @@
     }
   ],
   "sdks": {
-    "node": { "symbols": { "account-export": "readonly accountExport = {" } }
+    "node": { "symbols": { "account-export": {"symbol": "readonly accountExport = {", "since": "unreleased"} } }
   }
 }

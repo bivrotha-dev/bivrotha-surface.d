@@ -14,8 +14,8 @@
     }
   ],
   "sdks": {
-    "js": {"symbols": {"preference-warnings": "export type PreferenceWarning = {"}},
-    "react-native": {"symbols": {"preference-warnings": "export type PreferenceWarning = {"}},
-    "node": {"symbols": {"preference-warnings-server": "put: async ("}}
+    "js": {"symbols": {"preference-warnings": {"symbol": "export type PreferenceWarning = {", "since": "unreleased"}}},
+    "react-native": {"symbols": {"preference-warnings": {"symbol": "export type PreferenceWarning = {", "since": "unreleased"}}},
+    "node": {"symbols": {"preference-warnings-server": {"symbol": "put: async (", "since": "unreleased"}}}
   }
 }

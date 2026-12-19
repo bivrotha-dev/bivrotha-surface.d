@@ -3,6 +3,6 @@
     {"id": "webhook-delivery", "scope": "server", "name": "Read the standard delivery headers of a webhook (delivery id, attempt, event, payload version)", "route": null}
   ],
   "sdks": {
-    "node": {"symbols": {"webhook-delivery": "export function parseDelivery("}}
+    "node": {"symbols": {"webhook-delivery": {"symbol": "export function parseDelivery(", "since": "unreleased"}}}
   }
 }
