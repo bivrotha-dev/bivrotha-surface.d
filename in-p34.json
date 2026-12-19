@@ -1,0 +1,13 @@
+{
+  "features": [
+    {
+      "id": "account-export",
+      "scope": "server",
+      "name": "Account export: schema, background export to a bucket or signed links, schedules, streamed export with scope, tables, since, gzip and consent",
+      "route": "GET /api/v1/account/export[/schema], POST|GET /api/v1/account/exports, GET|DELETE /api/v1/account/exports/{id}"
+    }
+  ],
+  "sdks": {
+    "node": { "symbols": { "account-export": "readonly accountExport = {" } }
+  }
+}
