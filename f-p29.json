@@ -1,0 +1,10 @@
+{
+  "features": [
+    {"id": "test-mode", "name": "Test mode switch (`test` option; BIVROTHA_TEST for server SDKs and the CLI; the edge keeps test events out of profiles, destinations, billing and the network)", "route": "?test=1 or X-Bivrotha-Test: 1 on every edge call"}
+  ],
+  "sdks": {
+    "js": {"symbols": {"test-mode": "opts.test ? \"&test=1\" : \"\""}},
+    "node": {"symbols": {"test-mode": "\"x-bivrotha-test\""}},
+    "react-native": {"symbols": {"test-mode": "\"x-bivrotha-test\""}}
+  }
+}
