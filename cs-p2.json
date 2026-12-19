@@ -15,7 +15,7 @@
   ],
   "sdks": {
     "node": {
-      "since": {"context-region": "unreleased", "gpc-stored": "unreleased"},
+      "since": {},
       "symbols": {
         "context-region": "subdivision?: string;",
         "gpc-stored": "gpc?: boolean;"

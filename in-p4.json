@@ -15,7 +15,7 @@
   ],
   "sdks": {
     "node": {
-      "since": {"destination-stats": "unreleased", "destination-delivery": "unreleased"},
+      "since": {},
       "symbols": {
         "destination-stats": "stats: (id: string, days?: number)",
         "destination-delivery": "delivery: (id: string, deliveryId: string)"

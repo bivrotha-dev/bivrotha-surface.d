@@ -35,7 +35,7 @@
         "card-template": "0.2.0",
         "cmp-category-map": "0.4.1",
         "consent-category-map": "0.4.1",
-        "consent-cookie": "unreleased",
+        "consent-cookie": "0.4.1",
         "credential-prefix": "0.4.1",
         "deprecation-warning": "0.4.1",
         "error-retry": "0.4.1",

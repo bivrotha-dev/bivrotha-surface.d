@@ -1,14 +1,44 @@
 {
   "features": [
-    {"id": "consent-signed-write", "scope": "server", "name": "Signed consent writes (receiptId, issuedAtMs, kid, signature: verified, not limited)", "route": "PUT /v1/consent/{subject}"},
-    {"id": "consent-keys", "scope": "server", "name": "Per-property consent signing keys (read, replace, test a webhook payload)", "route": "GET/PUT /api/v1/consent/cmp-keys, POST /api/v1/consent/cmp-keys/test"},
-    {"id": "consent-category-map", "scope": "client", "name": "CMP category map: the page's own category names mapped to purposes", "route": null}
+    {
+      "id": "consent-signed-write",
+      "scope": "server",
+      "name": "Signed consent writes (receiptId, issuedAtMs, kid, signature: verified, not limited)",
+      "route": "PUT /v1/consent/{subject}"
+    },
+    {
+      "id": "consent-keys",
+      "scope": "server",
+      "name": "Per-property consent signing keys (read, replace, test a webhook payload)",
+      "route": "GET/PUT /api/v1/consent/cmp-keys, POST /api/v1/consent/cmp-keys/test"
+    },
+    {
+      "id": "consent-category-map",
+      "scope": "client",
+      "name": "CMP category map: the page's own category names mapped to purposes",
+      "route": null
+    }
   ],
   "sdks": {
-    "node": {"symbols": {
-      "consent-signed-write": {"symbol": "sign?: ConsentSigner", "since": "unreleased"},
-      "consent-keys": {"symbol": "readonly consentKeys = {", "since": "unreleased"}
-    }},
-    "js": {"symbols": {"consent-category-map": {"symbol": "categoryMap?: Record<string, string[]>;", "since": "unreleased"}}}
+    "node": {
+      "symbols": {
+        "consent-signed-write": {
+          "symbol": "sign?: ConsentSigner",
+          "since": "0.4.0"
+        },
+        "consent-keys": {
+          "symbol": "readonly consentKeys = {",
+          "since": "0.4.0"
+        }
+      }
+    },
+    "js": {
+      "symbols": {
+        "consent-category-map": {
+          "symbol": "categoryMap?: Record<string, string[]>;",
+          "since": "0.4.1"
+        }
+      }
+    }
   }
 }

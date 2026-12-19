@@ -21,14 +21,16 @@
   ],
   "sdks": {
     "node": {
-      "since": {"event-exclude-from": "unreleased", "event-exclude": "unreleased"},
+      "since": {
+        "event-exclude-from": "unreleased"
+      },
       "symbols": {
         "event-exclude-from": "excludeFrom?: ExcludeFrom[];",
         "event-exclude": "exclude: (eventId: string, excludeFrom: ExcludeFrom[])"
       }
     },
     "js": {
-      "since": {"event-exclude-from-browser": "unreleased"},
+      "since": {},
       "symbols": {
         "event-exclude-from-browser": "export interface TrackOptions"
       }

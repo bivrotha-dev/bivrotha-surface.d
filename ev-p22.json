@@ -8,19 +8,19 @@
   ],
   "sdks": {
     "js": {
-      "since": {"schema-version-pin": "unreleased"},
+      "since": {},
       "symbols": {
         "schema-version-pin": "schemaVersions"
       }
     },
     "node": {
-      "since": {"schema-version-pin": "unreleased"},
+      "since": {},
       "symbols": {
         "schema-version-pin": "schemaVersions"
       }
     },
     "react-native": {
-      "since": {"schema-version-pin": "unreleased"},
+      "since": {},
       "symbols": {
         "schema-version-pin": "schemaVersions"
       }

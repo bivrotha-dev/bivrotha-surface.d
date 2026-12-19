@@ -9,7 +9,7 @@
   ],
   "sdks": {
     "node": {
-      "since": {"whoami": "unreleased"},
+      "since": {},
       "symbols": {
         "whoami": "whoami(): Promise<Whoami>"
       }

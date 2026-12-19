@@ -1,21 +1,123 @@
 {
   "features": [
-    {"id": "trace", "name": "W3C trace context: a valid traceparent is attached to the event (per event or from the request), an invalid one is not sent", "route": "POST /v1/events"}
+    {
+      "id": "trace",
+      "name": "W3C trace context: a valid traceparent is attached to the event (per event or from the request), an invalid one is not sent",
+      "route": "POST /v1/events"
+    }
   ],
   "sdks": {
-    "js": {"symbols": {"trace": {"symbol": "export function eventTraceparent(", "since": "unreleased"}}},
-    "node": {"symbols": {"trace": {"symbol": "export function pickTraceparent(", "since": "unreleased"}}},
-    "react-native": {"symbols": {"trace": {"symbol": "export function eventTraceparent(", "since": "unreleased"}}},
-    "swift": {"symbols": {"trace": {"symbol": "func validTraceparent(", "since": "unreleased"}}},
-    "kotlin": {"symbols": {"trace": {"symbol": "fun validTraceparent(", "since": "unreleased"}}},
-    "flutter": {"symbols": {"trace": {"symbol": "validTraceparent(", "since": "unreleased"}}},
-    "unity": {"symbols": {"trace": {"symbol": "ValidTraceparent(", "since": "unreleased"}}},
-    "py": {"symbols": {"trace": {"symbol": "def valid_traceparent(", "since": "unreleased"}}},
-    "go": {"symbols": {"trace": {"symbol": "func ValidTraceparent(", "since": "unreleased"}}},
-    "ruby": {"symbols": {"trace": {"symbol": "def valid_traceparent", "since": "unreleased"}}},
-    "php": {"symbols": {"trace": {"symbol": "function validTraceparent(", "since": "unreleased"}}},
-    "java": {"symbols": {"trace": {"symbol": "validTraceparent(", "since": "unreleased"}}},
-    "dotnet": {"symbols": {"trace": {"symbol": "ValidTraceparent(", "since": "unreleased"}}},
-    "rust": {"symbols": {"trace": {"symbol": "pub fn valid_traceparent(", "since": "unreleased"}}}
+    "js": {
+      "symbols": {
+        "trace": {
+          "symbol": "export function eventTraceparent(",
+          "since": "0.4.1"
+        }
+      }
+    },
+    "node": {
+      "symbols": {
+        "trace": {
+          "symbol": "export function pickTraceparent(",
+          "since": "0.4.0"
+        }
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "trace": {
+          "symbol": "export function eventTraceparent(",
+          "since": "0.5.0"
+        }
+      }
+    },
+    "swift": {
+      "symbols": {
+        "trace": {
+          "symbol": "func validTraceparent(",
+          "since": "unreleased"
+        }
+      }
+    },
+    "kotlin": {
+      "symbols": {
+        "trace": {
+          "symbol": "fun validTraceparent(",
+          "since": "unreleased"
+        }
+      }
+    },
+    "flutter": {
+      "symbols": {
+        "trace": {
+          "symbol": "validTraceparent(",
+          "since": "unreleased"
+        }
+      }
+    },
+    "unity": {
+      "symbols": {
+        "trace": {
+          "symbol": "ValidTraceparent(",
+          "since": "unreleased"
+        }
+      }
+    },
+    "py": {
+      "symbols": {
+        "trace": {
+          "symbol": "def valid_traceparent(",
+          "since": "unreleased"
+        }
+      }
+    },
+    "go": {
+      "symbols": {
+        "trace": {
+          "symbol": "func ValidTraceparent(",
+          "since": "unreleased"
+        }
+      }
+    },
+    "ruby": {
+      "symbols": {
+        "trace": {
+          "symbol": "def valid_traceparent",
+          "since": "unreleased"
+        }
+      }
+    },
+    "php": {
+      "symbols": {
+        "trace": {
+          "symbol": "function validTraceparent(",
+          "since": "unreleased"
+        }
+      }
+    },
+    "java": {
+      "symbols": {
+        "trace": {
+          "symbol": "validTraceparent(",
+          "since": "unreleased"
+        }
+      }
+    },
+    "dotnet": {
+      "symbols": {
+        "trace": {
+          "symbol": "ValidTraceparent(",
+          "since": "unreleased"
+        }
+      }
+    },
+    "rust": {
+      "symbols": {
+        "trace": {
+          "symbol": "pub fn valid_traceparent(",
+          "since": "unreleased"
+        }
+      }
+    }
   }
 }

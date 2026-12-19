@@ -1,10 +1,35 @@
 {
   "features": [
-    {"id": "item-vectors", "name": "Item vectors in recommend: weights.vector, candidates[].vector, reason.signal, fallback vector_unavailable (typed requests)", "route": "POST /v1/recommend"}
+    {
+      "id": "item-vectors",
+      "name": "Item vectors in recommend: weights.vector, candidates[].vector, reason.signal, fallback vector_unavailable (typed requests)",
+      "route": "POST /v1/recommend"
+    }
   ],
   "sdks": {
-    "js": {"symbols": {"item-vectors": {"symbol": "weights?: { vector?: number }", "since": "unreleased"}}},
-    "node": {"symbols": {"item-vectors": {"symbol": "weights?: { vector?: number }", "since": "unreleased"}}},
-    "react-native": {"symbols": {"item-vectors": {"symbol": "weights?: { vector?: number }", "since": "unreleased"}}}
+    "js": {
+      "symbols": {
+        "item-vectors": {
+          "symbol": "weights?: { vector?: number }",
+          "since": "0.4.1"
+        }
+      }
+    },
+    "node": {
+      "symbols": {
+        "item-vectors": {
+          "symbol": "weights?: { vector?: number }",
+          "since": "0.4.0"
+        }
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "item-vectors": {
+          "symbol": "weights?: { vector?: number }",
+          "since": "0.5.0"
+        }
+      }
+    }
   }
 }

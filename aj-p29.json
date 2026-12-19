@@ -21,14 +21,14 @@
   ],
   "sdks": {
     "js": {
-      "since": {"flag-purpose": "unreleased", "flag-bucket-id": "unreleased"},
+      "since": {},
       "symbols": {
         "flag-purpose": "purpose?: \"personalization\" | \"necessary\";",
         "flag-bucket-id": "bucket_id?: string | undefined;"
       }
     },
     "node": {
-      "since": {"flag-purpose": "unreleased", "flag-bucket-id": "unreleased", "flag-subject-lookup": "unreleased"},
+      "since": {},
       "symbols": {
         "flag-purpose": "purpose?: \"personalization\" | \"necessary\";",
         "flag-bucket-id": "bucketId?: string | undefined;",
@@ -36,7 +36,7 @@
       }
     },
     "react-native": {
-      "since": {"flag-purpose": "unreleased", "flag-bucket-id": "unreleased"},
+      "since": {},
       "symbols": {
         "flag-purpose": "purpose?: \"personalization\" | \"necessary\";",
         "flag-bucket-id": "bucket_id?: string | undefined;"

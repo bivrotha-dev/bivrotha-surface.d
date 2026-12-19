@@ -1,10 +1,35 @@
 {
   "features": [
-    {"id": "test-mode", "name": "Test mode switch (`test` option; BIVROTHA_TEST for server SDKs and the CLI; the edge keeps test events out of profiles, destinations, billing and the network)", "route": "?test=1 or X-Bivrotha-Test: 1 on every edge call"}
+    {
+      "id": "test-mode",
+      "name": "Test mode switch (`test` option; BIVROTHA_TEST for server SDKs and the CLI; the edge keeps test events out of profiles, destinations, billing and the network)",
+      "route": "?test=1 or X-Bivrotha-Test: 1 on every edge call"
+    }
   ],
   "sdks": {
-    "js": {"symbols": {"test-mode": {"symbol": "opts.test ? \"&test=1\" : \"\"", "since": "unreleased"}}},
-    "node": {"symbols": {"test-mode": {"symbol": "\"x-bivrotha-test\"", "since": "unreleased"}}},
-    "react-native": {"symbols": {"test-mode": {"symbol": "\"x-bivrotha-test\"", "since": "unreleased"}}}
+    "js": {
+      "symbols": {
+        "test-mode": {
+          "symbol": "opts.test ? \"&test=1\" : \"\"",
+          "since": "0.4.1"
+        }
+      }
+    },
+    "node": {
+      "symbols": {
+        "test-mode": {
+          "symbol": "\"x-bivrotha-test\"",
+          "since": "0.4.0"
+        }
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "test-mode": {
+          "symbol": "\"x-bivrotha-test\"",
+          "since": "0.5.0"
+        }
+      }
+    }
   }
 }

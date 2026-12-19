@@ -36,15 +36,15 @@
       "symbols": {
         "preferences-group": {
           "symbol": "export interface PreferenceOptions {",
-          "since": "unreleased"
+          "since": "0.4.1"
         },
         "preferences-topics": {
           "symbol": "async topics(): Promise<TopicList> {",
-          "since": "unreleased"
+          "since": "0.4.1"
         },
         "preferences-pause": {
           "symbol": "pause: (until: Date | string) =>",
-          "since": "unreleased"
+          "since": "0.4.1"
         }
       }
     },
@@ -52,11 +52,11 @@
       "symbols": {
         "unsubscribe-token": {
           "symbol": "unsubscribeToken(",
-          "since": "unreleased"
+          "since": "0.4.0"
         },
         "revoke-scope": {
           "symbol": "scope?: \"org\" | `group:${string}`",
-          "since": "unreleased"
+          "since": "0.4.0"
         }
       }
     },
@@ -64,15 +64,15 @@
       "symbols": {
         "preferences-group": {
           "symbol": "export interface PreferenceOptions {",
-          "since": "unreleased"
+          "since": "0.5.0"
         },
         "preferences-topics": {
           "symbol": "async topics(): Promise<TopicList> {",
-          "since": "unreleased"
+          "since": "0.5.0"
         },
         "preferences-pause": {
           "symbol": "pause: (until: Date | string) =>",
-          "since": "unreleased"
+          "since": "0.5.0"
         }
       }
     }

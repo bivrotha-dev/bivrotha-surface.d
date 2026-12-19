@@ -14,13 +14,13 @@
   ],
   "sdks": {
     "js": {
-      "since": {"profile-sections": "unreleased"},
+      "since": {},
       "symbols": {
         "profile-sections": "applyProfileOptions"
       }
     },
     "node": {
-      "since": {"profile-sections": "unreleased", "group-list-filters": "unreleased"},
+      "since": {},
       "symbols": {
         "profile-sections": "sectionOptionParams",
         "group-list-filters": "groupListQuery"

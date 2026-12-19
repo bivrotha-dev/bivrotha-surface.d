@@ -13,7 +13,25 @@
     }
   ],
   "sdks": {
-    "js": {"symbols": {"deprecation-warning": {"symbol": "export function warnOnce(", "since": "unreleased"}}},
-    "node": {"symbols": {"deprecation-warning": {"symbol": "export function warnOnce(", "since": "unreleased"}, "deprecations-list": {"symbol": "readonly deprecations = {", "since": "unreleased"}}}
+    "js": {
+      "symbols": {
+        "deprecation-warning": {
+          "symbol": "export function warnOnce(",
+          "since": "0.4.1"
+        }
+      }
+    },
+    "node": {
+      "symbols": {
+        "deprecation-warning": {
+          "symbol": "export function warnOnce(",
+          "since": "0.4.0"
+        },
+        "deprecations-list": {
+          "symbol": "readonly deprecations = {",
+          "since": "0.4.0"
+        }
+      }
+    }
   }
 }

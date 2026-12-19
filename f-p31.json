@@ -39,7 +39,11 @@
   ],
   "sdks": {
     "js": {
-      "since": {"batch-sent-at": "0.4.1", "worker-entry": "0.4.1", "expired-drop": "0.4.1"},
+      "since": {
+        "batch-sent-at": "0.4.1",
+        "worker-entry": "0.4.1",
+        "expired-drop": "0.4.1"
+      },
       "symbols": {
         "batch-sent-at": "toWireBatch(batch, new Date().toISOString())",
         "worker-entry": "export function createWorkerClient(",
@@ -54,7 +58,11 @@
         "runtime": "Expo Go and development builds",
         "engines": "Hermes and JSC"
       },
-      "since": {"batch-sent-at": "unreleased", "route-template-screens": "unreleased", "feature-switches": "unreleased", "initial-consent": "unreleased", "expired-drop": "unreleased"},
+      "since": {
+        "batch-sent-at": "unreleased",
+        "route-template-screens": "unreleased",
+        "expired-drop": "unreleased"
+      },
       "symbols": {
         "batch-sent-at": "body: JSON.stringify(toWireBatch(events, sentAt))",
         "route-template-screens": "export function segmentScreenTracker(",

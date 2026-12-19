@@ -8,85 +8,71 @@
   ],
   "sdks": {
     "js": {
-      "since": {"error-retry": "unreleased"},
       "symbols": {
         "error-retry": "retryAfter?: number"
       }
     },
     "node": {
-      "since": {"error-retry": "unreleased"},
       "symbols": {
         "error-retry": "bodyRetryable"
       }
     },
     "react-native": {
-      "since": {"error-retry": "unreleased"},
       "symbols": {
         "error-retry": "readonly retryAfter?: number"
       }
     },
     "py": {
-      "since": {"error-retry": "unreleased"},
       "symbols": {
         "error-retry": "self.retry_after"
       }
     },
     "go": {
-      "since": {"error-retry": "unreleased"},
       "symbols": {
         "error-retry": "RetryAfter int"
       }
     },
     "ruby": {
-      "since": {"error-retry": "unreleased"},
       "symbols": {
         "error-retry": ":retry_after"
       }
     },
     "php": {
-      "since": {"error-retry": "unreleased"},
       "symbols": {
         "error-retry": "public readonly int $retryAfter"
       }
     },
     "java": {
-      "since": {"error-retry": "unreleased"},
       "symbols": {
         "error-retry": "public long retryAfter()"
       }
     },
     "dotnet": {
-      "since": {"error-retry": "unreleased"},
       "symbols": {
         "error-retry": "public int RetryAfter"
       }
     },
     "rust": {
-      "since": {"error-retry": "unreleased"},
       "symbols": {
         "error-retry": "pub fn retry_after("
       }
     },
     "flutter": {
-      "since": {"error-retry": "unreleased"},
       "symbols": {
         "error-retry": "bool _retryable("
       }
     },
     "swift": {
-      "since": {"error-retry": "unreleased"},
       "symbols": {
         "error-retry": "retryAfter: Int?"
       }
     },
     "kotlin": {
-      "since": {"error-retry": "unreleased"},
       "symbols": {
         "error-retry": "val retryAfter: Int?"
       }
     },
     "unity": {
-      "since": {"error-retry": "unreleased"},
       "symbols": {
         "error-retry": "public int? RetryAfter"
       }

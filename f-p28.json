@@ -9,7 +9,7 @@
   ],
   "sdks": {
     "node": {
-      "since": {"dry-run": "unreleased"},
+      "since": {},
       "symbols": {
         "dry-run": "dryRun?: boolean"
       }

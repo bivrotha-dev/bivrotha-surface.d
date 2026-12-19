@@ -1,16 +1,104 @@
 {
   "features": [
-    {"id": "app-context", "scope": "client", "name": "Typed app context (context.surface, app, os, device, screen, network, campaign)", "route": "POST /v1/batch (context)"},
-    {"id": "session-id", "scope": "client", "name": "Session id sent as context.sessionId, rolled on the property's session timeout (sdk-config sessionTimeoutSeconds)", "route": "GET /v1/sdk-config"},
-    {"id": "context-passthrough", "scope": "server", "name": "A caller-given typed context and session id are passed through on events", "route": "POST /v1/events (context)"}
+    {
+      "id": "app-context",
+      "scope": "client",
+      "name": "Typed app context (context.surface, app, os, device, screen, network, campaign)",
+      "route": "POST /v1/batch (context)"
+    },
+    {
+      "id": "session-id",
+      "scope": "client",
+      "name": "Session id sent as context.sessionId, rolled on the property's session timeout (sdk-config sessionTimeoutSeconds)",
+      "route": "GET /v1/sdk-config"
+    },
+    {
+      "id": "context-passthrough",
+      "scope": "server",
+      "name": "A caller-given typed context and session id are passed through on events",
+      "route": "POST /v1/events (context)"
+    }
   ],
   "sdks": {
-    "js": {"symbols": {"app-context": {"symbol": "surface: opts.surface ?? \"web\"", "since": "unreleased"}, "session-id": {"symbol": "cfg.sessionTimeoutSeconds", "since": "unreleased"}}},
-    "react-native": {"symbols": {"app-context": {"symbol": "function hostContext(", "since": "unreleased"}, "session-id": {"symbol": "this.#cfg.sessionTimeoutSeconds", "since": "unreleased"}}},
-    "swift": {"symbols": {"app-context": {"symbol": "installSource", "since": "unreleased"}, "session-id": {"symbol": "sessionTimeoutSeconds", "since": "unreleased"}}},
-    "kotlin": {"symbols": {"app-context": {"symbol": "installSource", "since": "unreleased"}, "session-id": {"symbol": "sessionTimeoutSeconds", "since": "unreleased"}}},
-    "flutter": {"symbols": {"app-context": {"symbol": "installSource", "since": "unreleased"}, "session-id": {"symbol": "sessionTimeoutSeconds", "since": "unreleased"}}},
-    "unity": {"symbols": {"app-context": {"symbol": "installSource", "since": "unreleased"}, "session-id": {"symbol": "sessionTimeoutSeconds", "since": "unreleased"}}},
-    "node": {"symbols": {"context-passthrough": {"symbol": "function typedContext(", "since": "unreleased"}}}
+    "js": {
+      "symbols": {
+        "app-context": {
+          "symbol": "surface: opts.surface ?? \"web\"",
+          "since": "0.4.1"
+        },
+        "session-id": {
+          "symbol": "cfg.sessionTimeoutSeconds",
+          "since": "0.4.1"
+        }
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "app-context": {
+          "symbol": "function hostContext(",
+          "since": "0.5.0"
+        },
+        "session-id": {
+          "symbol": "this.#cfg.sessionTimeoutSeconds",
+          "since": "0.5.0"
+        }
+      }
+    },
+    "swift": {
+      "symbols": {
+        "app-context": {
+          "symbol": "installSource",
+          "since": "unreleased"
+        },
+        "session-id": {
+          "symbol": "sessionTimeoutSeconds",
+          "since": "unreleased"
+        }
+      }
+    },
+    "kotlin": {
+      "symbols": {
+        "app-context": {
+          "symbol": "installSource",
+          "since": "unreleased"
+        },
+        "session-id": {
+          "symbol": "sessionTimeoutSeconds",
+          "since": "unreleased"
+        }
+      }
+    },
+    "flutter": {
+      "symbols": {
+        "app-context": {
+          "symbol": "installSource",
+          "since": "unreleased"
+        },
+        "session-id": {
+          "symbol": "sessionTimeoutSeconds",
+          "since": "unreleased"
+        }
+      }
+    },
+    "unity": {
+      "symbols": {
+        "app-context": {
+          "symbol": "installSource",
+          "since": "unreleased"
+        },
+        "session-id": {
+          "symbol": "sessionTimeoutSeconds",
+          "since": "unreleased"
+        }
+      }
+    },
+    "node": {
+      "symbols": {
+        "context-passthrough": {
+          "symbol": "function typedContext(",
+          "since": "0.4.0"
+        }
+      }
+    }
   }
 }
