@@ -1,0 +1,24 @@
+{
+  "features": [
+    {"id": "flush-receipts", "scope": "client", "name": "flush() resolves with a receipt per event ({ accepted, quarantined, rejected, receipts, requestIds, sent, pending, reason }) and can wait for delivery", "route": "POST /v1/batch"},
+    {"id": "disabled-switch", "scope": "client", "name": "`disabled` init option: no storage, network, listeners or overlay; reads return their fallback", "route": null},
+    {"id": "test-kit", "scope": "client", "name": "In-memory edge and test instance for unit tests (@bivrotha/sdk/testing)", "route": null},
+    {"id": "diagnostics", "scope": "client", "name": "diagnostics(): the SDK's state (queue, last send, last error, consent, config) without a request", "route": null}
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "flush-receipts": "flush(o?: FlushOptions): Promise<FlushResult>;",
+        "disabled-switch": "if (opts.disabled) return noopClient(opts);",
+        "test-kit": "export function createTestInstance",
+        "diagnostics": "diagnostics(): Diagnostics;"
+      },
+      "since": {
+        "flush-receipts": "unreleased",
+        "disabled-switch": "unreleased",
+        "test-kit": "unreleased",
+        "diagnostics": "unreleased"
+      }
+    }
+  }
+}
