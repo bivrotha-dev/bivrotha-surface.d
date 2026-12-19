@@ -1,0 +1,26 @@
+{
+  "features": [
+    {
+      "id": "recommend-blend",
+      "name": "Re-rank blend: personalWeight, candidates[].score, item scores and relevance, knownOnly",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "recommend-blend": "personalWeight?: number;"
+      }
+    },
+    "node": {
+      "symbols": {
+        "recommend-blend": "personalWeight?: number;"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "recommend-blend": "personalWeight?: number;"
+      }
+    }
+  }
+}
