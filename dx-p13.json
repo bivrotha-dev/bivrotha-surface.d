@@ -25,6 +25,17 @@
         "flags-bootstrap": { "symbol": "async flagsDocument(", "since": "unreleased" }
       }
     },
+    "next": {
+      "symbols": {
+        "flags-bootstrap": { "symbol": "export async function serverBootstrap(", "since": "unreleased" }
+      }
+    },
+    "react": {
+      "symbols": {
+        "flags-sync": { "symbol": "export function useFlagValueResult", "since": "unreleased" },
+        "flags-bootstrap": { "symbol": "const bootVariants = (", "since": "unreleased" }
+      }
+    },
     "react-native": {
       "symbols": {
         "flags-sync": { "symbol": "flagSync<K extends FlagKey>(", "since": "unreleased" },
