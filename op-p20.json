@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "event-counts",
+      "name": "Count the events the edge accepted in a window, by status and hour or day",
+      "route": "GET /v1/events/counts",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "event-counts": "counts: (opts: EventCountsOptions"
+      }
+    }
+  }
+}
