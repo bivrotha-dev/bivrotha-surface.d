@@ -1,0 +1,18 @@
+{
+  "features": [
+    {"id": "versions.list", "scope": "server", "name": "Configuration history: list the versions of a resource, newest first", "route": "GET /api/v1/versions/{kind}/{name}"},
+    {"id": "versions.get", "scope": "server", "name": "Configuration history: one version with its value, optionally diffed against another", "route": "GET /api/v1/versions/{kind}/{name}/{n}"},
+    {"id": "versions.revert", "scope": "server", "name": "Configuration history: put a version back through the resource's own endpoint", "route": "POST /api/v1/versions/{kind}/{name}/{n}/revert"},
+    {"id": "audit.revert", "scope": "server", "name": "Undo one audit entry of a versioned resource", "route": "POST /api/v1/audit/{seq}/revert"}
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "versions.list": "readonly versions = {",
+        "versions.get": "get: (kind: string, name: string, version: number",
+        "versions.revert": "revert: (kind: string, name: string, version: number",
+        "audit.revert": "revert: (seq: number"
+      }
+    }
+  }
+}
