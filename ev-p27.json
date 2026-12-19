@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "receipt-sample-rate",
+      "name": "sampleRate on the receipt of a sampled or kept event (set by the edge, never by the sender)",
+      "route": "POST /v1/events",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "receipt-sample-rate": "sampleRate?: number;"
+      }
+    }
+  }
+}
