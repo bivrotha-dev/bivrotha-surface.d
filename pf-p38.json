@@ -1,0 +1,47 @@
+{
+  "features": [
+    {
+      "id": "preference-set-at",
+      "scope": "server",
+      "name": "Original time of a preference write (setAt): an import keeps its time and a newer stored value wins",
+      "route": "PUT /v1/profiles/{subject}/preferences"
+    },
+    {
+      "id": "preference-clear-source",
+      "name": "Clear preferences by source (stated by default; inferred, network, all or a list)",
+      "route": "DELETE /v1/profiles/{subject}/preferences"
+    },
+    {
+      "id": "preferences-batch",
+      "scope": "server",
+      "name": "Bulk preference write over the management API (up to 1000 people, a result per row)",
+      "route": "PUT /api/v1/profiles/preferences/batch"
+    },
+    {
+      "id": "change-detail-types",
+      "scope": "server",
+      "name": "Typed change detail per kind (preference_changed: key, before, after, source, actor, setAt) and the webhook form of a change",
+      "route": "GET /v1/profiles/changes"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "preference-set-at": "setAt?: string | Date;",
+        "preference-clear-source": "PreferenceClearSource",
+        "preferences-batch": "setBatch: (rows: PreferenceBatchRow[]",
+        "change-detail-types": "export type WebhookChange"
+      }
+    },
+    "js": {
+      "symbols": {
+        "preference-clear-source": "clear: (o: { source?: string } = {})"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "preference-clear-source": "clear: (o: { source?: string } = {})"
+      }
+    }
+  }
+}
