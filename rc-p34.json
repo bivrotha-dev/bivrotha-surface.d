@@ -1,0 +1,34 @@
+{
+  "features": [
+    {
+      "id": "recommend-query",
+      "name": "Search in recommend: query, searchId, offset and total, scores.query, strategy for_query",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "recommend-search-feedback",
+      "name": "Search feedback: searchId on searched, recommendation_shown and recommendation_clicked",
+      "route": "POST /v1/events or /v1/batch"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "recommend-query": "query?: string;",
+        "recommend-search-feedback": "searchId?: string;"
+      }
+    },
+    "node": {
+      "symbols": {
+        "recommend-query": "query?: string;",
+        "recommend-search-feedback": "searchId?: string;"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "recommend-query": "query?: string;",
+        "recommend-search-feedback": "searchId?: string;"
+      }
+    }
+  }
+}
