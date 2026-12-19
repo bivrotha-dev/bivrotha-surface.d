@@ -1,0 +1,33 @@
+{
+  "features": [
+    {
+      "id": "write-proof",
+      "scope": "client",
+      "name": "Write proof: visitorTokenProvider, X-Bivrotha-Visitor on writes, vt on beacon and image",
+      "route": null
+    },
+    {
+      "id": "pixel-referrer",
+      "scope": "client",
+      "name": "Image transport sends the page's origin as Referer (referrerPolicy origin)",
+      "route": null
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "write-proof": "visitorTokenProvider?: (anonymousId: string)",
+        "pixel-referrer": "img.referrerPolicy = \"origin\""
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "write-proof": "visitorTokenProvider?: (anonymousId: string)"
+      }
+    },
+    "swift": { "symbols": { "write-proof": "visitorTokenProvider" } },
+    "kotlin": { "symbols": { "write-proof": "visitorTokenProvider" } },
+    "flutter": { "symbols": { "write-proof": "visitorTokenProvider" } },
+    "unity": { "symbols": { "write-proof": "visitorTokenProvider" } }
+  }
+}
