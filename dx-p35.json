@@ -1,0 +1,14 @@
+{
+  "features": [
+    {
+      "id": "error-fix",
+      "name": "Error type exposes the body's fix (CLI command, API call, docs page) (DX-91)",
+      "route": null
+    }
+  ],
+  "sdks": {
+    "js": { "symbols": { "error-fix": "declare fix?: Fix" } },
+    "node": { "symbols": { "error-fix": "readonly fix?: Fix" } },
+    "react-native": { "symbols": { "error-fix": "readonly fix?: Fix" } }
+  }
+}
