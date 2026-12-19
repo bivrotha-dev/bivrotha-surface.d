@@ -23,6 +23,12 @@
    "scope": "server",
    "name": "Create a one-click unsubscribe link for a topic and channel (RFC 8058)",
    "route": "POST /v1/profiles/{subject}/preferences/unsubscribe-token"
+  },
+  {
+   "id": "revoke-scope",
+   "scope": "server",
+   "name": "Revoke one group's opt-in receipts (scope: group:<id>)",
+   "route": "POST /v1/consent/revoke"
   }
  ],
  "sdks": {
@@ -35,7 +41,8 @@
   },
   "node": {
    "symbols": {
-    "unsubscribe-token": "unsubscribeToken("
+    "unsubscribe-token": "unsubscribeToken(",
+    "revoke-scope": "scope?: \"org\" | `group:${string}`"
    }
   },
   "react-native": {
