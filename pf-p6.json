@@ -3,14 +3,12 @@
     {
       "id": "profile-conditional",
       "name": "Conditional profile reads (If-None-Match with the document etag; a 304 returns the kept document and costs no lookup)",
-      "route": "GET /v1/profiles/{subject}",
-      "scope": "server"
+      "route": "GET /v1/profiles/{subject}"
     },
     {
       "id": "profile-after-event",
-      "name": "Read your own write (afterEvent, waitMs on the profile document)",
-      "route": "GET /v1/profiles/{subject}",
-      "scope": "server"
+      "name": "Read your own write (afterEvent, waitMs on the profile document; public keys may use it)",
+      "route": "GET /v1/profiles/{subject}"
     },
     {
       "id": "profile-batch-chunking",
@@ -25,6 +23,16 @@
         "profile-conditional": "readonly #docs = new Map<string, { etag: string; doc: Profile }>();",
         "profile-after-event": "afterEvent?: string;",
         "profile-batch-chunking": "async profiles(subjects: string[], opts: ProfileOptions = {})"
+      }
+    },
+    "js": {
+      "symbols": {
+        "profile-after-event": "afterEvent?: string;"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "profile-after-event": "afterEvent?: string;"
       }
     }
   }
