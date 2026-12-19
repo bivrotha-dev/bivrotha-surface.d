@@ -11,6 +11,9 @@
     "node": {
       "symbols": {
         "events-replace": "replace: async ("
+      },
+      "since": {
+        "events-replace": "unreleased"
       }
     }
   }

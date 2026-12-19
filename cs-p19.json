@@ -32,6 +32,12 @@
         "dsr-decisions": "decide: (",
         "dsr-extend": "extend: (",
         "dsr-jurisdictions": "jurisdictions: ("
+      },
+      "since": {
+        "dsr-kinds": "unreleased",
+        "dsr-decisions": "unreleased",
+        "dsr-extend": "unreleased",
+        "dsr-jurisdictions": "unreleased"
       }
     }
   }

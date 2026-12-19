@@ -11,6 +11,9 @@
     "node": {
       "symbols": {
         "connectors-backfill": "backfillStatus: (connector: string, sourceKey: string, jobId?: string)"
+      },
+      "since": {
+        "connectors-backfill": "unreleased"
       }
     }
   }

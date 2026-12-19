@@ -17,16 +17,25 @@
     "node": {
       "symbols": {
         "trait-operators": "setOnce?: Record<string, TraitScalar | TraitScalar[]>;"
+      },
+      "since": {
+        "trait-operators": "unreleased"
       }
     },
     "js": {
       "symbols": {
         "trait-operators-client": "setOnce?: Record<string, TraitScalar | TraitScalar[]>;"
+      },
+      "since": {
+        "trait-operators-client": "unreleased"
       }
     },
     "react-native": {
       "symbols": {
         "trait-operators-client": "setOnce?: Record<string, TraitScalar | TraitScalar[]>;"
+      },
+      "since": {
+        "trait-operators-client": "unreleased"
       }
     }
   }

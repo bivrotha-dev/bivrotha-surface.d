@@ -8,8 +8,29 @@
     }
   ],
   "sdks": {
-    "node": { "symbols": { "api-version": "apiVersion?: string;" } },
-    "py": { "symbols": { "api-version": "api_version: str | None = None" } },
-    "go": { "symbols": { "api-version": "APIVersion string" } }
+    "node": {
+      "symbols": {
+        "api-version": "apiVersion?: string;"
+      },
+      "since": {
+        "api-version": "unreleased"
+      }
+    },
+    "py": {
+      "symbols": {
+        "api-version": "api_version: str | None = None"
+      },
+      "since": {
+        "api-version": "unreleased"
+      }
+    },
+    "go": {
+      "symbols": {
+        "api-version": "APIVersion string"
+      },
+      "since": {
+        "api-version": "unreleased"
+      }
+    }
   }
 }

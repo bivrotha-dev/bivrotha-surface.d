@@ -9,7 +9,7 @@
   "sdks": {
     "node": {
       "symbols": {
-        "recommend-device": "context?: { country?: string; subdivision?: string; device?: string }"
+        "recommend-device": "subdivision?: string; device?: string }"
       },
       "since": {
         "recommend-device": "unreleased"

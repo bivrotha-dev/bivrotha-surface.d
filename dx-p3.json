@@ -15,7 +15,7 @@
   "sdks": {
     "js": {
       "since": {
-        "credential-prefix": "0.4.1"
+        "credential-prefix": "unreleased"
       },
       "symbols": {
         "consent-cookie": "consentCookie?: boolean | string;",

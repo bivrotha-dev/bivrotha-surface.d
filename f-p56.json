@@ -8,8 +8,29 @@
     }
   ],
   "sdks": {
-    "js": { "symbols": { "profile-scope": "fail('scope is \"merged\" or \"property\"')" } },
-    "node": { "symbols": { "profile-scope": "out.push([\"scope\", o.scope])" } },
-    "react-native": { "symbols": { "profile-scope": "if (o.scope) q.push(`scope=${o.scope}`)" } }
+    "js": {
+      "symbols": {
+        "profile-scope": "fail('scope is \"merged\" or \"property\"')"
+      },
+      "since": {
+        "profile-scope": "unreleased"
+      }
+    },
+    "node": {
+      "symbols": {
+        "profile-scope": "out.push([\"scope\", o.scope])"
+      },
+      "since": {
+        "profile-scope": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "profile-scope": "if (o.scope) q.push(`scope=${o.scope}`)"
+      },
+      "since": {
+        "profile-scope": "unreleased"
+      }
+    }
   }
 }

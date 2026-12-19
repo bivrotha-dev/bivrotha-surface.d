@@ -18,6 +18,10 @@
       "symbols": {
         "destination-patch": "patch: (id: string, body: DestinationPatch)",
         "destination-test-subject": "test: (id: string, body: DestinationTest = {})"
+      },
+      "since": {
+        "destination-patch": "unreleased",
+        "destination-test-subject": "unreleased"
       }
     }
   }

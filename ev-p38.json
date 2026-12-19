@@ -9,55 +9,73 @@
   ],
   "sdks": {
     "js": {
-      "since": {"account-cap": "0.2.0"},
+      "since": {
+        "account-cap": "0.2.0"
+      },
       "symbols": {
         "account-cap": "maxAccountsPerDevice"
       }
     },
     "node": {
-      "since": {"alias-batch": "unreleased"},
+      "since": {
+        "alias-batch": "unreleased"
+      },
       "symbols": {
         "alias-batch": "async aliasBatch("
       }
     },
     "py": {
-      "since": {"alias-batch": "unreleased"},
+      "since": {
+        "alias-batch": "unreleased"
+      },
       "symbols": {
         "alias-batch": "def alias_batch("
       }
     },
     "go": {
-      "since": {"alias-batch": "unreleased"},
+      "since": {
+        "alias-batch": "unreleased"
+      },
       "symbols": {
         "alias-batch": "func (c *Client) AliasBatch("
       }
     },
     "ruby": {
-      "since": {"alias-batch": "unreleased"},
+      "since": {
+        "alias-batch": "unreleased"
+      },
       "symbols": {
         "alias-batch": "def alias_batch("
       }
     },
     "php": {
-      "since": {"alias-batch": "unreleased"},
+      "since": {
+        "alias-batch": "unreleased"
+      },
       "symbols": {
         "alias-batch": "public function aliasBatch("
       }
     },
     "java": {
-      "since": {"alias-batch": "unreleased"},
+      "since": {
+        "alias-batch": "unreleased"
+      },
       "symbols": {
         "alias-batch": "public Map<String, Object> aliasBatch("
       }
     },
     "dotnet": {
-      "since": {"alias-batch": "unreleased"},
+      "since": {
+        "alias-batch": "unreleased"
+      },
       "symbols": {
         "alias-batch": "AliasBatchAsync("
       }
     },
     "rust": {
-      "since": {"alias-batch": "unreleased"},
+      "since": {
+        "alias-batch": "unreleased"
+      },
       "symbols": {
         "alias-batch": "pub fn alias_batch("
       }

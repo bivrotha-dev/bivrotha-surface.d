@@ -40,9 +40,9 @@
   "sdks": {
     "js": {
       "since": {
-        "batch-sent-at": "0.4.1",
-        "worker-entry": "0.4.1",
-        "expired-drop": "0.4.1"
+        "batch-sent-at": "unreleased",
+        "worker-entry": "unreleased",
+        "expired-drop": "unreleased"
       },
       "symbols": {
         "batch-sent-at": "toWireBatch(batch, new Date().toISOString())",

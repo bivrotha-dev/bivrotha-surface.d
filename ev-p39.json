@@ -1,10 +1,20 @@
 {
   "features": [
-    {"id": "consent-effective", "scope": "server", "name": "Consent across linked ids explained: case, purposes in force and the governing receipt (effective)", "route": "GET /v1/consent/{subject}"}
+    {
+      "id": "consent-effective",
+      "scope": "server",
+      "name": "Consent across linked ids explained: case, purposes in force and the governing receipt (effective)",
+      "route": "GET /v1/consent/{subject}"
+    }
   ],
   "sdks": {
-    "node": {"symbols": {
-      "consent-effective": "effective?: EffectiveConsent;"
-    }}
+    "node": {
+      "symbols": {
+        "consent-effective": "effective?: EffectiveConsent;"
+      },
+      "since": {
+        "consent-effective": "unreleased"
+      }
+    }
   }
 }

@@ -11,6 +11,9 @@
     "node": {
       "symbols": {
         "destination-preview": "preview: (id: string, event?: Json)"
+      },
+      "since": {
+        "destination-preview": "unreleased"
       }
     }
   }

@@ -1,12 +1,31 @@
 {
   "features": [
-    {"id": "sensitive-terms", "scope": "server", "name": "Sensitive-term list (terms, languages, strength, version)", "route": "GET /api/v1/consent/sensitive-terms"},
-    {"id": "sensitivity-check", "scope": "server", "name": "Check a payload against the sensitive-term scan without storing it", "route": "POST /api/v1/events/sensitivity-check"},
-    {"id": "item-fields", "scope": "server", "name": "Schema settings subjectMatter: fields that describe an item, not the person", "route": "GET/PUT /api/v1/schemas/settings"}
+    {
+      "id": "sensitive-terms",
+      "scope": "server",
+      "name": "Sensitive-term list (terms, languages, strength, version)",
+      "route": "GET /api/v1/consent/sensitive-terms"
+    },
+    {
+      "id": "sensitivity-check",
+      "scope": "server",
+      "name": "Check a payload against the sensitive-term scan without storing it",
+      "route": "POST /api/v1/events/sensitivity-check"
+    },
+    {
+      "id": "item-fields",
+      "scope": "server",
+      "name": "Schema settings subjectMatter: fields that describe an item, not the person",
+      "route": "GET/PUT /api/v1/schemas/settings"
+    }
   ],
   "sdks": {
     "node": {
-      "since": {"sensitive-terms": "unreleased", "sensitivity-check": "unreleased", "item-fields": "unreleased"},
+      "since": {
+        "sensitive-terms": "unreleased",
+        "sensitivity-check": "unreleased",
+        "item-fields": "unreleased"
+      },
       "symbols": {
         "sensitive-terms": "sensitiveTerms(o?: { version?: number })",
         "sensitivity-check": "checkSensitivity(b: { attributes: Record<string, unknown>; eventName?: string; locale?: string })",

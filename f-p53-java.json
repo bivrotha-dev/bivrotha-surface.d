@@ -1,5 +1,12 @@
 {
   "sdks": {
-    "java": {"symbols": {"consent-get": {"symbol": "public Map<String, Object> getConsent(String subject)", "since": "unreleased"}}}
+    "java": {
+      "symbols": {
+        "consent-get": {
+          "symbol": "public Map<String, Object> getConsent(String subject)",
+          "since": "unreleased"
+        }
+      }
+    }
   }
 }

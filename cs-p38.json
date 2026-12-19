@@ -1,9 +1,24 @@
 {
   "routes": {},
   "features": [
-    {"id": "audit.actions", "scope": "server", "name": "The audit action reference: every action the audit log records, in which log, and what it means", "route": "GET /api/v1/audit/actions"},
-    {"id": "audit.data-log", "scope": "server", "name": "Audit list of the data log (reads and decisions) with actor type, token, request and subject filters", "route": "GET /api/v1/audit"},
-    {"id": "webhooks.replay-seq", "scope": "server", "name": "Replay a webhook's missed audit entries from a seq", "route": "POST /api/v1/webhooks/{id}/replay"}
+    {
+      "id": "audit.actions",
+      "scope": "server",
+      "name": "The audit action reference: every action the audit log records, in which log, and what it means",
+      "route": "GET /api/v1/audit/actions"
+    },
+    {
+      "id": "audit.data-log",
+      "scope": "server",
+      "name": "Audit list of the data log (reads and decisions) with actor type, token, request and subject filters",
+      "route": "GET /api/v1/audit"
+    },
+    {
+      "id": "webhooks.replay-seq",
+      "scope": "server",
+      "name": "Replay a webhook's missed audit entries from a seq",
+      "route": "POST /api/v1/webhooks/{id}/replay"
+    }
   ],
   "sdks": {
     "node": {
@@ -11,6 +26,11 @@
         "audit.actions": "actions: (q: { log?: \"admin\" | \"data\" } = {})",
         "audit.data-log": "actorType?: string;",
         "webhooks.replay-seq": "readonly webhooks = {"
+      },
+      "since": {
+        "audit.actions": "unreleased",
+        "audit.data-log": "unreleased",
+        "webhooks.replay-seq": "unreleased"
       }
     }
   }

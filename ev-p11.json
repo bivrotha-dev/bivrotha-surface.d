@@ -9,7 +9,9 @@
   ],
   "sdks": {
     "node": {
-      "since": {"event-seq": "unreleased"},
+      "since": {
+        "event-seq": "unreleased"
+      },
       "symbols": {
         "event-seq": "seq?: number | string;"
       }

@@ -3,9 +3,21 @@
     "consentChange": "/v1/consent/changes/{changeId}"
   },
   "features": [
-    {"id": "consent-change", "scope": "server", "name": "Follow a revoke or erase to completion (effects per destination): getConsentChange(changeId), waitForChange(changeId)", "route": "GET /v1/consent/changes/{changeId}"}
+    {
+      "id": "consent-change",
+      "scope": "server",
+      "name": "Follow a revoke or erase to completion (effects per destination): getConsentChange(changeId), waitForChange(changeId)",
+      "route": "GET /v1/consent/changes/{changeId}"
+    }
   ],
   "sdks": {
-    "node": {"symbols": {"consent-change": "getConsentChange: (changeId"}}
+    "node": {
+      "symbols": {
+        "consent-change": "getConsentChange: (changeId"
+      },
+      "since": {
+        "consent-change": "unreleased"
+      }
+    }
   }
 }

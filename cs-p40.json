@@ -15,19 +15,25 @@
   ],
   "sdks": {
     "js": {
-      "since": {"visitor-token-refresh": "unreleased"},
+      "since": {
+        "visitor-token-refresh": "unreleased"
+      },
       "symbols": {
         "visitor-token-refresh": "visitor_token_revoked"
       }
     },
     "node": {
-      "since": {"visitor-token-revoke": "unreleased"},
+      "since": {
+        "visitor-token-revoke": "unreleased"
+      },
       "symbols": {
         "visitor-token-revoke": "revokeVisitorTokens("
       }
     },
     "react-native": {
-      "since": {"visitor-token-refresh": "unreleased"},
+      "since": {
+        "visitor-token-refresh": "unreleased"
+      },
       "symbols": {
         "visitor-token-refresh": "onVisitorTokenExpired"
       }

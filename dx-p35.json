@@ -7,8 +7,29 @@
     }
   ],
   "sdks": {
-    "js": { "symbols": { "error-fix": "declare fix?: Fix" } },
-    "node": { "symbols": { "error-fix": "readonly fix?: Fix" } },
-    "react-native": { "symbols": { "error-fix": "readonly fix?: Fix" } }
+    "js": {
+      "symbols": {
+        "error-fix": "declare fix?: Fix"
+      },
+      "since": {
+        "error-fix": "unreleased"
+      }
+    },
+    "node": {
+      "symbols": {
+        "error-fix": "readonly fix?: Fix"
+      },
+      "since": {
+        "error-fix": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "error-fix": "readonly fix?: Fix"
+      },
+      "since": {
+        "error-fix": "unreleased"
+      }
+    }
   }
 }

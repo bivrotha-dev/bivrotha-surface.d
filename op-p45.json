@@ -11,6 +11,9 @@
     "node": {
       "symbols": {
         "account-import": "readonly accountImport = {"
+      },
+      "since": {
+        "account-import": "unreleased"
       }
     }
   }

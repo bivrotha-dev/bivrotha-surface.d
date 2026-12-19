@@ -25,6 +25,11 @@
         "flag-exposure-option": "exposure?: boolean;",
         "flag-exposed": "async function exposed(",
         "flag-exposure-rule-id": "rule_id?: string;"
+      },
+      "since": {
+        "flag-exposure-option": "unreleased",
+        "flag-exposed": "unreleased",
+        "flag-exposure-rule-id": "unreleased"
       }
     },
     "node": {
@@ -32,6 +37,11 @@
         "flag-exposure-option": "exposure?: boolean;",
         "flag-exposed": "async flagExposed(",
         "flag-exposure-rule-id": "rule_id?: string;"
+      },
+      "since": {
+        "flag-exposure-option": "unreleased",
+        "flag-exposed": "unreleased",
+        "flag-exposure-rule-id": "unreleased"
       }
     },
     "react-native": {
@@ -39,6 +49,11 @@
         "flag-exposure-option": "exposure?: boolean;",
         "flag-exposed": "async exposed(key: string",
         "flag-exposure-rule-id": "rule_id?: string;"
+      },
+      "since": {
+        "flag-exposure-option": "unreleased",
+        "flag-exposed": "unreleased",
+        "flag-exposure-rule-id": "unreleased"
       }
     }
   }

@@ -11,6 +11,9 @@
     "node": {
       "symbols": {
         "profile-change-settings": "readonly profileChangeSettings = {"
+      },
+      "since": {
+        "profile-change-settings": "unreleased"
       }
     }
   }

@@ -16,18 +16,30 @@
       "symbols": {
         "recommend-lookalike-context": "context?: LookalikeContext;",
         "recommend-reason-codes": "export type RecommendReasonCode"
+      },
+      "since": {
+        "recommend-lookalike-context": "unreleased",
+        "recommend-reason-codes": "unreleased"
       }
     },
     "node": {
       "symbols": {
         "recommend-lookalike-context": "consent?: { purposes: string[] };",
         "recommend-reason-codes": "export type RecommendReasonCode"
+      },
+      "since": {
+        "recommend-lookalike-context": "unreleased",
+        "recommend-reason-codes": "unreleased"
       }
     },
     "react-native": {
       "symbols": {
         "recommend-lookalike-context": "consent?: { purposes: string[] };",
         "recommend-reason-codes": "export type RecommendReasonCode"
+      },
+      "since": {
+        "recommend-lookalike-context": "unreleased",
+        "recommend-reason-codes": "unreleased"
       }
     }
   }

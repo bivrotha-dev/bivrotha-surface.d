@@ -1,290 +1,755 @@
 {
   "note": "The one definition of the SDK surface (MOB-6). Each feature names the edge route it uses; each SDK maps a feature to a source symbol that must exist in its non-test sources. `node tools/sdk-surface.mjs` regenerates docs/sdk-support-matrix.md; `--check` fails CI when a symbol is missing or the matrix is stale. Adding an edge feature = add it here, and CI lists every SDK that lacks it. `routes` is generated into each SDK (its `routes` file, in its language) by the same tool, and the SDKs build their requests from those constants.",
   "features": [
-    {"id": "consent", "name": "Consent gate (nothing sent before consent; fail-closed)", "route": null},
-    {"id": "track", "name": "Track events", "route": "POST /v1/events or /v1/batch"},
-    {"id": "money", "name": "Typed money values for revenue and prices", "route": null},
-    {"id": "batch", "name": "Batched sends", "route": "POST /v1/batch"},
-    {"id": "offline", "name": "Offline disk queue (survives restart)", "route": null},
-    {"id": "retry", "name": "Retries on 408/429/5xx (same id or idempotency key)", "route": null},
-    {"id": "revoke", "name": "Revoke purges local data and notifies the edge", "route": "POST /v1/batch (consent.revoke) or /v1/consent/revoke"},
-    {"id": "identify", "name": "Identify", "route": "POST /v1/identify or identify event"},
-    {"id": "screen", "name": "Screen views", "route": null},
-    {"id": "lifecycle", "name": "App lifecycle events", "route": null},
-    {"id": "session", "name": "Sessions and scenes", "route": null},
-    {"id": "deeplink", "name": "Deep-link attribution (utm_*)", "route": null},
-    {"id": "push", "name": "Push-token capture", "route": null},
-    {"id": "flags", "name": "Feature flags (local evaluation, $exposure)", "route": "GET /v1/flags"},
-    {"id": "flags-stream", "name": "Flag changes streamed within seconds", "route": "GET /v1/flags/stream"},
-    {"id": "features", "name": "Profile features", "route": "GET /v1/profiles/{subject}/features"},
-    {"id": "recommend", "name": "Recommendations", "route": "POST /v1/recommend"},
-    {"id": "lookalike", "name": "Lookalikes (what visitors like this one went on to do)", "route": "POST /v1/lookalike"},
-    {"id": "lookalike-score", "name": "Similarity to a seed (score, percentile)", "route": "POST /v1/lookalike/score"},
-    {"id": "aspects", "name": "Aspect map: list, search, relations, org overrides", "route": "GET/PUT/DELETE /api/v1/aspects[/{key}[/override]]"},
-    {"id": "paging", "name": "Auto-paging iterator over cursor lists (nextCursor)", "route": "GET /api/v1/* ?cursor"},
-    {"id": "typed-errors", "name": "Typed 402 plan_upgrade_required / 403 server_only / invalid_cursor errors", "route": null},
-    {"id": "profile", "name": "Profile document", "route": "GET /v1/profiles/{subject}"},
-    {"id": "preferences", "name": "Stated preferences (get, set, clear)", "route": "GET/PUT/DELETE /v1/profiles/{subject}/preferences"},
-    {"id": "visitor-token", "name": "Visitor tokens (servers mint; apps send X-Bivrotha-Visitor)", "route": "POST /v1/visitor-tokens"},
-    {"id": "in-app", "name": "In-app messages (list, mark read)", "route": "GET /v1/profiles/{subject}/messages"},
-    {"id": "preference-history", "scope": "server", "name": "Preference history (who or what set each value)", "route": "GET /v1/profiles/{subject}/preferences/history"},
-    {"id": "account-cap", "scope": "client", "name": "Accounts-per-device cap (shared devices)", "route": null},
-    {"id": "alias-group", "scope": "client", "name": "Alias and group", "route": "POST /v1/batch (alias, group)"},
-    {"id": "alias-merge", "scope": "server", "name": "Alias with the merge result (profileId, merged, eventsMoved)", "route": "POST /v1/alias"},
-    {"id": "event-fate", "scope": "server", "name": "Did it arrive (one event's fate, recent events)", "route": "GET /v1/events/{id}, GET /v1/events"},
-    {"id": "change-feed", "scope": "server", "name": "Profile change feed and stream (names=legacy)", "route": "GET /v1/profiles/changes[/stream]"},
-    {"id": "group-profile", "scope": "server", "name": "Group profiles (set, rolled-up get)", "route": "GET/PUT /v1/groups/{group}"},
-    {"id": "remote-config", "name": "Remote config and kill switch", "route": "GET /v1/sdk-config"},
-    {"id": "privacy-manifest", "name": "App Store privacy manifest", "route": null},
-    {"id": "conformance", "name": "Runs the shared conformance suite", "route": null}
+    {
+      "id": "consent",
+      "name": "Consent gate (nothing sent before consent; fail-closed)",
+      "route": null
+    },
+    {
+      "id": "track",
+      "name": "Track events",
+      "route": "POST /v1/events or /v1/batch"
+    },
+    {
+      "id": "money",
+      "name": "Typed money values for revenue and prices",
+      "route": null
+    },
+    {
+      "id": "batch",
+      "name": "Batched sends",
+      "route": "POST /v1/batch"
+    },
+    {
+      "id": "offline",
+      "name": "Offline disk queue (survives restart)",
+      "route": null
+    },
+    {
+      "id": "retry",
+      "name": "Retries on 408/429/5xx (same id or idempotency key)",
+      "route": null
+    },
+    {
+      "id": "revoke",
+      "name": "Revoke purges local data and notifies the edge",
+      "route": "POST /v1/batch (consent.revoke) or /v1/consent/revoke"
+    },
+    {
+      "id": "identify",
+      "name": "Identify",
+      "route": "POST /v1/identify or identify event"
+    },
+    {
+      "id": "screen",
+      "name": "Screen views",
+      "route": null
+    },
+    {
+      "id": "lifecycle",
+      "name": "App lifecycle events",
+      "route": null
+    },
+    {
+      "id": "session",
+      "name": "Sessions and scenes",
+      "route": null
+    },
+    {
+      "id": "deeplink",
+      "name": "Deep-link attribution (utm_*)",
+      "route": null
+    },
+    {
+      "id": "push",
+      "name": "Push-token capture",
+      "route": null
+    },
+    {
+      "id": "flags",
+      "name": "Feature flags (local evaluation, $exposure)",
+      "route": "GET /v1/flags"
+    },
+    {
+      "id": "flags-stream",
+      "name": "Flag changes streamed within seconds",
+      "route": "GET /v1/flags/stream"
+    },
+    {
+      "id": "features",
+      "name": "Profile features",
+      "route": "GET /v1/profiles/{subject}/features"
+    },
+    {
+      "id": "recommend",
+      "name": "Recommendations",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "lookalike",
+      "name": "Lookalikes (what visitors like this one went on to do)",
+      "route": "POST /v1/lookalike"
+    },
+    {
+      "id": "lookalike-score",
+      "name": "Similarity to a seed (score, percentile)",
+      "route": "POST /v1/lookalike/score"
+    },
+    {
+      "id": "aspects",
+      "name": "Aspect map: list, search, relations, org overrides",
+      "route": "GET/PUT/DELETE /api/v1/aspects[/{key}[/override]]"
+    },
+    {
+      "id": "paging",
+      "name": "Auto-paging iterator over cursor lists (nextCursor)",
+      "route": "GET /api/v1/* ?cursor"
+    },
+    {
+      "id": "typed-errors",
+      "name": "Typed 402 plan_upgrade_required / 403 server_only / invalid_cursor errors",
+      "route": null
+    },
+    {
+      "id": "profile",
+      "name": "Profile document",
+      "route": "GET /v1/profiles/{subject}"
+    },
+    {
+      "id": "preferences",
+      "name": "Stated preferences (get, set, clear)",
+      "route": "GET/PUT/DELETE /v1/profiles/{subject}/preferences"
+    },
+    {
+      "id": "visitor-token",
+      "name": "Visitor tokens (servers mint; apps send X-Bivrotha-Visitor)",
+      "route": "POST /v1/visitor-tokens"
+    },
+    {
+      "id": "in-app",
+      "name": "In-app messages (list, mark read)",
+      "route": "GET /v1/profiles/{subject}/messages"
+    },
+    {
+      "id": "preference-history",
+      "scope": "server",
+      "name": "Preference history (who or what set each value)",
+      "route": "GET /v1/profiles/{subject}/preferences/history"
+    },
+    {
+      "id": "account-cap",
+      "scope": "client",
+      "name": "Accounts-per-device cap (shared devices)",
+      "route": null
+    },
+    {
+      "id": "alias-group",
+      "scope": "client",
+      "name": "Alias and group",
+      "route": "POST /v1/batch (alias, group)"
+    },
+    {
+      "id": "alias-merge",
+      "scope": "server",
+      "name": "Alias with the merge result (profileId, merged, eventsMoved)",
+      "route": "POST /v1/alias"
+    },
+    {
+      "id": "event-fate",
+      "scope": "server",
+      "name": "Did it arrive (one event's fate, recent events)",
+      "route": "GET /v1/events/{id}, GET /v1/events"
+    },
+    {
+      "id": "change-feed",
+      "scope": "server",
+      "name": "Profile change feed and stream (names=legacy)",
+      "route": "GET /v1/profiles/changes[/stream]"
+    },
+    {
+      "id": "group-profile",
+      "scope": "server",
+      "name": "Group profiles (set, rolled-up get)",
+      "route": "GET/PUT /v1/groups/{group}"
+    },
+    {
+      "id": "remote-config",
+      "name": "Remote config and kill switch",
+      "route": "GET /v1/sdk-config"
+    },
+    {
+      "id": "privacy-manifest",
+      "name": "App Store privacy manifest",
+      "route": null
+    },
+    {
+      "id": "conformance",
+      "name": "Runs the shared conformance suite",
+      "route": null
+    }
   ],
   "sdks": {
     "js": {
-      "label": "Browser (@bivrotha/sdk)", "kind": "browser",
+      "label": "Browser (@bivrotha/sdk)",
+      "kind": "browser",
       "registry": "npm `@bivrotha/sdk`",
-      "manifest": {"file": "package.json", "version": "\"version\": \"(.+?)\""},
-      "routes": {"file": "src/core/routes.gen.ts", "lang": "ts"},
+      "manifest": {
+        "file": "package.json",
+        "version": "\"version\": \"(.+?)\""
+      },
+      "routes": {
+        "file": "src/core/routes.gen.ts",
+        "lang": "ts"
+      },
       "symbols": {
         "typed-errors": "class BivrothaError extends Error",
-        "lookalike": "async function lookalike(", "lookalike-score": "async function lookalikeScore(",
-        "consent": "consent(): Record<Purpose, ConsentStatus>;", "track": "track(",
-        "money": "export function money(", "batch": "/v1/batch",
-        "offline": "localStorage.setItem(this.key", "retry": "err.retryable",
-        "revoke": "consent.revoke", "identify": "identify(ids: { accountId: string }",
-        "lifecycle": "visibilitychange", "session": "$session_id",
-        "flags": "async function variant(", "flags-stream": "/v1/flags/stream",
-        "features": "async function features(", "recommend": "async function recommend(",
-        "profile": "async function profile(", "preferences": "/preferences?k=",
-        "visitor-token": "opts.visitorToken", "in-app": "markRead(ids: string[]): Promise<number>;",
-        "alias-group": "alias(previousId: string): void;", "remote-config": "/v1/sdk-config",
+        "lookalike": "async function lookalike(",
+        "lookalike-score": "async function lookalikeScore(",
+        "consent": "consent(): Record<Purpose, ConsentStatus>;",
+        "track": "track(",
+        "money": "export function money(",
+        "batch": "/v1/batch",
+        "offline": "localStorage.setItem(this.key",
+        "retry": "err.retryable",
+        "revoke": "consent.revoke",
+        "identify": "identify(ids: { accountId: string }",
+        "lifecycle": "visibilitychange",
+        "session": "$session_id",
+        "flags": "async function variant(",
+        "flags-stream": "/v1/flags/stream",
+        "features": "async function features(",
+        "recommend": "async function recommend(",
+        "profile": "async function profile(",
+        "preferences": "/preferences?k=",
+        "visitor-token": "opts.visitorToken",
+        "in-app": "markRead(ids: string[]): Promise<number>;",
+        "alias-group": "alias(previousId: string): void;",
+        "remote-config": "/v1/sdk-config",
         "conformance": "conformance.json"
       }
     },
     "node": {
-      "label": "Node (@bivrotha/node)", "kind": "server",
+      "label": "Node (@bivrotha/node)",
+      "kind": "server",
       "registry": "npm `@bivrotha/node`",
-      "manifest": {"file": "package.json", "version": "\"version\": \"(.+?)\""},
-      "routes": {"file": "src/routes.gen.ts", "lang": "ts"},
+      "manifest": {
+        "file": "package.json",
+        "version": "\"version\": \"(.+?)\""
+      },
+      "routes": {
+        "file": "src/routes.gen.ts",
+        "lang": "ts"
+      },
       "symbols": {
-        "aspects": "readonly aspects = {", "paging": "async *paginate<", "typed-errors": "export class PlanUpgradeRequiredError extends BivrothaError",
-        "lookalike": "  lookalike(\n", "lookalike-score": "lookalikeScore(seed: string",
-        "consent": "withConsent(", "track": "async track<", "money": "export function money(",
-        "batch": "async batch(", "retry": "this.status === 429", "revoke": "/v1/consent/revoke",
-        "identify": "identify(", "flags": "async flagDecision(", "features": "features(",
-        "visitor-token": "visitorToken(", "recommend": "recommend(req: RecommendRequest)",
-        "profile": "async profile(", "preferences": "readonly preferences = {",
-        "preference-history": "history: (subject", "group-profile": "getGroup(",
-        "alias-merge": "async alias(", "event-fate": "readonly events = {",
-        "change-feed": "async *changeStream(", "remote-config": "async configReady(", "alias-group": "ROUTES.groupEvent",
+        "aspects": "readonly aspects = {",
+        "paging": "async *paginate<",
+        "typed-errors": "export class PlanUpgradeRequiredError extends BivrothaError",
+        "lookalike": "  lookalike(\n",
+        "lookalike-score": "  lookalikeScore(\n",
+        "consent": "withConsent(",
+        "track": "async track<",
+        "money": "export function money(",
+        "batch": "async batch(",
+        "retry": "this.status === 429",
+        "revoke": "/v1/consent/revoke",
+        "identify": "identify(",
+        "flags": "async flagDecision(",
+        "features": "features(",
+        "visitor-token": "visitorToken(",
+        "recommend": "recommend(req: RecommendRequest)",
+        "profile": "async profile(",
+        "preferences": "readonly preferences = {",
+        "preference-history": "history: (subject",
+        "group-profile": "getGroup(",
+        "alias-merge": "async alias(",
+        "event-fate": "readonly events = {",
+        "change-feed": "async *changeStream(",
+        "remote-config": "async configReady(",
+        "alias-group": "ROUTES.groupEvent",
         "conformance": "conformance.json"
       }
     },
     "react-native": {
-      "label": "React Native / Expo", "kind": "mobile",
+      "label": "React Native / Expo",
+      "kind": "mobile",
       "registry": "npm `@bivrotha/react-native`",
-      "manifest": {"file": "package.json", "version": "\"version\": \"(.+?)\""},
-      "routes": {"file": "src/routes.gen.ts", "lang": "ts"},
+      "manifest": {
+        "file": "package.json",
+        "version": "\"version\": \"(.+?)\""
+      },
+      "routes": {
+        "file": "src/routes.gen.ts",
+        "lang": "ts"
+      },
       "symbols": {
         "typed-errors": "class BivrothaError extends Error",
-        "lookalike": "async lookalike(", "lookalike-score": "async lookalikeScore(",
-        "consent": "async setConsent(", "track": "async track(", "batch": "/v1/batch", "offline": "bvr_q",
-        "retry": "rejected.retryable", "revoke": "consent.revoke", "identify": "async identify(",
-        "screen": "async screen(", "lifecycle": "export function attachLifecycle(",
-        "deeplink": "export function attributionFromUrl(", "push": "export function setPushToken(",
-        "flags": "async variant(", "features": "async features(", "recommend": "async recommend(",
-        "profile": "async profile(", "preferences": "readonly preferences =", "visitor-token": "setVisitorToken(",
-        "account-cap": "maxAccountsPerDevice", "alias-group": "async group(", "in-app": "readonly messages = {",
-        "remote-config": "async refreshConfig(", "privacy-manifest": "NSPrivacyCollectedDataTypes",
+        "lookalike": "async lookalike(",
+        "lookalike-score": "async lookalikeScore(",
+        "consent": "async setConsent(",
+        "track": "async track(",
+        "batch": "/v1/batch",
+        "offline": "bvr_q",
+        "retry": "rejected.retryable",
+        "revoke": "consent.revoke",
+        "identify": "async identify(",
+        "screen": "async screen(",
+        "lifecycle": "export function attachLifecycle(",
+        "deeplink": "export function attributionFromUrl(",
+        "push": "export function setPushToken(",
+        "flags": "async variant(",
+        "features": "async features(",
+        "recommend": "async recommend(",
+        "profile": "async profile(",
+        "preferences": "readonly preferences =",
+        "visitor-token": "setVisitorToken(",
+        "account-cap": "maxAccountsPerDevice",
+        "alias-group": "async group(",
+        "in-app": "readonly messages = {",
+        "remote-config": "async refreshConfig(",
+        "privacy-manifest": "NSPrivacyCollectedDataTypes",
         "conformance": "conformance.json"
       }
     },
     "swift": {
-      "label": "Swift (iOS, macOS)", "kind": "mobile",
+      "label": "Swift (iOS, macOS)",
+      "kind": "mobile",
       "registry": "SwiftPM `bivrotha-dev/bivrotha-swift`",
-      "manifest": {"file": "Sources/Bivrotha/Bivrotha.swift", "version": "sdkVersion = \"(.+?)\""},
-      "routes": {"file": "Sources/Bivrotha/Routes.swift", "lang": "swift"},
+      "manifest": {
+        "file": "Sources/Bivrotha/Bivrotha.swift",
+        "version": "sdkVersion = \"(.+?)\""
+      },
+      "routes": {
+        "file": "Sources/Bivrotha/Routes.swift",
+        "lang": "swift"
+      },
       "symbols": {
         "typed-errors": "api(status: Int, code: String, retryable: Bool",
-        "lookalike": "func lookalike(", "lookalike-score": "func lookalikeScore(",
-        "consent": "func setConsent(", "track": "func track(", "money": "public struct Money", "batch": "/v1/batch", "offline": "bvr_q.json",
-        "retry": "err.retryable", "revoke": "consent.revoke", "identify": "func identify(",
-        "screen": "func screen(", "lifecycle": "func attachLifecycle(", "deeplink": "func openURL(",
-        "push": "func setPushToken(", "flags": "func variant(", "features": "func features(",
-        "recommend": "func recommend(", "profile": "func profile(", "preferences": "func setPreferences(", "visitor-token": "func setVisitorToken(",
-        "account-cap": "maxAccountsPerDevice", "alias-group": "func group(", "in-app": "func markRead(",
-        "remote-config": "func refreshConfig(", "privacy-manifest": "PrivacyInfo.xcprivacy",
+        "lookalike": "func lookalike(",
+        "lookalike-score": "func lookalikeScore(",
+        "consent": "func setConsent(",
+        "track": "func track(",
+        "money": "public struct Money",
+        "batch": "/v1/batch",
+        "offline": "bvr_q.json",
+        "retry": "err.retryable",
+        "revoke": "consent.revoke",
+        "identify": "func identify(",
+        "screen": "func screen(",
+        "lifecycle": "func attachLifecycle(",
+        "deeplink": "func openURL(",
+        "push": "func setPushToken(",
+        "flags": "func variant(",
+        "features": "func features(",
+        "recommend": "func recommend(",
+        "profile": "func profile(",
+        "preferences": "func setPreferences(",
+        "visitor-token": "func setVisitorToken(",
+        "account-cap": "maxAccountsPerDevice",
+        "alias-group": "func group(",
+        "in-app": "func markRead(",
+        "remote-config": "func refreshConfig(",
+        "privacy-manifest": "PrivacyInfo.xcprivacy",
         "conformance": "conformance.json"
       }
     },
     "kotlin": {
-      "label": "Kotlin (Android, JVM)", "kind": "mobile",
+      "label": "Kotlin (Android, JVM)",
+      "kind": "mobile",
       "registry": "Maven Central `com.bivrotha:bivrotha-kotlin`",
-      "manifest": {"file": "build.gradle.kts", "version": "version = \"(.+?)\""},
-      "routes": {"file": "src/main/kotlin/net/bivrotha/Routes.kt", "lang": "kotlin"},
+      "manifest": {
+        "file": "build.gradle.kts",
+        "version": "version = \"(.+?)\""
+      },
+      "routes": {
+        "file": "src/main/kotlin/net/bivrotha/Routes.kt",
+        "lang": "kotlin"
+      },
       "symbols": {
         "typed-errors": "class BivrothaException(",
-        "lookalike": "fun lookalike(", "lookalike-score": "fun lookalikeScore(",
-        "consent": "fun setConsent(", "track": "fun track(", "money": "data class Money(", "batch": "/v1/batch", "offline": "bvr_q.jsonl",
-        "retry": "err.retryable", "revoke": "consent.revoke", "identify": "fun identify(",
-        "screen": "fun screen(", "lifecycle": "class AppLifecycle", "deeplink": "fun openUrl(",
-        "push": "fun setPushToken(", "flags": "fun variant(", "features": "fun features(",
-        "recommend": "fun recommend(", "profile": "fun profile(", "preferences": "fun setPreferences(", "visitor-token": "fun setVisitorToken(",
-        "account-cap": "maxAccountsPerDevice", "alias-group": "fun group(", "in-app": "fun markRead(",
-        "remote-config": "fun refreshConfig(", "conformance": "conformance.json"
+        "lookalike": "fun lookalike(",
+        "lookalike-score": "fun lookalikeScore(",
+        "consent": "fun setConsent(",
+        "track": "fun track(",
+        "money": "data class Money(",
+        "batch": "/v1/batch",
+        "offline": "bvr_q.jsonl",
+        "retry": "err.retryable",
+        "revoke": "consent.revoke",
+        "identify": "fun identify(",
+        "screen": "fun screen(",
+        "lifecycle": "class AppLifecycle",
+        "deeplink": "fun openUrl(",
+        "push": "fun setPushToken(",
+        "flags": "fun variant(",
+        "features": "fun features(",
+        "recommend": "fun recommend(",
+        "profile": "fun profile(",
+        "preferences": "fun setPreferences(",
+        "visitor-token": "fun setVisitorToken(",
+        "account-cap": "maxAccountsPerDevice",
+        "alias-group": "fun group(",
+        "in-app": "fun markRead(",
+        "remote-config": "fun refreshConfig(",
+        "conformance": "conformance.json"
       }
     },
     "flutter": {
-      "label": "Flutter / Dart", "kind": "mobile",
+      "label": "Flutter / Dart",
+      "kind": "mobile",
       "registry": "pub.dev `bivrotha`",
-      "manifest": {"file": "pubspec.yaml", "version": "^version: (.+)$"},
-      "routes": {"file": "lib/src/routes.g.dart", "lang": "dart"},
+      "manifest": {
+        "file": "pubspec.yaml",
+        "version": "^version: (.+)$"
+      },
+      "routes": {
+        "file": "lib/src/routes.g.dart",
+        "lang": "dart"
+      },
       "symbols": {
         "typed-errors": "BivrothaException(this.status, [this.code]);",
-        "lookalike": "Future<Map<String, dynamic>> lookalike(", "lookalike-score": "Future<Map<String, dynamic>> lookalikeScore(",
-        "consent": "Future<void> setConsent(", "track": "Future<void> track(", "batch": "/v1/batch",
-        "offline": "_qkey", "retry": "!_retryable(c, res.body)", "revoke": "consent.revoke",
-        "identify": "Future<void> identify(", "screen": "Future<void> screen(",
-        "lifecycle": "class BivrothaLifecycle", "deeplink": "Future<void> openUri(",
-        "push": "Future<void> setPushToken(", "flags": "Future<String> variant(",
-        "features": "features(List<String> patterns)", "recommend": "recommend(List<String> candidateIds",
-        "profile": "Future<Map<String, dynamic>?> profile(", "preferences": "setPreferences(", "visitor-token": "void setVisitorToken(",
-        "account-cap": "maxAccountsPerDevice", "alias-group": "Future<void> group(", "in-app": "Future<int> markRead(",
-        "remote-config": "refreshConfig() async", "privacy-manifest": "NSPrivacyTracking",
+        "lookalike": "Future<Map<String, dynamic>> lookalike(",
+        "lookalike-score": "Future<Map<String, dynamic>> lookalikeScore(",
+        "consent": "Future<void> setConsent(",
+        "track": "Future<void> track(",
+        "batch": "/v1/batch",
+        "offline": "_qkey",
+        "retry": "!_retryable(c, res.body)",
+        "revoke": "consent.revoke",
+        "identify": "Future<void> identify(",
+        "screen": "Future<void> screen(",
+        "lifecycle": "class BivrothaLifecycle",
+        "deeplink": "Future<void> openUri(",
+        "push": "Future<void> setPushToken(",
+        "flags": "Future<String> variant(",
+        "features": "features(List<String> patterns)",
+        "recommend": "recommend(List<String> candidateIds",
+        "profile": "Future<Map<String, dynamic>?> profile(",
+        "preferences": "setPreferences(",
+        "visitor-token": "void setVisitorToken(",
+        "account-cap": "maxAccountsPerDevice",
+        "alias-group": "Future<void> group(",
+        "in-app": "Future<int> markRead(",
+        "remote-config": "refreshConfig() async",
+        "privacy-manifest": "NSPrivacyTracking",
         "conformance": "conformance.json"
       }
     },
     "unity": {
-      "label": "Unity (C#)", "kind": "mobile",
+      "label": "Unity (C#)",
+      "kind": "mobile",
       "registry": "UPM git URL `com.bivrotha.sdk` (not on OpenUPM yet)",
-      "manifest": {"file": "package.json", "version": "\"version\": \"(.+?)\""},
-      "routes": {"file": "Runtime/Core/Routes.cs", "lang": "unity"},
+      "manifest": {
+        "file": "package.json",
+        "version": "\"version\": \"(.+?)\""
+      },
+      "routes": {
+        "file": "Runtime/Core/Routes.cs",
+        "lang": "unity"
+      },
       "symbols": {
         "typed-errors": "public sealed class BivrothaException : InvalidOperationException",
-        "lookalike": "LookalikeAsync(", "lookalike-score": "LookalikeScoreAsync(",
-        "consent": "SetConsentAsync(", "track": "TrackAsync(", "batch": "/v1/batch", "offline": "QKey",
-        "retry": "err.Retryable", "revoke": "consent.revoke", "identify": "IdentifyAsync(",
-        "screen": "ScreenAsync(", "lifecycle": "OnApplicationPause", "session": "class SessionTracker",
-        "deeplink": "OpenUrlAsync(", "push": "SetPushTokenAsync(", "flags": "VariantAsync(",
-        "features": "FeaturesAsync(", "recommend": "RecommendAsync(", "profile": "ProfileAsync(",
-        "preferences": "SetPreferencesAsync(", "account-cap": "MaxAccountsPerDevice",
-        "alias-group": "GroupAsync(", "in-app": "MarkReadAsync(", "remote-config": "RefreshConfigAsync(",
-        "privacy-manifest": "NSPrivacyTracking", "conformance": "conformance.json"
+        "lookalike": "LookalikeAsync(",
+        "lookalike-score": "LookalikeScoreAsync(",
+        "consent": "SetConsentAsync(",
+        "track": "TrackAsync(",
+        "batch": "/v1/batch",
+        "offline": "QKey",
+        "retry": "err.Retryable",
+        "revoke": "consent.revoke",
+        "identify": "IdentifyAsync(",
+        "screen": "ScreenAsync(",
+        "lifecycle": "OnApplicationPause",
+        "session": "class SessionTracker",
+        "deeplink": "OpenUrlAsync(",
+        "push": "SetPushTokenAsync(",
+        "flags": "VariantAsync(",
+        "features": "FeaturesAsync(",
+        "recommend": "RecommendAsync(",
+        "profile": "ProfileAsync(",
+        "preferences": "SetPreferencesAsync(",
+        "account-cap": "MaxAccountsPerDevice",
+        "alias-group": "GroupAsync(",
+        "in-app": "MarkReadAsync(",
+        "remote-config": "RefreshConfigAsync(",
+        "privacy-manifest": "NSPrivacyTracking",
+        "conformance": "conformance.json"
       }
     },
     "py": {
-      "label": "Python", "kind": "server",
+      "label": "Python",
+      "kind": "server",
       "registry": "PyPI `bivrotha`",
-      "manifest": {"file": "pyproject.toml", "version": "^version = \"(.+?)\""},
-      "routes": {"file": "bivrotha/routes_gen.py", "lang": "py"},
+      "manifest": {
+        "file": "pyproject.toml",
+        "version": "^version = \"(.+?)\""
+      },
+      "routes": {
+        "file": "bivrotha/routes_gen.py",
+        "lang": "py"
+      },
       "symbols": {
-        "aspects": "class Aspects:", "paging": "def paginate(self, path: str", "typed-errors": "class PlanUpgradeRequired(BivrothaError)",
-        "lookalike": "def lookalike(", "lookalike-score": "def lookalike_score(",
-        "consent": "def set_consent(", "track": "def track(", "money": "def money(", "batch": "def batch(",
-        "offline": "def flush_offline(", "retry": "err.retryable", "revoke": "def revoke(",
-        "identify": "def identify(", "flags": "def flag_decision(", "flags-stream": "def _stream_loop(",
-        "features": "def features(", "visitor-token": "def visitor_token(", "recommend": "def recommend(", "preference-history": "def preference_history(",
-        "group-profile": "def get_group(", "profile": "def profile(", "preferences": "def set_preferences(", "alias-merge": "def alias(", "event-fate": "def event_fate(", "change-feed": "def change_stream(",
+        "aspects": "class Aspects:",
+        "paging": "def paginate(self, path: str",
+        "typed-errors": "class PlanUpgradeRequired(BivrothaError)",
+        "lookalike": "def lookalike(",
+        "lookalike-score": "def lookalike_score(",
+        "consent": "def set_consent(",
+        "track": "def track(",
+        "money": "def money(",
+        "batch": "def batch(",
+        "offline": "def flush_offline(",
+        "retry": "err.retryable",
+        "revoke": "def revoke(",
+        "identify": "def identify(",
+        "flags": "def flag_decision(",
+        "flags-stream": "def _stream_loop(",
+        "features": "def features(",
+        "visitor-token": "def visitor_token(",
+        "recommend": "def recommend(",
+        "preference-history": "def preference_history(",
+        "group-profile": "def get_group(",
+        "profile": "def profile(",
+        "preferences": "def set_preferences(",
+        "alias-merge": "def alias(",
+        "event-fate": "def event_fate(",
+        "change-feed": "def change_stream(",
         "conformance": "conformance.json"
       }
     },
     "go": {
-      "label": "Go", "kind": "server",
+      "label": "Go",
+      "kind": "server",
       "registry": "Go module `github.com/bivrotha-dev/bivrotha-go`",
-      "manifest": {"file": "bivrotha.go", "version": "const Version = \"(.+?)\""},
-      "routes": {"file": "routes_gen.go", "lang": "go"},
+      "manifest": {
+        "file": "bivrotha.go",
+        "version": "const Version = \"(.+?)\""
+      },
+      "routes": {
+        "file": "routes_gen.go",
+        "lang": "go"
+      },
       "symbols": {
-        "aspects": "func (c *Client) Aspects(", "paging": "func (c *Client) Paginate(", "typed-errors": "ErrInvalidCursor",
-        "lookalike": "func (c *Client) Lookalike(", "lookalike-score": "func (c *Client) LookalikeScore(",
-        "consent": "func (c *Client) SetConsent(", "track": "func (c *Client) Track(", "money": "func NewMoney(",
-        "batch": "func (c *Client) Batch(", "offline": "func (c *Client) FlushOffline(",
-        "retry": "idempotency-key", "revoke": "func (c *Client) Revoke(",
-        "identify": "func (c *Client) Identify(", "flags": "func (c *Client) FlagDecision(",
-        "flags-stream": "func (c *Client) streamFlags(", "features": "func (c *Client) Features(", "visitor-token": "func (c *Client) VisitorToken(",
-        "recommend": "func (c *Client) Recommend(", "preference-history": "func (c *Client) PreferenceHistory(",
-        "group-profile": "func (c *Client) GetGroup(", "profile": "func (c *Client) Profile(", "preferences": "func (c *Client) SetPreferences(", "alias-merge": "func (c *Client) Alias(", "event-fate": "func (c *Client) EventFate(", "change-feed": "func (c *Client) ChangeStream(",
+        "aspects": "func (c *Client) Aspects(",
+        "paging": "func (c *Client) Paginate(",
+        "typed-errors": "ErrInvalidCursor",
+        "lookalike": "func (c *Client) Lookalike(",
+        "lookalike-score": "func (c *Client) LookalikeScore(",
+        "consent": "func (c *Client) SetConsent(",
+        "track": "func (c *Client) Track(",
+        "money": "func NewMoney(",
+        "batch": "func (c *Client) Batch(",
+        "offline": "func (c *Client) FlushOffline(",
+        "retry": "idempotency-key",
+        "revoke": "func (c *Client) Revoke(",
+        "identify": "func (c *Client) Identify(",
+        "flags": "func (c *Client) FlagDecision(",
+        "flags-stream": "func (c *Client) streamFlags(",
+        "features": "func (c *Client) Features(",
+        "visitor-token": "func (c *Client) VisitorToken(",
+        "recommend": "func (c *Client) Recommend(",
+        "preference-history": "func (c *Client) PreferenceHistory(",
+        "group-profile": "func (c *Client) GetGroup(",
+        "profile": "func (c *Client) Profile(",
+        "preferences": "func (c *Client) SetPreferences(",
+        "alias-merge": "func (c *Client) Alias(",
+        "event-fate": "func (c *Client) EventFate(",
+        "change-feed": "func (c *Client) ChangeStream(",
         "conformance": "conformance.json"
       }
     },
     "ruby": {
-      "label": "Ruby", "kind": "server",
+      "label": "Ruby",
+      "kind": "server",
       "registry": "RubyGems `bivrotha`",
-      "manifest": {"file": "lib/bivrotha.rb", "version": "VERSION = \"(.+?)\""},
-      "routes": {"file": "lib/bivrotha/routes.rb", "lang": "ruby"},
+      "manifest": {
+        "file": "lib/bivrotha.rb",
+        "version": "VERSION = \"(.+?)\""
+      },
+      "routes": {
+        "file": "lib/bivrotha/routes.rb",
+        "lang": "ruby"
+      },
       "symbols": {
-        "aspects": "class Aspects", "paging": "def paginate(path, query = {})", "typed-errors": "class PlanUpgradeRequired < Error",
-        "lookalike": "def lookalike(", "lookalike-score": "def lookalike_score(",
-        "consent": "def set_consent(", "track": "def track(", "batch": "def batch(",
-        "offline": "def flush_offline", "retry": "idempotency-key", "revoke": "def revoke(",
-        "identify": "def identify(", "flags": "def flag_decision(", "features": "def features(", "visitor-token": "def visitor_token(",
-        "recommend": "def recommend(", "preference-history": "def preference_history(",
-        "group-profile": "def get_group(", "profile": "def profile(", "preferences": "def set_preferences(", "alias-merge": "def alias(", "event-fate": "def event_fate(", "change-feed": "def change_stream(",
+        "aspects": "class Aspects",
+        "paging": "def paginate(path, query = {})",
+        "typed-errors": "class PlanUpgradeRequired < Error",
+        "lookalike": "def lookalike(",
+        "lookalike-score": "def lookalike_score(",
+        "consent": "def set_consent(",
+        "track": "def track(",
+        "batch": "def batch(",
+        "offline": "def flush_offline",
+        "retry": "idempotency-key",
+        "revoke": "def revoke(",
+        "identify": "def identify(",
+        "flags": "def flag_decision(",
+        "features": "def features(",
+        "visitor-token": "def visitor_token(",
+        "recommend": "def recommend(",
+        "preference-history": "def preference_history(",
+        "group-profile": "def get_group(",
+        "profile": "def profile(",
+        "preferences": "def set_preferences(",
+        "alias-merge": "def alias(",
+        "event-fate": "def event_fate(",
+        "change-feed": "def change_stream(",
         "conformance": "conformance.json"
       }
     },
     "php": {
-      "label": "PHP", "kind": "server",
+      "label": "PHP",
+      "kind": "server",
       "registry": "Packagist `bivrotha/bivrotha`",
-      "manifest": {"file": "src/Client.php", "version": "VERSION = '(.+?)'"},
-      "routes": {"file": "src/Routes.php", "lang": "php"},
+      "manifest": {
+        "file": "src/Client.php",
+        "version": "VERSION = '(.+?)'"
+      },
+      "routes": {
+        "file": "src/Routes.php",
+        "lang": "php"
+      },
       "symbols": {
-        "aspects": "final class Aspects", "paging": "public function paginate(string $path", "typed-errors": "final class PlanUpgradeRequired extends BivrothaException",
-        "lookalike": "public function lookalike(", "lookalike-score": "public function lookalikeScore(",
-        "consent": "public function setConsent(", "track": "public function track(",
-        "batch": "public function batch(", "offline": "public function flushOffline(",
-        "retry": "idempotency-key", "revoke": "public function revoke(",
-        "identify": "public function identify(", "flags": "public function flagDecision(",
-        "features": "public function features(", "visitor-token": "public function visitorToken(", "recommend": "public function recommend(",
+        "aspects": "final class Aspects",
+        "paging": "public function paginate(string $path",
+        "typed-errors": "final class PlanUpgradeRequired extends BivrothaException",
+        "lookalike": "public function lookalike(",
+        "lookalike-score": "public function lookalikeScore(",
+        "consent": "public function setConsent(",
+        "track": "public function track(",
+        "batch": "public function batch(",
+        "offline": "public function flushOffline(",
+        "retry": "idempotency-key",
+        "revoke": "public function revoke(",
+        "identify": "public function identify(",
+        "flags": "public function flagDecision(",
+        "features": "public function features(",
+        "visitor-token": "public function visitorToken(",
+        "recommend": "public function recommend(",
         "preference-history": "public function preferenceHistory(",
-        "group-profile": "public function getGroup(", "profile": "public function profile(", "preferences": "public function setPreferences(", "alias-merge": "public function alias(", "event-fate": "public function eventFate(", "change-feed": "public function changeStream(",
+        "group-profile": "public function getGroup(",
+        "profile": "public function profile(",
+        "preferences": "public function setPreferences(",
+        "alias-merge": "public function alias(",
+        "event-fate": "public function eventFate(",
+        "change-feed": "public function changeStream(",
         "conformance": "conformance.json"
       }
     },
     "java": {
-      "label": "Java", "kind": "server",
+      "label": "Java",
+      "kind": "server",
       "registry": "Maven Central `com.bivrotha:bivrotha`",
-      "manifest": {"file": "build.gradle.kts", "version": "version = \"(.+?)\""},
-      "routes": {"file": "src/main/java/com/bivrotha/Routes.java", "lang": "java"},
+      "manifest": {
+        "file": "build.gradle.kts",
+        "version": "version = \"(.+?)\""
+      },
+      "routes": {
+        "file": "src/main/java/com/bivrotha/Routes.java",
+        "lang": "java"
+      },
       "symbols": {
-        "aspects": "public Aspects aspects()", "paging": "paginate(", "typed-errors": "class PlanUpgradeRequiredException extends BivrothaException",
-        "lookalike": "public Map<String, Object> lookalike(", "lookalike-score": "public Map<String, Object> lookalikeScore(",
-        "consent": "public void setConsent(", "track": "public boolean track(", "batch": "public int batch(",
-        "offline": "public synchronized int flushOffline(", "retry": "idempotency-key",
-        "revoke": "public Map<String, Object> revoke(", "identify": "public boolean identify(",
-        "flags": "public Flags.Decision flagDecision(", "features": "public Map<String, Object> features(", "visitor-token": "public Map<String, Object> visitorToken(",
-        "recommend": "public Map<String, Object> recommend(", "preference-history": "public Map<String, Object> preferenceHistory(",
-        "group-profile": "public Map<String, Object> getGroup(", "profile": "public Map<String, Object> profile(", "preferences": "public boolean setPreferences(", "alias-merge": "public Map<String, Object> alias(", "event-fate": "public Map<String, Object> eventFate(", "change-feed": "public void changeStream(",
+        "aspects": "public Aspects aspects()",
+        "paging": "paginate(",
+        "typed-errors": "class PlanUpgradeRequiredException extends BivrothaException",
+        "lookalike": "public Map<String, Object> lookalike(",
+        "lookalike-score": "public Map<String, Object> lookalikeScore(",
+        "consent": "public void setConsent(",
+        "track": "public boolean track(",
+        "batch": "public int batch(",
+        "offline": "public synchronized int flushOffline(",
+        "retry": "idempotency-key",
+        "revoke": "public Map<String, Object> revoke(",
+        "identify": "public boolean identify(",
+        "flags": "public Flags.Decision flagDecision(",
+        "features": "public Map<String, Object> features(",
+        "visitor-token": "public Map<String, Object> visitorToken(",
+        "recommend": "public Map<String, Object> recommend(",
+        "preference-history": "public Map<String, Object> preferenceHistory(",
+        "group-profile": "public Map<String, Object> getGroup(",
+        "profile": "public Map<String, Object> profile(",
+        "preferences": "public boolean setPreferences(",
+        "alias-merge": "public Map<String, Object> alias(",
+        "event-fate": "public Map<String, Object> eventFate(",
+        "change-feed": "public void changeStream(",
         "conformance": "conformance.json"
       }
     },
     "dotnet": {
-      "label": ".NET", "kind": "server",
+      "label": ".NET",
+      "kind": "server",
       "registry": "NuGet `Bivrotha`",
-      "manifest": {"file": "src/Bivrotha/Bivrotha.csproj", "version": "<Version>(.+?)</Version>"},
-      "routes": {"file": "src/Bivrotha/Routes.cs", "lang": "dotnet"},
+      "manifest": {
+        "file": "src/Bivrotha/Bivrotha.csproj",
+        "version": "<Version>(.+?)</Version>"
+      },
+      "routes": {
+        "file": "src/Bivrotha/Routes.cs",
+        "lang": "dotnet"
+      },
       "symbols": {
-        "aspects": "public AspectsApi Aspects", "paging": "public async IAsyncEnumerable<JsonElement> PaginateAsync(", "typed-errors": "class PlanUpgradeRequiredException : BivrothaException",
-        "lookalike": "LookalikeAsync(", "lookalike-score": "LookalikeScoreAsync(",
-        "consent": "public void SetConsent(", "track": "TrackAsync(", "batch": "BatchAsync(",
-        "offline": "FlushOfflineAsync(", "retry": "idempotency-key", "revoke": "RevokeAsync(",
-        "identify": "IdentifyAsync(", "flags": "FlagDecisionAsync(", "features": "FeaturesAsync(", "visitor-token": "VisitorTokenAsync(",
-        "recommend": "RecommendAsync(", "preference-history": "PreferenceHistoryAsync(",
-        "group-profile": "GetGroupAsync(", "profile": "ProfileAsync(", "preferences": "SetPreferencesAsync(", "alias-merge": "AliasAsync(", "event-fate": "EventFateAsync(", "change-feed": "ChangeStreamAsync(",
+        "aspects": "public AspectsApi Aspects",
+        "paging": "public async IAsyncEnumerable<JsonElement> PaginateAsync(",
+        "typed-errors": "class PlanUpgradeRequiredException : BivrothaException",
+        "lookalike": "LookalikeAsync(",
+        "lookalike-score": "LookalikeScoreAsync(",
+        "consent": "public void SetConsent(",
+        "track": "TrackAsync(",
+        "batch": "BatchAsync(",
+        "offline": "FlushOfflineAsync(",
+        "retry": "idempotency-key",
+        "revoke": "RevokeAsync(",
+        "identify": "IdentifyAsync(",
+        "flags": "FlagDecisionAsync(",
+        "features": "FeaturesAsync(",
+        "visitor-token": "VisitorTokenAsync(",
+        "recommend": "RecommendAsync(",
+        "preference-history": "PreferenceHistoryAsync(",
+        "group-profile": "GetGroupAsync(",
+        "profile": "ProfileAsync(",
+        "preferences": "SetPreferencesAsync(",
+        "alias-merge": "AliasAsync(",
+        "event-fate": "EventFateAsync(",
+        "change-feed": "ChangeStreamAsync(",
         "conformance": "conformance.json"
       }
     },
     "rust": {
-      "label": "Rust", "kind": "server",
+      "label": "Rust",
+      "kind": "server",
       "registry": "crates.io `bivrotha`",
-      "manifest": {"file": "Cargo.toml", "version": "^version = \"(.+?)\""},
-      "routes": {"file": "src/routes.rs", "lang": "rust"},
+      "manifest": {
+        "file": "Cargo.toml",
+        "version": "^version = \"(.+?)\""
+      },
+      "routes": {
+        "file": "src/routes.rs",
+        "lang": "rust"
+      },
       "symbols": {
-        "aspects": "pub fn aspects(", "paging": "pub fn paginate(", "typed-errors": "pub fn is_invalid_cursor(",
-        "lookalike": "pub fn lookalike(", "lookalike-score": "pub fn lookalike_score(",
-        "consent": "pub fn set_consent(", "track": "pub fn track(", "batch": "pub fn batch(",
-        "offline": "pub fn flush_offline(", "retry": "idempotency-key", "revoke": "pub fn revoke(",
-        "identify": "pub fn identify(", "flags": "pub fn flag_decision(", "features": "pub fn features(", "visitor-token": "pub fn visitor_token(",
-        "recommend": "pub fn recommend(", "preference-history": "pub fn preference_history(",
-        "group-profile": "pub fn get_group(", "profile": "pub fn profile(", "preferences": "pub fn set_preferences(", "alias-merge": "pub fn alias(", "event-fate": "pub fn event_fate(", "change-feed": "pub fn change_stream(",
+        "aspects": "pub fn aspects(",
+        "paging": "pub fn paginate(",
+        "typed-errors": "pub fn is_invalid_cursor(",
+        "lookalike": "pub fn lookalike(",
+        "lookalike-score": "pub fn lookalike_score(",
+        "consent": "pub fn set_consent(",
+        "track": "pub fn track(",
+        "batch": "pub fn batch(",
+        "offline": "pub fn flush_offline(",
+        "retry": "idempotency-key",
+        "revoke": "pub fn revoke(",
+        "identify": "pub fn identify(",
+        "flags": "pub fn flag_decision(",
+        "features": "pub fn features(",
+        "visitor-token": "pub fn visitor_token(",
+        "recommend": "pub fn recommend(",
+        "preference-history": "pub fn preference_history(",
+        "group-profile": "pub fn get_group(",
+        "profile": "pub fn profile(",
+        "preferences": "pub fn set_preferences(",
+        "alias-merge": "pub fn alias(",
+        "event-fate": "pub fn event_fate(",
+        "change-feed": "pub fn change_stream(",
         "conformance": "conformance.json"
       }
     }

@@ -1,22 +1,59 @@
 {
   "features": [
-    {"id": "trait-value", "scope": "server", "name": "A trait with its own source, time and confidence (traitValue)", "route": "POST /v1/traits, POST /v1/identify"},
-    {"id": "trait-null-removes", "scope": "server", "name": "A null trait value removes the trait", "route": "POST /v1/traits, POST /v1/identify"},
-    {"id": "trait-remove", "scope": "server", "name": "Remove one customer trait from the management API", "route": "DELETE /api/v1/profiles/traits"},
-    {"id": "trait-history", "scope": "server", "name": "Read how a person's traits changed", "route": "GET /api/v1/profiles/traits/history"},
-    {"id": "profile-panel", "scope": "server", "name": "Support panel with include, traits and top, and its saved layout", "route": "GET /api/v1/profiles/panel, GET|PUT /api/v1/profiles/panel/layout"},
-    {"id": "profile-maturity", "scope": "server", "name": "maturity on the profile document", "route": "GET /v1/profiles/{subject}"}
+    {
+      "id": "trait-value",
+      "scope": "server",
+      "name": "A trait with its own source, time and confidence (traitValue)",
+      "route": "POST /v1/traits, POST /v1/identify"
+    },
+    {
+      "id": "trait-null-removes",
+      "scope": "server",
+      "name": "A null trait value removes the trait",
+      "route": "POST /v1/traits, POST /v1/identify"
+    },
+    {
+      "id": "trait-remove",
+      "scope": "server",
+      "name": "Remove one customer trait from the management API",
+      "route": "DELETE /api/v1/profiles/traits"
+    },
+    {
+      "id": "trait-history",
+      "scope": "server",
+      "name": "Read how a person's traits changed",
+      "route": "GET /api/v1/profiles/traits/history"
+    },
+    {
+      "id": "profile-panel",
+      "scope": "server",
+      "name": "Support panel with include, traits and top, and its saved layout",
+      "route": "GET /api/v1/profiles/panel, GET|PUT /api/v1/profiles/panel/layout"
+    },
+    {
+      "id": "profile-maturity",
+      "scope": "server",
+      "name": "maturity on the profile document",
+      "route": "GET /v1/profiles/{subject}"
+    }
   ],
   "sdks": {
     "node": {
-      "since": {"trait-value": "unreleased", "trait-null-removes": "unreleased", "trait-remove": "unreleased", "trait-history": "unreleased", "profile-panel": "unreleased", "profile-maturity": "unreleased"},
+      "since": {
+        "trait-value": "unreleased",
+        "trait-null-removes": "unreleased",
+        "trait-remove": "unreleased",
+        "trait-history": "unreleased",
+        "profile-panel": "unreleased",
+        "profile-maturity": "unreleased"
+      },
       "symbols": {
         "trait-value": "export function traitValue(",
         "trait-null-removes": "send null itself, not a wrapper",
         "trait-remove": "removeTrait: (",
         "trait-history": "traitHistory: (",
         "profile-panel": "setPanelLayout: (",
-        "profile-maturity": "maturity?: Maturity;"
+        "profile-maturity": "maturity?: {"
       }
     }
   }

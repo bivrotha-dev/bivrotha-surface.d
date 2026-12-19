@@ -11,6 +11,9 @@
     "node": {
       "symbols": {
         "sale-share-opt-out": "saleShareOptOut?: boolean;"
+      },
+      "since": {
+        "sale-share-opt-out": "unreleased"
       }
     }
   }

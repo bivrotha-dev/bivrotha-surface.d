@@ -11,6 +11,9 @@
     "node": {
       "symbols": {
         "receipt-sample-rate": "sampleRate?: number;"
+      },
+      "since": {
+        "receipt-sample-rate": "unreleased"
       }
     }
   }

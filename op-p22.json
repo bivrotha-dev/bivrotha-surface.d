@@ -18,11 +18,11 @@
       "symbols": {
         "sla": {
           "symbol": "claimSla: (period: string)",
-          "since": "0.4.0"
+          "since": "unreleased"
         },
         "status-probes": {
           "symbol": "readonly status = {",
-          "since": "0.4.0"
+          "since": "unreleased"
         }
       }
     }

@@ -16,18 +16,30 @@
       "symbols": {
         "recommend-query": "query?: string;",
         "recommend-search-feedback": "searchId?: string;"
+      },
+      "since": {
+        "recommend-query": "unreleased",
+        "recommend-search-feedback": "unreleased"
       }
     },
     "node": {
       "symbols": {
         "recommend-query": "query?: string;",
         "recommend-search-feedback": "searchId?: string;"
+      },
+      "since": {
+        "recommend-query": "unreleased",
+        "recommend-search-feedback": "unreleased"
       }
     },
     "react-native": {
       "symbols": {
         "recommend-query": "query?: string;",
         "recommend-search-feedback": "searchId?: string;"
+      },
+      "since": {
+        "recommend-query": "unreleased",
+        "recommend-search-feedback": "unreleased"
       }
     }
   }

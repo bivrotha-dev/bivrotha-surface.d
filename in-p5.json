@@ -11,6 +11,9 @@
     "node": {
       "symbols": {
         "destination-resume": "resume: (id: string)"
+      },
+      "since": {
+        "destination-resume": "unreleased"
       }
     }
   }

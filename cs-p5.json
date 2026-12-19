@@ -1,14 +1,36 @@
 {
   "features": [
-    {"id": "consent-scope", "scope": "server", "name": "Consent scope: an answer holds on one property or on every property of the org (scope, allProperties)", "route": "PUT /v1/consent/{subject}, POST /v1/consent/revoke"},
-    {"id": "consent-wait", "scope": "server", "name": "Consent writes that wait until applied (wait, ConsentWaitTimeoutError carrying changeId)", "route": "PUT /v1/consent/{subject}?wait=1, POST /v1/consent/revoke?wait=1"},
-    {"id": "consent-state", "scope": "server", "name": "Consent state per purpose: granted, denied, unset or default (state, scopes, propertyId, region)", "route": "GET /v1/consent/{subject}"}
+    {
+      "id": "consent-scope",
+      "scope": "server",
+      "name": "Consent scope: an answer holds on one property or on every property of the org (scope, allProperties)",
+      "route": "PUT /v1/consent/{subject}, POST /v1/consent/revoke"
+    },
+    {
+      "id": "consent-wait",
+      "scope": "server",
+      "name": "Consent writes that wait until applied (wait, ConsentWaitTimeoutError carrying changeId)",
+      "route": "PUT /v1/consent/{subject}?wait=1, POST /v1/consent/revoke?wait=1"
+    },
+    {
+      "id": "consent-state",
+      "scope": "server",
+      "name": "Consent state per purpose: granted, denied, unset or default (state, scopes, propertyId, region)",
+      "route": "GET /v1/consent/{subject}"
+    }
   ],
   "sdks": {
-    "node": {"symbols": {
-      "consent-scope": "scope?: ConsentScope;",
-      "consent-wait": "export class ConsentWaitTimeoutError",
-      "consent-state": "state?: ConsentPurposeStates;"
-    }}
+    "node": {
+      "symbols": {
+        "consent-scope": "scope?: ConsentScope;",
+        "consent-wait": "export class ConsentWaitTimeoutError",
+        "consent-state": "state?: ConsentPurposeStates;"
+      },
+      "since": {
+        "consent-scope": "unreleased",
+        "consent-wait": "unreleased",
+        "consent-state": "unreleased"
+      }
+    }
   }
 }

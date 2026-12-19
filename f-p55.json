@@ -24,11 +24,11 @@
       "symbols": {
         "app-context": {
           "symbol": "surface: opts.surface ?? \"web\"",
-          "since": "0.4.1"
+          "since": "unreleased"
         },
         "session-id": {
           "symbol": "cfg.sessionTimeoutSeconds",
-          "since": "0.4.1"
+          "since": "unreleased"
         }
       }
     },
@@ -36,11 +36,11 @@
       "symbols": {
         "app-context": {
           "symbol": "function hostContext(",
-          "since": "0.5.0"
+          "since": "unreleased"
         },
         "session-id": {
           "symbol": "this.#cfg.sessionTimeoutSeconds",
-          "since": "0.5.0"
+          "since": "unreleased"
         }
       }
     },
@@ -96,7 +96,7 @@
       "symbols": {
         "context-passthrough": {
           "symbol": "function typedContext(",
-          "since": "0.4.0"
+          "since": "unreleased"
         }
       }
     }

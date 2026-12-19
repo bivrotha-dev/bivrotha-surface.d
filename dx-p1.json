@@ -207,10 +207,10 @@
         "privacy-manifest": "0.2.0",
         "conformance": "0.1.0",
         "typed-register": "unreleased",
-        "flush-timer": "0.5.0",
-        "remote-rules": "0.5.0",
-        "typed-events": "0.5.0",
-        "session": "0.5.0",
+        "flush-timer": "unreleased",
+        "remote-rules": "unreleased",
+        "typed-events": "unreleased",
+        "session": "unreleased",
         "app-id": "unreleased",
         "recommend-blend": "unreleased"
       }
@@ -250,7 +250,7 @@
         "remote-config": "0.3.0",
         "privacy-manifest": "0.2.0",
         "conformance": "0.4.0",
-        "app-id": "0.4.0"
+        "app-id": "unreleased"
       }
     },
     "kotlin": {
@@ -286,7 +286,7 @@
         "in-app": "0.1.0",
         "remote-config": "0.3.0",
         "conformance": "0.4.0",
-        "app-id": "0.2.0"
+        "app-id": "unreleased"
       }
     },
     "flutter": {
@@ -322,7 +322,7 @@
         "remote-config": "0.3.0",
         "privacy-manifest": "0.3.0",
         "conformance": "0.4.0",
-        "app-id": "0.4.0"
+        "app-id": "unreleased"
       }
     },
     "unity": {
@@ -359,7 +359,7 @@
         "remote-config": "0.3.0",
         "privacy-manifest": "0.2.0",
         "conformance": "0.4.0",
-        "app-id": "0.4.0"
+        "app-id": "unreleased"
       }
     },
     "py": {
@@ -395,9 +395,9 @@
         "event-fate": "0.3.0",
         "change-feed": "0.1.0",
         "conformance": "0.1.0",
-        "webhook-verify": "0.4.2",
-        "webhook-events": "0.4.2",
-        "jobs": "0.4.2"
+        "webhook-verify": "unreleased",
+        "webhook-events": "unreleased",
+        "jobs": "unreleased"
       }
     },
     "go": {
@@ -469,7 +469,7 @@
         "event-fate": "0.3.0",
         "change-feed": "0.3.0",
         "conformance": "0.1.0",
-        "jobs": "0.4.1"
+        "jobs": "unreleased"
       }
     },
     "php": {
@@ -503,7 +503,7 @@
         "event-fate": "0.3.0",
         "change-feed": "0.1.0",
         "conformance": "0.1.0",
-        "jobs": "0.4.1"
+        "jobs": "unreleased"
       }
     },
     "java": {
@@ -537,7 +537,7 @@
         "event-fate": "0.3.0",
         "change-feed": "0.3.0",
         "conformance": "0.1.0",
-        "jobs": "0.4.1"
+        "jobs": "unreleased"
       }
     },
     "dotnet": {
@@ -571,7 +571,7 @@
         "event-fate": "0.3.0",
         "change-feed": "0.3.0",
         "conformance": "0.1.0",
-        "jobs": "0.4.1"
+        "jobs": "unreleased"
       }
     },
     "rust": {

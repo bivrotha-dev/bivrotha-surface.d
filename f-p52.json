@@ -12,7 +12,7 @@
       "symbols": {
         "aspect-changes": {
           "symbol": "allChanges: (q: AspectChangesQuery",
-          "since": "0.4.0"
+          "since": "unreleased"
         }
       }
     }

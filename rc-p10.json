@@ -1,8 +1,23 @@
 {
   "features": [
-    {"id": "catalog-patch", "scope": "server", "name": "Change catalog items in place: patch(items) merges, null clears, never creates, chunks of 1000", "route": "PATCH /api/v1/catalogs/items"},
-    {"id": "catalog-ordering", "scope": "server", "name": "Out-of-order catalog writes: item version and updatedAt, skipped[] summed across chunks", "route": "PUT /api/v1/catalogs/items"},
-    {"id": "catalog-import", "scope": "server", "name": "Bulk catalog import from a file url: import, importStatus, waitForImport", "route": "POST /api/v1/catalogs/items/import"}
+    {
+      "id": "catalog-patch",
+      "scope": "server",
+      "name": "Change catalog items in place: patch(items) merges, null clears, never creates, chunks of 1000",
+      "route": "PATCH /api/v1/catalogs/items"
+    },
+    {
+      "id": "catalog-ordering",
+      "scope": "server",
+      "name": "Out-of-order catalog writes: item version and updatedAt, skipped[] summed across chunks",
+      "route": "PUT /api/v1/catalogs/items"
+    },
+    {
+      "id": "catalog-import",
+      "scope": "server",
+      "name": "Bulk catalog import from a file url: import, importStatus, waitForImport",
+      "route": "POST /api/v1/catalogs/items/import"
+    }
   ],
   "sdks": {
     "node": {
@@ -10,6 +25,11 @@
         "catalog-patch": "export type CatalogPatchInput",
         "catalog-ordering": "skipped?: CatalogSkipped[]",
         "catalog-import": "waitForImport: async ("
+      },
+      "since": {
+        "catalog-patch": "unreleased",
+        "catalog-ordering": "unreleased",
+        "catalog-import": "unreleased"
       }
     }
   }

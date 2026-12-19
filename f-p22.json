@@ -1,10 +1,34 @@
 {
   "features": [
-    {"id": "rate-limit-state", "scope": "server", "name": "RateLimit-* headers read into rateLimit {limit, remaining, resetSeconds, scope}; a rate-limit error that names the bucket (scope, limit, burst, retryAfterMs) and is retried after that wait", "route": null},
-    {"id": "rate-limit-backoff", "scope": "client", "name": "Back off while the edge reports RateLimit-Remaining 0 or answers 429", "route": null}
+    {
+      "id": "rate-limit-state",
+      "scope": "server",
+      "name": "RateLimit-* headers read into rateLimit {limit, remaining, resetSeconds, scope}; a rate-limit error that names the bucket (scope, limit, burst, retryAfterMs) and is retried after that wait",
+      "route": null
+    },
+    {
+      "id": "rate-limit-backoff",
+      "scope": "client",
+      "name": "Back off while the edge reports RateLimit-Remaining 0 or answers 429",
+      "route": null
+    }
   ],
   "sdks": {
-    "node": {"symbols": {"rate-limit-state": {"symbol": "export class RateLimitError", "since": "unreleased"}}},
-    "js": {"symbols": {"rate-limit-backoff": {"symbol": "ratelimit-remaining", "since": "0.4.1"}}}
+    "node": {
+      "symbols": {
+        "rate-limit-state": {
+          "symbol": "export class RateLimitError",
+          "since": "unreleased"
+        }
+      }
+    },
+    "js": {
+      "symbols": {
+        "rate-limit-backoff": {
+          "symbol": "ratelimit-remaining",
+          "since": "unreleased"
+        }
+      }
+    }
   }
 }

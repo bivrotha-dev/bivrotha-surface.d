@@ -1,8 +1,20 @@
 {
   "features": [
-    {"id": "consent-get", "scope": "server", "name": "Stored consent of the person a subject belongs to (all linked ids)", "route": "GET /v1/consent/{subject}"}
+    {
+      "id": "consent-get",
+      "scope": "server",
+      "name": "Stored consent of the person a subject belongs to (all linked ids)",
+      "route": "GET /v1/consent/{subject}"
+    }
   ],
   "sdks": {
-    "node": {"symbols": {"consent-get": {"symbol": "get: (subject: string): Promise<ConsentState>", "since": "0.2.0"}}}
+    "node": {
+      "symbols": {
+        "consent-get": {
+          "symbol": "): Promise<ConsentState> => {",
+          "since": "0.2.0"
+        }
+      }
+    }
   }
 }

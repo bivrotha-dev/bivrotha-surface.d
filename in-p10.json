@@ -14,8 +14,29 @@
     }
   ],
   "sdks": {
-    "js": { "symbols": { "subscriptions": "async setSubscription(" } },
-    "node": { "symbols": { "subscriptions-server": "readonly subscriptions = {" } },
-    "react-native": { "symbols": { "subscriptions": "async setSubscription(" } }
+    "js": {
+      "symbols": {
+        "subscriptions": "async setSubscription("
+      },
+      "since": {
+        "subscriptions": "unreleased"
+      }
+    },
+    "node": {
+      "symbols": {
+        "subscriptions-server": "readonly subscriptions = {"
+      },
+      "since": {
+        "subscriptions-server": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "subscriptions": "async setSubscription("
+      },
+      "since": {
+        "subscriptions": "unreleased"
+      }
+    }
   }
 }

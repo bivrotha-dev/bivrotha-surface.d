@@ -18,7 +18,11 @@
   ],
   "sdks": {
     "js": {
-      "since": {"recommend-scope": "unreleased", "recommend-preferences": "unreleased", "recommend-session": "unreleased"},
+      "since": {
+        "recommend-scope": "unreleased",
+        "recommend-preferences": "unreleased",
+        "recommend-session": "unreleased"
+      },
       "symbols": {
         "recommend-scope": "scope?: { owner: string };",
         "recommend-preferences": "preferences?: Record<string, RecommendPreferenceRule>;",
@@ -26,7 +30,11 @@
       }
     },
     "node": {
-      "since": {"recommend-scope": "unreleased", "recommend-preferences": "unreleased", "recommend-session": "unreleased"},
+      "since": {
+        "recommend-scope": "unreleased",
+        "recommend-preferences": "unreleased",
+        "recommend-session": "unreleased"
+      },
       "symbols": {
         "recommend-scope": "scope?: { owner: string };",
         "recommend-preferences": "preferences?: Record<string, RecommendPreferenceRule>;",
@@ -34,7 +42,11 @@
       }
     },
     "react-native": {
-      "since": {"recommend-scope": "unreleased", "recommend-preferences": "unreleased", "recommend-session": "unreleased"},
+      "since": {
+        "recommend-scope": "unreleased",
+        "recommend-preferences": "unreleased",
+        "recommend-session": "unreleased"
+      },
       "symbols": {
         "recommend-scope": "scope?: { owner: string };",
         "recommend-preferences": "preferences?: Record<string, RecommendPreferenceRule>;",

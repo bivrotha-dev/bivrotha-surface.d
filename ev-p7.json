@@ -18,16 +18,51 @@
       "symbols": {
         "write-proof": "visitorTokenProvider?: (anonymousId: string)",
         "pixel-referrer": "img.referrerPolicy = \"origin\""
+      },
+      "since": {
+        "write-proof": "unreleased",
+        "pixel-referrer": "unreleased"
       }
     },
     "react-native": {
       "symbols": {
         "write-proof": "visitorTokenProvider?: (anonymousId: string)"
+      },
+      "since": {
+        "write-proof": "unreleased"
       }
     },
-    "swift": { "symbols": { "write-proof": "visitorTokenProvider" } },
-    "kotlin": { "symbols": { "write-proof": "visitorTokenProvider" } },
-    "flutter": { "symbols": { "write-proof": "visitorTokenProvider" } },
-    "unity": { "symbols": { "write-proof": "visitorTokenProvider" } }
+    "swift": {
+      "symbols": {
+        "write-proof": "visitorTokenProvider"
+      },
+      "since": {
+        "write-proof": "unreleased"
+      }
+    },
+    "kotlin": {
+      "symbols": {
+        "write-proof": "visitorTokenProvider"
+      },
+      "since": {
+        "write-proof": "unreleased"
+      }
+    },
+    "flutter": {
+      "symbols": {
+        "write-proof": "visitorTokenProvider"
+      },
+      "since": {
+        "write-proof": "unreleased"
+      }
+    },
+    "unity": {
+      "symbols": {
+        "write-proof": "VisitorTokenProvider"
+      },
+      "since": {
+        "write-proof": "unreleased"
+      }
+    }
   }
 }

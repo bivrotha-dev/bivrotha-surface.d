@@ -1,15 +1,52 @@
 {
   "features": [
-    {"id": "jobs", "scope": "server", "name": "Management jobs: status of imports, exports and other long operations (list, get, cancel, wait)", "route": "GET /api/v1/jobs[/{id}], POST /api/v1/jobs/{id}/cancel"}
+    {
+      "id": "jobs",
+      "scope": "server",
+      "name": "Management jobs: status of imports, exports and other long operations (list, get, cancel, wait)",
+      "route": "GET /api/v1/jobs[/{id}], POST /api/v1/jobs/{id}/cancel"
+    }
   ],
   "sdks": {
-    "node": {"symbols": {"jobs": "readonly jobs = {"}},
-    "py": {"symbols": {"jobs": "class Jobs:"}},
-    "go": {"symbols": {"jobs": "func (c *Client) Jobs("}},
-    "ruby": {"symbols": {"jobs": "class Jobs"}},
-    "php": {"symbols": {"jobs": "final class Jobs"}},
-    "java": {"symbols": {"jobs": "public Jobs jobs()"}},
-    "dotnet": {"symbols": {"jobs": "public JobsApi Jobs"}},
-    "rust": {"symbols": {"jobs": "pub fn jobs("}}
+    "node": {
+      "symbols": {
+        "jobs": "readonly jobs = {"
+      }
+    },
+    "py": {
+      "symbols": {
+        "jobs": "class Jobs:"
+      }
+    },
+    "go": {
+      "symbols": {
+        "jobs": "func (c *Client) Jobs("
+      }
+    },
+    "ruby": {
+      "symbols": {
+        "jobs": "class Jobs"
+      }
+    },
+    "php": {
+      "symbols": {
+        "jobs": "final class Jobs"
+      }
+    },
+    "java": {
+      "symbols": {
+        "jobs": "public Jobs jobs()"
+      }
+    },
+    "dotnet": {
+      "symbols": {
+        "jobs": "public JobsApi Jobs"
+      }
+    },
+    "rust": {
+      "symbols": {
+        "jobs": "pub fn jobs("
+      }
+    }
   }
 }

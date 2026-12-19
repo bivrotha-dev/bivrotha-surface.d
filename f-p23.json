@@ -1,11 +1,36 @@
 {
   "features": [
-    {"id": "webhook-verify", "scope": "server", "name": "Verify a webhook signature (t=,v1= with a replay window)", "route": null},
-    {"id": "webhook-events", "scope": "server", "name": "Typed webhook events (constructEvent: verify, then the typed event)", "route": "GET /api/v1/webhooks/event-types"}
+    {
+      "id": "webhook-verify",
+      "scope": "server",
+      "name": "Verify a webhook signature (t=,v1= with a replay window)",
+      "route": null
+    },
+    {
+      "id": "webhook-events",
+      "scope": "server",
+      "name": "Typed webhook events (constructEvent: verify, then the typed event)",
+      "route": "GET /api/v1/webhooks/event-types"
+    }
   ],
   "sdks": {
-    "node": {"symbols": {"webhook-verify": "export async function verifyWebhook(", "webhook-events": "export async function constructEvent("}},
-    "py": {"symbols": {"webhook-verify": "def verify_webhook(", "webhook-events": "def construct_event("}},
-    "go": {"symbols": {"webhook-verify": "func VerifyWebhook(", "webhook-events": "func ConstructEvent("}}
+    "node": {
+      "symbols": {
+        "webhook-verify": "export async function verifyWebhook(",
+        "webhook-events": "export async function constructEvent("
+      }
+    },
+    "py": {
+      "symbols": {
+        "webhook-verify": "def verify_webhook(",
+        "webhook-events": "def construct_event("
+      }
+    },
+    "go": {
+      "symbols": {
+        "webhook-verify": "func VerifyWebhook(",
+        "webhook-events": "func ConstructEvent("
+      }
+    }
   }
 }

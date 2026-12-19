@@ -11,6 +11,9 @@
     "node": {
       "symbols": {
         "transformation-ops": "replayFailures: (id: string, ids: string[])"
+      },
+      "since": {
+        "transformation-ops": "unreleased"
       }
     }
   }

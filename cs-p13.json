@@ -1,8 +1,17 @@
 {
   "features": [
-    {"id": "tombstones", "scope": "server", "name": "Tombstones (read one, lift it with a reason)", "route": "GET/DELETE /api/v1/consent/tombstones"}
+    {
+      "id": "tombstones",
+      "scope": "server",
+      "name": "Tombstones (read one, lift it with a reason)",
+      "route": "GET/DELETE /api/v1/consent/tombstones"
+    }
   ],
   "sdks": {
-    "node": {"symbols": {"tombstones": "liftTombstone(subject: string, o: { reason: string })"}}
+    "node": {
+      "symbols": {
+        "tombstones": "liftTombstone(subject: string, o: { reason: string })"
+      }
+    }
   }
 }

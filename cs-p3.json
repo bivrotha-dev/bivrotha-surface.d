@@ -11,6 +11,9 @@
     "node": {
       "symbols": {
         "receipt-consent": "export interface ReceiptConsent {"
+      },
+      "since": {
+        "receipt-consent": "unreleased"
       }
     }
   }

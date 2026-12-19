@@ -1,14 +1,42 @@
 {
   "features": [
-    {"id": "aspect-types", "scope": "server", "name": "The closed aspect type list with JSON Schema and example (GET /aspects/types), and the type filter of GET /aspects", "route": "GET /api/v1/aspects/types"},
-    {"id": "aspect-graph-weights", "scope": "server", "name": "Aspect relation graph with edge weight, origin and rule; depth, types and minWeight on GET /aspects/{key}", "route": "GET /api/v1/aspects/{key}"},
-    {"id": "aspect-value-types", "scope": "client", "name": "Typed values of compound aspects: AspectValue<K> for map, object, list and entity-list aspects", "route": null}
+    {
+      "id": "aspect-types",
+      "scope": "server",
+      "name": "The closed aspect type list with JSON Schema and example (GET /aspects/types), and the type filter of GET /aspects",
+      "route": "GET /api/v1/aspects/types"
+    },
+    {
+      "id": "aspect-graph-weights",
+      "scope": "server",
+      "name": "Aspect relation graph with edge weight, origin and rule; depth, types and minWeight on GET /aspects/{key}",
+      "route": "GET /api/v1/aspects/{key}"
+    },
+    {
+      "id": "aspect-value-types",
+      "scope": "client",
+      "name": "Typed values of compound aspects: AspectValue<K> for map, object, list and entity-list aspects",
+      "route": null
+    }
   ],
   "sdks": {
-    "node": {"symbols": {
-      "aspect-types": "types: () => this.request<{ items: AspectTypeInfo[] }>",
-      "aspect-graph-weights": "export type AspectGraphQuery"
-    }},
-    "js": {"symbols": {"aspect-value-types": "AspectValue,"}}
+    "node": {
+      "symbols": {
+        "aspect-types": "types: () => this.request<{ items: AspectTypeInfo[] }>",
+        "aspect-graph-weights": "export type AspectGraphQuery"
+      },
+      "since": {
+        "aspect-types": "unreleased",
+        "aspect-graph-weights": "unreleased"
+      }
+    },
+    "js": {
+      "symbols": {
+        "aspect-value-types": "AspectValue,"
+      },
+      "since": {
+        "aspect-value-types": "unreleased"
+      }
+    }
   }
 }

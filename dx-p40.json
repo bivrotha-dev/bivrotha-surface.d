@@ -11,6 +11,9 @@
     "node": {
       "symbols": {
         "batch-atomic": "batch(requests: BatchItem[], o: BatchOptions = {})"
+      },
+      "since": {
+        "batch-atomic": "unreleased"
       }
     }
   }

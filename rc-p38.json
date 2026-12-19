@@ -16,17 +16,28 @@
       "symbols": {
         "recommend-get": "export function recommendQuery(",
         "recommend-client-marker": "x-bivrotha-client"
+      },
+      "since": {
+        "recommend-get": "unreleased",
+        "recommend-client-marker": "unreleased"
       }
     },
     "node": {
       "symbols": {
         "recommend-get": "recommendCache?: boolean;"
+      },
+      "since": {
+        "recommend-get": "unreleased"
       }
     },
     "react-native": {
       "symbols": {
         "recommend-get": "export function recommendQuery(",
         "recommend-client-marker": "x-bivrotha-client"
+      },
+      "since": {
+        "recommend-get": "unreleased",
+        "recommend-client-marker": "unreleased"
       }
     }
   }

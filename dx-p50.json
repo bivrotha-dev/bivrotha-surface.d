@@ -2,197 +2,197 @@
   "sdks": {
     "dotnet": {
       "since": {
-        "error-retry": "0.4.1",
+        "error-retry": "unreleased",
         "trace": "unreleased"
       }
     },
     "flutter": {
       "since": {
         "app-context": "unreleased",
-        "error-retry": "0.4.1",
-        "recommend-response": "0.4.1",
+        "error-retry": "unreleased",
+        "recommend-response": "unreleased",
         "session-id": "unreleased",
         "trace": "unreleased"
       }
     },
     "go": {
       "since": {
-        "error-retry": "0.4.1",
+        "error-retry": "unreleased",
         "trace": "unreleased"
       }
     },
     "java": {
       "since": {
-        "error-retry": "0.4.1",
+        "error-retry": "unreleased",
         "trace": "unreleased"
       }
     },
     "js": {
       "since": {
-        "actor": "0.4.1",
-        "app-context": "0.4.1",
-        "batch-sent-at": "0.4.1",
+        "actor": "unreleased",
+        "app-context": "unreleased",
+        "batch-sent-at": "unreleased",
         "card-template": "0.2.0",
-        "cmp-category-map": "0.4.1",
-        "consent-category-map": "0.4.1",
-        "consent-cookie": "0.4.1",
-        "credential-prefix": "0.4.1",
-        "deprecation-warning": "0.4.1",
-        "error-retry": "0.4.1",
-        "event-exclude-from-browser": "0.4.1",
-        "event-group": "0.4.1",
-        "expired-drop": "0.4.1",
-        "flag-bucket-id": "0.4.1",
+        "cmp-category-map": "unreleased",
+        "consent-category-map": "unreleased",
+        "consent-cookie": "unreleased",
+        "credential-prefix": "unreleased",
+        "deprecation-warning": "unreleased",
+        "error-retry": "unreleased",
+        "event-exclude-from-browser": "unreleased",
+        "event-group": "unreleased",
+        "expired-drop": "unreleased",
+        "flag-bucket-id": "unreleased",
         "flag-purpose": "0.2.0",
-        "item-vectors": "0.4.1",
-        "preference-clear-source": "0.4.1",
-        "preference-warnings": "0.4.1",
-        "preferences-group": "0.4.1",
-        "preferences-pause": "0.4.1",
-        "preferences-topics": "0.4.1",
-        "profile-sections": "0.4.1",
-        "rate-limit-backoff": "0.4.1",
-        "recommend-feedback": "0.4.1",
-        "recommend-response": "0.4.1",
-        "region": "0.4.1",
-        "schema-version-pin": "0.4.1",
-        "session-id": "0.4.1",
-        "test-mode": "0.4.1",
-        "trace": "0.4.1",
-        "worker-entry": "0.4.1"
+        "item-vectors": "unreleased",
+        "preference-clear-source": "unreleased",
+        "preference-warnings": "unreleased",
+        "preferences-group": "unreleased",
+        "preferences-pause": "unreleased",
+        "preferences-topics": "unreleased",
+        "profile-sections": "unreleased",
+        "rate-limit-backoff": "unreleased",
+        "recommend-feedback": "unreleased",
+        "recommend-response": "unreleased",
+        "region": "unreleased",
+        "schema-version-pin": "unreleased",
+        "session-id": "unreleased",
+        "test-mode": "unreleased",
+        "trace": "unreleased",
+        "worker-entry": "unreleased"
       }
     },
     "kotlin": {
       "since": {
         "app-context": "unreleased",
-        "error-retry": "0.4.1",
-        "recommend-response": "0.4.1",
+        "error-retry": "unreleased",
+        "recommend-response": "unreleased",
         "session-id": "unreleased",
         "trace": "unreleased"
       }
     },
     "node": {
       "since": {
-        "account-export": "0.4.0",
-        "actor": "0.4.0",
-        "aspect-changes": "0.4.0",
-        "audit.revert": "0.4.0",
-        "catalog-maturity": "0.4.0",
-        "change-detail-types": "0.4.0",
-        "consent-keys": "0.4.0",
-        "consent-signed-write": "0.4.0",
-        "contacts": "0.4.0",
-        "context-passthrough": "0.4.0",
-        "context-region": "0.4.0",
+        "account-export": "unreleased",
+        "actor": "unreleased",
+        "aspect-changes": "unreleased",
+        "audit.revert": "unreleased",
+        "catalog-maturity": "unreleased",
+        "change-detail-types": "unreleased",
+        "consent-keys": "unreleased",
+        "consent-signed-write": "unreleased",
+        "contacts": "unreleased",
+        "context-passthrough": "unreleased",
+        "context-region": "unreleased",
         "credential-prefix": "unreleased",
-        "deprecation-warning": "0.4.0",
-        "deprecations-list": "0.4.0",
-        "destination-delivery": "0.4.0",
-        "destination-stats": "0.4.0",
+        "deprecation-warning": "unreleased",
+        "deprecations-list": "unreleased",
+        "destination-delivery": "unreleased",
+        "destination-stats": "unreleased",
         "dry-run": "0.3.0",
-        "dry-run-outcome": "0.4.0",
-        "dsr-bulk": "0.4.0",
-        "dsr-evidence": "0.4.0",
+        "dry-run-outcome": "unreleased",
+        "dsr-bulk": "unreleased",
+        "dsr-evidence": "unreleased",
         "dsr-export": "unreleased",
-        "effects": "0.4.0",
-        "error-retry": "0.4.0",
+        "effects": "unreleased",
+        "error-retry": "unreleased",
         "event-exclude": "0.2.0",
         "event-exclude-from": "unreleased",
-        "event-group": "0.4.0",
-        "flag-bucket-id": "0.4.0",
-        "flag-purpose": "0.4.0",
-        "flag-subject-lookup": "0.4.0",
+        "event-group": "unreleased",
+        "flag-bucket-id": "unreleased",
+        "flag-purpose": "unreleased",
+        "flag-subject-lookup": "unreleased",
         "gpc-stored": "0.3.0",
-        "group-list-filters": "0.4.0",
+        "group-list-filters": "unreleased",
         "identifier-kinds": "0.3.0",
-        "integration-verify": "0.4.0",
+        "integration-verify": "unreleased",
         "item-fields": "unreleased",
-        "item-vectors": "0.4.0",
-        "policy-version": "0.4.0",
-        "preference-clear-source": "0.4.0",
-        "preference-set-at": "0.4.0",
-        "preference-warnings-server": "0.4.0",
-        "preferences-batch": "0.4.0",
-        "profile-sections": "0.4.0",
+        "item-vectors": "unreleased",
+        "policy-version": "unreleased",
+        "preference-clear-source": "unreleased",
+        "preference-set-at": "unreleased",
+        "preference-warnings-server": "unreleased",
+        "preferences-batch": "unreleased",
+        "profile-sections": "unreleased",
         "rate-limit-state": "unreleased",
-        "recommend-feedback": "0.4.0",
+        "recommend-feedback": "unreleased",
         "recommend-response": "0.3.0",
-        "region": "0.4.0",
-        "revoke-scope": "0.4.0",
-        "schema-version-pin": "0.4.0",
+        "region": "unreleased",
+        "revoke-scope": "unreleased",
+        "schema-version-pin": "unreleased",
         "sensitive-terms": "unreleased",
         "sensitivity-check": "unreleased",
-        "sla": "0.4.0",
-        "status-probes": "0.4.0",
-        "test-mode": "0.4.0",
-        "trace": "0.4.0",
-        "unsubscribe-token": "0.4.0",
-        "versions.get": "0.4.0",
-        "versions.list": "0.4.0",
-        "versions.revert": "0.4.0",
-        "warehouse-checks": "0.4.0",
-        "whoami": "0.4.0"
+        "sla": "unreleased",
+        "status-probes": "unreleased",
+        "test-mode": "unreleased",
+        "trace": "unreleased",
+        "unsubscribe-token": "unreleased",
+        "versions.get": "unreleased",
+        "versions.list": "unreleased",
+        "versions.revert": "unreleased",
+        "warehouse-checks": "unreleased",
+        "whoami": "unreleased"
       }
     },
     "php": {
       "since": {
-        "error-retry": "0.4.1",
+        "error-retry": "unreleased",
         "trace": "unreleased"
       }
     },
     "py": {
       "since": {
-        "error-retry": "0.4.2",
+        "error-retry": "unreleased",
         "trace": "unreleased"
       }
     },
     "react-native": {
       "since": {
-        "actor": "0.5.0",
-        "app-context": "0.5.0",
+        "actor": "unreleased",
+        "app-context": "unreleased",
         "batch-sent-at": "unreleased",
         "credential-prefix": "unreleased",
-        "error-retry": "0.5.0",
-        "event-group": "0.5.0",
+        "error-retry": "unreleased",
+        "event-group": "unreleased",
         "expired-drop": "unreleased",
-        "feature-switches": "0.5.0",
-        "flag-bucket-id": "0.5.0",
+        "feature-switches": "unreleased",
+        "flag-bucket-id": "unreleased",
         "flag-purpose": "0.3.0",
         "initial-consent": "0.3.0",
-        "item-vectors": "0.5.0",
-        "preference-clear-source": "0.5.0",
-        "preference-warnings": "0.5.0",
-        "preferences-group": "0.5.0",
-        "preferences-pause": "0.5.0",
-        "preferences-topics": "0.5.0",
-        "recommend-feedback": "0.5.0",
+        "item-vectors": "unreleased",
+        "preference-clear-source": "unreleased",
+        "preference-warnings": "unreleased",
+        "preferences-group": "unreleased",
+        "preferences-pause": "unreleased",
+        "preferences-topics": "unreleased",
+        "recommend-feedback": "unreleased",
         "recommend-hook": "unreleased",
         "recommend-response": "0.3.0",
-        "region": "0.5.0",
+        "region": "unreleased",
         "route-template-screens": "unreleased",
-        "schema-version-pin": "0.5.0",
-        "session-id": "0.5.0",
-        "test-mode": "0.5.0",
-        "trace": "0.5.0"
+        "schema-version-pin": "unreleased",
+        "session-id": "unreleased",
+        "test-mode": "unreleased",
+        "trace": "unreleased"
       }
     },
     "ruby": {
       "since": {
-        "error-retry": "0.4.1",
+        "error-retry": "unreleased",
         "trace": "unreleased"
       }
     },
     "rust": {
       "since": {
-        "error-retry": "0.4.1",
+        "error-retry": "unreleased",
         "trace": "unreleased"
       }
     },
     "swift": {
       "since": {
         "app-context": "unreleased",
-        "error-retry": "0.4.1",
-        "recommend-response": "0.4.1",
+        "error-retry": "unreleased",
+        "recommend-response": "unreleased",
         "session-id": "unreleased",
         "trace": "unreleased"
       }
@@ -200,7 +200,7 @@
     "unity": {
       "since": {
         "app-context": "unreleased",
-        "error-retry": "0.4.0",
+        "error-retry": "unreleased",
         "recommend-response": "0.3.0",
         "session-id": "unreleased",
         "trace": "unreleased"
@@ -208,9 +208,9 @@
     },
     "widgets": {
       "since": {
-        "card-template": "0.5.0",
-        "recommend": "0.3.0",
-        "recommend-response": "0.5.0"
+        "card-template": "unreleased",
+        "recommend": "unreleased",
+        "recommend-response": "unreleased"
       }
     }
   }

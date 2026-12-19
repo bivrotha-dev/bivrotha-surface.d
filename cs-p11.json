@@ -24,11 +24,11 @@
       "symbols": {
         "consent-signed-write": {
           "symbol": "sign?: ConsentSigner",
-          "since": "0.4.0"
+          "since": "unreleased"
         },
         "consent-keys": {
           "symbol": "readonly consentKeys = {",
-          "since": "0.4.0"
+          "since": "unreleased"
         }
       }
     },
@@ -36,7 +36,7 @@
       "symbols": {
         "consent-category-map": {
           "symbol": "categoryMap?: Record<string, string[]>;",
-          "since": "0.4.1"
+          "since": "unreleased"
         }
       }
     }

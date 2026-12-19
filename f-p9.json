@@ -11,6 +11,9 @@
     "node": {
       "symbols": {
         "group-own-profile": "export interface GroupOwnProfile"
+      },
+      "since": {
+        "group-own-profile": "unreleased"
       }
     }
   }
