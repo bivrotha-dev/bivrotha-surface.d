@@ -1,0 +1,18 @@
+{
+  "features": [
+    {
+      "id": "signed-envelope-batch",
+      "name": "Send signed envelopes to a connector source: one or a batch of up to 100, signed with the source's secret, with per-item results",
+      "route": "POST /v1/connectors/{name}",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "since": {},
+      "symbols": {
+        "signed-envelope-batch": "export async function sendEnvelopes("
+      }
+    }
+  }
+}
