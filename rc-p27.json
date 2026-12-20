@@ -1,0 +1,35 @@
+{
+  "features": [
+    {
+      "id": "recommend-similarity",
+      "name": "recommend similarity (weights, mustMatch, priceScale), similarityIgnored of the answer and reason.matched of a similar item",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "recommend-similarity": "similarity?: RecommendSimilarity;"
+      },
+      "since": {
+        "recommend-similarity": "unreleased"
+      }
+    },
+    "node": {
+      "symbols": {
+        "recommend-similarity": "similarityIgnored?: string[];"
+      },
+      "since": {
+        "recommend-similarity": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "recommend-similarity": "similarityIgnored?: string[];"
+      },
+      "since": {
+        "recommend-similarity": "unreleased"
+      }
+    }
+  }
+}
