@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "profile-fixtures",
+      "scope": "server",
+      "name": "Test profiles: store, list and remove a whole profile document on a development property (fixtures.put, get, delete); reads answer with fixture: true",
+      "route": "PUT /v1/profiles/fixtures"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "profile-fixtures": "readonly fixtures = {"
+      },
+      "since": {
+        "profile-fixtures": "unreleased"
+      }
+    }
+  }
+}
