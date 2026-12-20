@@ -1,0 +1,36 @@
+{
+  "features": [
+    {
+      "id": "network-agreement",
+      "name": "The Network Participation Agreement: read the signatures and the current version, and sign it (legal.networkAgreement, legal.signNetworkAgreement); needed before a property shares in network or collab mode",
+      "route": "GET /api/v1/legal/network-agreement",
+      "scope": "server"
+    },
+    {
+      "id": "network-reports",
+      "name": "Report another network member and read your reports with their status (network.report, network.reports)",
+      "route": "GET /api/v1/network/reports",
+      "scope": "server"
+    },
+    {
+      "id": "network-standing",
+      "name": "The org's network status, assessment and agreement on GET /network (network.get)",
+      "route": "GET /api/v1/network",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "network-agreement": "signNetworkAgreement: (",
+        "network-reports": "reports: () =>",
+        "network-standing": "readonly network = {"
+      },
+      "since": {
+        "network-agreement": "unreleased",
+        "network-reports": "unreleased",
+        "network-standing": "unreleased"
+      }
+    }
+  }
+}
