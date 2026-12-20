@@ -1,0 +1,13 @@
+{
+  "routes": {},
+  "features": [
+    {"id": "members.tokens", "scope": "server", "name": "A member's tokens that can act in the org (metadata only) and ending one for this org", "route": "GET /api/v1/users/{id}/tokens, DELETE /api/v1/users/{id}/tokens/{tokenId}"}
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "members.tokens": "getUsersByIdTokens"
+      }
+    }
+  }
+}
