@@ -15,6 +15,22 @@
       "symbols": {
         "signed-envelope-batch": "export async function sendEnvelopes("
       }
+    },
+    "go": {
+      "since": {
+        "signed-envelope-batch": "unreleased"
+      },
+      "symbols": {
+        "signed-envelope-batch": "func SendEnvelopes("
+      }
+    },
+    "py": {
+      "since": {
+        "signed-envelope-batch": "unreleased"
+      },
+      "symbols": {
+        "signed-envelope-batch": "def send_envelopes("
+      }
     }
   }
 }
