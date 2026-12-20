@@ -1,0 +1,49 @@
+{
+  "features": [
+    {
+      "id": "journey-holdout-stats",
+      "scope": "server",
+      "name": "The org-wide holdout against the people messaged, for up to five goal events (journeys.holdoutStats)",
+      "route": "GET /api/v1/journeys/holdout/stats"
+    },
+    {
+      "id": "journey-settings-holdout",
+      "scope": "server",
+      "name": "The org's journey settings with the org-wide holdout and its exemption list (journeys.settings, journeys.putSettings)",
+      "route": "PUT /api/v1/journeys/settings"
+    },
+    {
+      "id": "in-app-split-arm",
+      "name": "An in-app message made after a journey split step carries arm, the arm the person is in, so the app can render the variant",
+      "route": "GET /v1/profiles/{subject}/messages"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "journey-holdout-stats": "holdoutStats: (query",
+        "journey-settings-holdout": "putSettings: (body"
+      },
+      "since": {
+        "journey-holdout-stats": "unreleased",
+        "journey-settings-holdout": "unreleased"
+      }
+    },
+    "js": {
+      "symbols": {
+        "in-app-split-arm": "arm?: string;"
+      },
+      "since": {
+        "in-app-split-arm": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "in-app-split-arm": "arm?: string;"
+      },
+      "since": {
+        "in-app-split-arm": "unreleased"
+      }
+    }
+  }
+}
