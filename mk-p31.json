@@ -1,0 +1,28 @@
+{
+  "features": [
+    {
+      "id": "saved-searches",
+      "scope": "client",
+      "name": "A person's saved searches (standing queries): list, save, remove; alerts for new and back-in-stock items",
+      "route": "PUT /v1/profiles/{subject}/standing-queries/{id}"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "saved-searches": "searches: {"
+      },
+      "since": {
+        "saved-searches": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "saved-searches": "readonly searches = {"
+      },
+      "since": {
+        "saved-searches": "unreleased"
+      }
+    }
+  }
+}
