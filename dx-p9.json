@@ -1,0 +1,44 @@
+{
+  "features": [
+    {
+      "id": "storage-adapter",
+      "scope": "client",
+      "name": "Storage as an adapter: Store / AsyncStore objects, queueStorage and the storage entry",
+      "route": null
+    },
+    {
+      "id": "multi-tab-queue",
+      "scope": "client",
+      "name": "Per-tab offline queue with adoption of closed tabs' events, cross-tab purge and an IndexedDB option",
+      "route": null
+    },
+    {
+      "id": "queue-overflow-report",
+      "scope": "client",
+      "name": "A full queue reports kind queue_overflow once per flush window",
+      "route": null
+    },
+    {
+      "id": "worker-instance",
+      "scope": "client",
+      "name": "DOM-less full client for web workers, service workers and extension workers (createWorkerInstance)",
+      "route": null
+    }
+  ],
+  "sdks": {
+    "js": {
+      "since": {
+        "storage-adapter": "unreleased",
+        "multi-tab-queue": "unreleased",
+        "queue-overflow-report": "unreleased",
+        "worker-instance": "unreleased"
+      },
+      "symbols": {
+        "storage-adapter": "export function cached(",
+        "multi-tab-queue": "readonly tabId = uuidv7();",
+        "queue-overflow-report": "\"queue_overflow\"",
+        "worker-instance": "export function createWorkerInstance<"
+      }
+    }
+  }
+}
