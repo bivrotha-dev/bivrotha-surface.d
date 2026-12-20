@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "sandbox-lifecycle",
+      "scope": "server",
+      "name": "Agent sandbox orgs: at most 25 live per parent org, a ttlHours lifetime, deleted when the token expires, listed and deleted by id",
+      "route": "GET /api/v1/agents/sandboxes, DELETE /api/v1/agents/sandboxes/{orgId}"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "since": {
+        "sandbox-lifecycle": "unreleased"
+      },
+      "symbols": {
+        "sandbox-lifecycle": "readonly sandboxes = {"
+      }
+    }
+  }
+}
