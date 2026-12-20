@@ -1,0 +1,24 @@
+{
+  "features": [
+    {
+      "id": "flag-exposure-epoch",
+      "name": "A flag's exposure epoch (epoch, raised when an experiment on the flag starts or resumes) is part of the exposure memory's key: a new epoch sends each exposure again",
+      "route": "GET /v1/flags",
+      "scope": "client"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": { "flag-exposure-epoch": "epoch?: number;" },
+      "since": { "flag-exposure-epoch": "unreleased" }
+    },
+    "node": {
+      "symbols": { "flag-exposure-epoch": "epoch?: number;" },
+      "since": { "flag-exposure-epoch": "unreleased" }
+    },
+    "react-native": {
+      "symbols": { "flag-exposure-epoch": "epoch?: number;" },
+      "since": { "flag-exposure-epoch": "unreleased" }
+    }
+  }
+}
