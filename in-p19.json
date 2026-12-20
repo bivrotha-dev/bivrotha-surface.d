@@ -1,0 +1,34 @@
+{
+  "features": [
+    {
+      "id": "dedupe-id",
+      "scope": "server",
+      "name": "dedupeAttrs(dedupeId): the attribute ($dedupe_id) that carries the id your page's ad pixel gave a conversion, so the ad destinations send it as the platform's event id and the browser event and the server event are counted once",
+      "route": "POST /v1/events"
+    },
+    {
+      "id": "dedupe-id-client",
+      "scope": "client",
+      "name": "the dedupeId track option: the id your page's ad pixel gives the same conversion, sent as $dedupe_id so the ad destinations use it as the platform's event id",
+      "route": "POST /v1/events"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "dedupe-id": "export function dedupeAttrs("
+      },
+      "since": {
+        "dedupe-id": "unreleased"
+      }
+    },
+    "js": {
+      "symbols": {
+        "dedupe-id-client": "dedupeId?: string;"
+      },
+      "since": {
+        "dedupe-id-client": "unreleased"
+      }
+    }
+  }
+}
