@@ -1,0 +1,41 @@
+{
+  "features": [
+    {
+      "id": "recommend-fatigue",
+      "name": "recommend rules.fatigue (after, withinDays, weight, exclude) and the warnings and removed reason fatigued of the answer",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "recommend-sponsored",
+      "name": "recommend sponsored (candidates, positions, minRelevance, max), the sponsored reason code, the sponsored item flag and the sponsored report",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "recommendation-dismissed",
+      "name": "The recommendation_dismissed event (recommendation dismiss) and sponsoredItemIds / sponsored on the shown and clicked events",
+      "route": "POST /v1/events"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "recommend-fatigue": "fatigue?: RecommendFatigue;",
+        "recommend-sponsored": "| \"sponsored\"",
+        "recommendation-dismissed": "dismiss(p: RecommendationDismissedProps): void;"
+      }
+    },
+    "node": {
+      "symbols": {
+        "recommend-fatigue": "fatigue?: { after: number;",
+        "recommend-sponsored": "| \"sponsored\"",
+        "recommendation-dismissed": "export interface RecommendationDismissedProps {"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "recommend-sponsored": "| \"sponsored\"",
+        "recommendation-dismissed": "async dismissRecommendation(p: RecommendationDismissedProps): Promise<void> {"
+      }
+    }
+  }
+}
