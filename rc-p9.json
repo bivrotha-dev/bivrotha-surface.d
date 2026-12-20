@@ -1,0 +1,46 @@
+{
+  "features": [
+    {
+      "id": "recommend-display-currency",
+      "name": "recommend filters.displayCurrency converts price bounds with the daily rates; items answer displayPrice and displayCurrency, the answer fxAsOf",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "recommend-price-drop-detail",
+      "name": "recommend filters minDropPercent and withinDays; items answer priceDroppedAt and dropPercent",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "since": {
+        "recommend-display-currency": "unreleased",
+        "recommend-price-drop-detail": "unreleased"
+      },
+      "symbols": {
+        "recommend-display-currency": "displayCurrency?: string;",
+        "recommend-price-drop-detail": "minDropPercent?: number;"
+      }
+    },
+    "js": {
+      "since": {
+        "recommend-display-currency": "unreleased",
+        "recommend-price-drop-detail": "unreleased"
+      },
+      "symbols": {
+        "recommend-display-currency": "displayCurrency?: string;",
+        "recommend-price-drop-detail": "minDropPercent?: number;"
+      }
+    },
+    "react-native": {
+      "since": {
+        "recommend-display-currency": "unreleased",
+        "recommend-price-drop-detail": "unreleased"
+      },
+      "symbols": {
+        "recommend-display-currency": "displayCurrency?: string;",
+        "recommend-price-drop-detail": "minDropPercent?: number;"
+      }
+    }
+  }
+}
