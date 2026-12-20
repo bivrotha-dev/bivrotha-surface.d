@@ -1,0 +1,21 @@
+{
+  "features": [
+    {
+      "id": "environment-space",
+      "scope": "server",
+      "notes": "Management clients only: the browser and mobile SDKs talk to the edge, which resolves the tenant from the property. The CLI (--env-space, BIVROTHA_ENV_SPACE) and the MCP server (environment argument, BIVROTHA_ENV_SPACE) take the same value.",
+      "name": "Environment data space of management calls: `environment` option (prod, staging or dev) sent as ?environment=, so the profiles, audiences, schemas, models and analytics of staging and dev properties stay apart from production",
+      "route": "GET /api/v1/orgs/{id}, PATCH /api/v1/orgs/{id}, GET /api/v1/profiles"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "environment-space": "environment?: \"prod\" | \"staging\" | \"dev\";"
+      },
+      "since": {
+        "environment-space": "unreleased"
+      }
+    }
+  }
+}
