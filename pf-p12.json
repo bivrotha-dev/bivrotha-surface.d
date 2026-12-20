@@ -1,0 +1,24 @@
+{
+  "features": [
+    {
+      "id": "group-read-include",
+      "scope": "server",
+      "name": "A bounded group read: getGroup(id, { include, rollup: \"wait\", cursor, limit }) answers memberCount, rollupStatus and rollupAsOf",
+      "route": "GET /v1/groups/{group}"
+    },
+    {
+      "id": "group-aspect-traits",
+      "scope": "server",
+      "name": "Typed aspect traits on a group: setGroup(id, { traits }) checks a shop's or company's aspect and answers warnings",
+      "route": "PUT /v1/groups/{group}"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "group-read-include": "include?: GroupSection[];",
+        "group-aspect-traits": "warnings?: GroupWriteWarning[]"
+      }
+    }
+  }
+}
