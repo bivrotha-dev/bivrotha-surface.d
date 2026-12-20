@@ -1,0 +1,27 @@
+{
+  "features": [
+    {
+      "id": "in-app-recommendations",
+      "name": "An in-app message carries recommendations, the recId, strategy and slot of each recommend answer its journey send resolved, so a click is reported with its recId (recommendation_clicked)",
+      "route": "GET /v1/profiles/{subject}/messages"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "in-app-recommendations": "recommendations?: Record<string, { recId: string; strategy: string; slot?: string }>;"
+      },
+      "since": {
+        "in-app-recommendations": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "in-app-recommendations": "recommendations?: Record<string, { recId: string; strategy: string; slot?: string }>;"
+      },
+      "since": {
+        "in-app-recommendations": "unreleased"
+      }
+    }
+  }
+}
