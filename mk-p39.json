@@ -1,0 +1,34 @@
+{
+  "features": [
+    {
+      "id": "profile-referral-section",
+      "name": "The referral profile section (include=referral): who referred the person and the referral aspects of the person as a referrer",
+      "route": "GET /v1/profiles/{subject}",
+      "scope": "server"
+    },
+    {
+      "id": "audiences-create-from-template",
+      "name": "POST /audiences takes template and params and saves the audience the template builds (instead of definition)",
+      "route": "POST /api/v1/audiences",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "profile-referral-section": "| \"referral\""
+      },
+      "since": {
+        "profile-referral-section": "unreleased"
+      }
+    },
+    "node": {
+      "symbols": {
+        "profile-referral-section": "| \"referral\""
+      },
+      "since": {
+        "profile-referral-section": "unreleased"
+      }
+    }
+  }
+}
