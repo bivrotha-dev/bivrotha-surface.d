@@ -1,0 +1,22 @@
+{
+  "features": [
+    {
+      "id": "analytics-dimensions",
+      "scope": "server",
+      "name": "analyticsDimensions.list, set and backfill: declare attribute paths (plan, item.category) as dimensions so each stored event keeps them (up to 64 attributes, declared first); the backfill recovers what older rows hold and reports recovered and missing",
+      "route": "PUT /api/v1/analytics/dimensions"
+    },
+    {
+      "id": "analytics-event-catalogue",
+      "scope": "server",
+      "name": "analyticsEvents (name, count, firstSeen, lastSeen, 7-day trend) and analyticsEventAttributes (type, fillRate, distinctApprox, topValues, sensitive, declared) for building queries",
+      "route": "GET /api/v1/analytics/events/{name}/attributes"
+    },
+    {
+      "id": "analytics-include-anonymous",
+      "scope": "server",
+      "name": "includeAnonymous on series, breakdown and count queries adds the events accepted without a profile; GET /usage reports them as anonymous",
+      "route": "GET /api/v1/analytics/series"
+    }
+  ]
+}
