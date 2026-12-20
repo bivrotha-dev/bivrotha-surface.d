@@ -1,0 +1,27 @@
+{
+  "features": [
+    {
+      "id": "spend-cap-reads",
+      "name": "A read answered at a non_personal spend cap carries personalized false and reason spend_cap; a block_reads cap or a budget is a quota_exceeded error with scope spend_cap, property_budget or key_budget (OP-38)",
+      "route": null
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "spend-cap-reads": "reason?: \"spend_cap\""
+      },
+      "since": {
+        "spend-cap-reads": "unreleased"
+      }
+    },
+    "node": {
+      "symbols": {
+        "spend-cap-reads": "reason?: \"spend_cap\""
+      },
+      "since": {
+        "spend-cap-reads": "unreleased"
+      }
+    }
+  }
+}
