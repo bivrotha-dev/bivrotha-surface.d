@@ -1,0 +1,36 @@
+{
+  "features": [
+    {
+      "id": "mapping-suggestions",
+      "scope": "server",
+      "name": "Suggest taxonomy nodes for unmatched mapping values and write the best into a value map",
+      "route": "GET /api/v1/mappings/suggestions, POST /api/v1/mappings/suggestions/apply"
+    },
+    {
+      "id": "taxonomy-proposal-get",
+      "scope": "server",
+      "name": "Read one taxonomy proposal with its state and the reviewer's note",
+      "route": "GET /api/v1/taxonomy/proposals/{id}"
+    },
+    {
+      "id": "network-sample",
+      "scope": "server",
+      "name": "Sample network data on a dev property: networkSample, sample: true on interests and features, sample lift and benchmarks",
+      "route": "PATCH /api/v1/properties/{id}, GET /v1/profiles/{subject}/features"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "mapping-suggestions": "applySuggestions: (b:",
+        "taxonomy-proposal-get": "proposal: (id: string)",
+        "network-sample": "networkSample?: boolean;"
+      },
+      "since": {
+        "mapping-suggestions": "unreleased",
+        "taxonomy-proposal-get": "unreleased",
+        "network-sample": "unreleased"
+      }
+    }
+  }
+}
