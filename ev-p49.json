@@ -1,0 +1,52 @@
+{
+  "features": [
+    {
+      "id": "events-delete",
+      "scope": "server",
+      "name": "Delete one stored event with a server key (events.delete; scope events:correct)",
+      "route": "DELETE /v1/events/{id}"
+    },
+    {
+      "id": "events-delete-many",
+      "scope": "server",
+      "name": "Delete stored events by ids or by order id (events.deleteMany; scope events:correct)",
+      "route": "POST /v1/events/delete"
+    },
+    {
+      "id": "refunds-create",
+      "scope": "server",
+      "name": "Refund a purchase by event id or order id (refunds.create; scope events:correct)",
+      "route": "POST /v1/refunds"
+    },
+    {
+      "id": "refunds-list",
+      "scope": "server",
+      "name": "List the refunds of a purchase or an order (refunds.list)",
+      "route": "GET /v1/refunds"
+    },
+    {
+      "id": "refunds-delete",
+      "scope": "server",
+      "name": "Remove a refund made by mistake (refunds.delete; scope events:correct)",
+      "route": "DELETE /v1/refunds/{id}"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "events-delete": "delete: (eventId: string, opts: { dryRun?: boolean } = {})",
+        "events-delete-many": "deleteMany: (",
+        "refunds-create": "create: (refund: RefundRequest)",
+        "refunds-list": "list: (q: { eventId: string } | { orderId: string })",
+        "refunds-delete": "delete: (id: string): Promise<{ deleted: boolean; refund: Refund }>"
+      },
+      "since": {
+        "events-delete": "unreleased",
+        "events-delete-many": "unreleased",
+        "refunds-create": "unreleased",
+        "refunds-list": "unreleased",
+        "refunds-delete": "unreleased"
+      }
+    }
+  }
+}
