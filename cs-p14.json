@@ -1,0 +1,10 @@
+{
+  "features": [
+    {"id": "consent-erase-scope", "scope": "server", "name": "Erase scoped to one property: consent.revoke with erase and scope property keeps the profile for the org's other properties", "route": "POST /v1/consent/revoke, DELETE /v1/consent/{subject}"}
+  ],
+  "sdks": {
+    "node": {"symbols": {
+      "consent-erase-scope": "scope?: ConsentScope | `group:${string}`;"
+    }}
+  }
+}

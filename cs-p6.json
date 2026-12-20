@@ -1,0 +1,56 @@
+{
+  "features": [
+    {
+      "id": "stored-consent",
+      "name": "Stored consent gate: the person's answer for every device (profile document consent section) on top of the local gate; a denial wins",
+      "route": "GET /v1/profiles/{subject}?sections=consent",
+      "scope": "client"
+    },
+    {
+      "id": "consent-reset",
+      "name": "reset() puts consent back to unknown and clears stored ids, token and cached documents (shared device)",
+      "route": null,
+      "scope": "client"
+    },
+    {
+      "id": "consent-self",
+      "name": "Per-purpose consent recorded from a device with the public key (PUT and DELETE /v1/consent/self)",
+      "route": "PUT /v1/consent/self",
+      "scope": "client"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "stored-consent": {
+          "symbol": "export function storedConsent(",
+          "since": "unreleased"
+        },
+        "consent-reset": {
+          "symbol": "gate.clear?.()",
+          "since": "unreleased"
+        },
+        "consent-self": {
+          "symbol": "recordConsentNow",
+          "since": "unreleased"
+        }
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "stored-consent": {
+          "symbol": "async syncConsent(",
+          "since": "unreleased"
+        },
+        "consent-reset": {
+          "symbol": "this.#purposes = unknownPurposes();",
+          "since": "unreleased"
+        },
+        "consent-self": {
+          "symbol": "consentState()",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}
