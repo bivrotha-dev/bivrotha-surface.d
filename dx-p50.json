@@ -2,6 +2,7 @@
   "sdks": {
     "dotnet": {
       "since": {
+        "aspect-mappings": "unreleased",
         "error-retry": "unreleased",
         "trace": "unreleased"
       }
@@ -17,12 +18,14 @@
     },
     "go": {
       "since": {
+        "aspect-mappings": "unreleased",
         "error-retry": "unreleased",
         "trace": "unreleased"
       }
     },
     "java": {
       "since": {
+        "aspect-mappings": "unreleased",
         "error-retry": "unreleased",
         "trace": "unreleased"
       }
@@ -199,12 +202,14 @@
     },
     "php": {
       "since": {
+        "aspect-mappings": "unreleased",
         "error-retry": "unreleased",
         "trace": "unreleased"
       }
     },
     "py": {
       "since": {
+        "aspect-mappings": "unreleased",
         "error-retry": "unreleased",
         "trace": "unreleased"
       }
@@ -251,12 +256,14 @@
     },
     "ruby": {
       "since": {
+        "aspect-mappings": "unreleased",
         "error-retry": "unreleased",
         "trace": "unreleased"
       }
     },
     "rust": {
       "since": {
+        "aspect-mappings": "unreleased",
         "error-retry": "unreleased",
         "trace": "unreleased"
       }
