@@ -1,0 +1,24 @@
+{
+  "features": [
+    {
+      "id": "group-events",
+      "scope": "server",
+      "name": "trackGroup(groupId, eventName, attributes, options): an event about a group and no person (subject.groupId); server credentials only",
+      "route": "POST /v1/events"
+    },
+    {
+      "id": "group-hierarchy",
+      "scope": "server",
+      "name": "setGroup parent (null removes it), getGroup rollup (self or descendants) and the parent filter of groups.list",
+      "route": "PUT /v1/groups/{group}"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "group-events": "async trackGroup(",
+        "group-hierarchy": "parent?: string | null;"
+      }
+    }
+  }
+}
