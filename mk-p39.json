@@ -24,10 +24,12 @@
     },
     "node": {
       "symbols": {
-        "profile-referral-section": "| \"referral\""
+        "profile-referral-section": "| \"referral\"",
+        "audiences-create-from-template": "| { template: string; params?: Record<string, unknown>; definition?: never }"
       },
       "since": {
-        "profile-referral-section": "unreleased"
+        "profile-referral-section": "unreleased",
+        "audiences-create-from-template": "unreleased"
       }
     }
   }
