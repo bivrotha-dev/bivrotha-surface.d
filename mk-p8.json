@@ -1,0 +1,52 @@
+{
+  "features": [
+    {
+      "id": "bound-share-links",
+      "scope": "server",
+      "name": "shares.create takes bind, kMin and label: a public link bound to a group, a property or a touch with a floor of at least 5 people; the reader's query string cannot change the bind",
+      "route": "POST /api/v1/analytics/reports/{id}/share"
+    },
+    {
+      "id": "share-links-list-revoke",
+      "scope": "server",
+      "name": "shares.forTarget lists the live links of a report or dashboard, and shares.revoke takes a shareId to revoke one link alone",
+      "route": "GET /api/v1/analytics/reports/{id}/shares"
+    },
+    {
+      "id": "share-links-batch",
+      "scope": "server",
+      "name": "shares.batch mints up to 1000 bound links (a store each) in one call and one approval",
+      "route": "POST /api/v1/analytics/reports/{id}/share/batch"
+    },
+    {
+      "id": "analytics-settings",
+      "scope": "server",
+      "name": "analyticsSettings.get and .set read and change the smallest group-scoped cohort",
+      "route": "GET /api/v1/analytics/settings"
+    },
+    {
+      "id": "analytics-filter-group",
+      "scope": "server",
+      "name": "analyticsRead sends the repeatable filter parameter (group and any other dimension) and, on attribution, touchType and touchId; a scope under the minimum cohort answers insufficientData",
+      "route": "GET /api/v1/analytics/series"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "bound-share-links": "bind?: ShareBind;",
+        "share-links-list-revoke": "forTarget: (kind: \"report\" | \"dashboard\", id: string) =>",
+        "share-links-batch": "batch: (",
+        "analytics-settings": "readonly analyticsSettings = {",
+        "analytics-filter-group": "analyticsRead(route: string, q: AnalyticsReadQuery = {})"
+      },
+      "since": {
+        "bound-share-links": "unreleased",
+        "share-links-list-revoke": "unreleased",
+        "share-links-batch": "unreleased",
+        "analytics-settings": "unreleased",
+        "analytics-filter-group": "unreleased"
+      }
+    }
+  }
+}
