@@ -1,0 +1,34 @@
+{
+  "features": [
+    {
+      "id": "refund-event",
+      "scope": "server",
+      "name": "refund(input, subject, {refundId}): sends a `refund` event naming the order (refund_of), a positive amount (none = everything left), reason, kind (refund, cancellation, return, chargeback) and lines; refundId derives the event id so the refund is counted once",
+      "route": "POST /v1/events"
+    },
+    {
+      "id": "refund-event-client",
+      "scope": "client",
+      "name": "refund(input, options): builds and tracks a `refund` event (refund_of, positive amount, reason, kind, lines) in the browser and mobile cores; use a server SDK with a refundId for a once-only refund",
+      "route": "POST /v1/events"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "refund-event": "async refund("
+      },
+      "since": {
+        "refund-event": "unreleased"
+      }
+    },
+    "js": {
+      "symbols": {
+        "refund-event-client": "export const refund ="
+      },
+      "since": {
+        "refund-event-client": "unreleased"
+      }
+    }
+  }
+}
