@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "catalog-demand",
+      "scope": "server",
+      "name": "Demand against supply: what consented people are interested in against what a catalog has for sale, per taxonomy node, brand and size (50 or more subjects per row): catalog.demand({catalog, dimension})",
+      "route": "GET /api/v1/recommend/demand"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "catalog-demand": "CatalogDemand"
+      },
+      "since": {
+        "catalog-demand": "unreleased"
+      }
+    }
+  }
+}
