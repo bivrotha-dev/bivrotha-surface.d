@@ -1,0 +1,30 @@
+{
+  "features": [
+    {
+      "id": "billing-plan-options",
+      "scope": "server",
+      "name": "Plan change with an annual interval, add-on packs or a 30-day trial",
+      "route": "POST /api/v1/billing"
+    },
+    {
+      "id": "billing-estimate",
+      "scope": "server",
+      "name": "Cost of a month of given volumes on every plan (public, no credential)",
+      "route": "POST /api/v1/billing/estimate, GET /api/v1/billing/estimate"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "billing-plan-options": {
+          "symbol": "changePlan: (plan: PostBillingRequest[\"plan\"], options: PlanChangeOptions = {})",
+          "since": "unreleased"
+        },
+        "billing-estimate": {
+          "symbol": "estimate: (volumes: EstimateInput = {})",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}
