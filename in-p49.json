@@ -1,0 +1,52 @@
+{
+  "features": [
+    {
+      "id": "market-activate",
+      "name": "Sync a licensed audience to one of your destinations (market.activate); consent-gated per permitted purpose, metered per person (preview)",
+      "route": "POST /api/v1/licenses/{id}/activate",
+      "scope": "server"
+    },
+    {
+      "id": "market-export",
+      "name": "Write a licensed dataset into one of your warehouse exports (market.exportLicense) (preview)",
+      "route": "POST /api/v1/licenses/{id}/exports",
+      "scope": "server"
+    },
+    {
+      "id": "market-insight",
+      "name": "Read the gated aggregates of a licensed insight (market.insight) (preview)",
+      "route": "GET /api/v1/licenses/{id}/insight",
+      "scope": "server"
+    },
+    {
+      "id": "market-deliveries",
+      "name": "How a license is delivered and the units sent (market.deliveries) (preview)",
+      "route": "GET /api/v1/licenses/{id}/deliveries",
+      "scope": "server"
+    },
+    {
+      "id": "market-earnings",
+      "name": "The provider's view: who licensed a listing, the payout ledger and the monthly statement (market.listingLicenses, market.ledger, market.statements) (preview)",
+      "route": "GET /api/v1/market/ledger",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "market-activate": "activate: (licenseId",
+        "market-export": "exportLicense: (licenseId",
+        "market-insight": "insight: (licenseId",
+        "market-deliveries": "deliveries: (licenseId",
+        "market-earnings": "statements: () =>"
+      },
+      "since": {
+        "market-activate": "unreleased",
+        "market-export": "unreleased",
+        "market-insight": "unreleased",
+        "market-deliveries": "unreleased",
+        "market-earnings": "unreleased"
+      }
+    }
+  }
+}
