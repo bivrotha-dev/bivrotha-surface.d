@@ -27,7 +27,7 @@
     {
       "id": "analytics-currency",
       "scope": "server",
-      "name": "attribution and ltv answer one block per currency (currencies, warnings mixed_currencies) and take currency to read one",
+      "name": "attribution and ltv answer one block per currency (currencies, warnings mixed_currencies); attribution takes currency and ltv onlyCurrency to read one",
       "route": "GET /api/v1/analytics/attribution"
     }
   ]
