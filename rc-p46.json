@@ -1,0 +1,35 @@
+{
+  "features": [
+    {
+      "id": "lookalike-attribute-outcomes",
+      "name": "Lookalike outcomes next_attributes, price_band, condition, owners, engagement and attribute:<path>; the answer's nextAttributes, priceBand, condition, owners, attributes, engagement and sizesByGroup",
+      "route": "POST /v1/lookalike"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "lookalike-attribute-outcomes": "nextAttributes?:"
+      },
+      "since": {
+        "lookalike-attribute-outcomes": "unreleased"
+      }
+    },
+    "node": {
+      "symbols": {
+        "lookalike-attribute-outcomes": "nextAttributes?:"
+      },
+      "since": {
+        "lookalike-attribute-outcomes": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "lookalike-attribute-outcomes": "nextAttributes?:"
+      },
+      "since": {
+        "lookalike-attribute-outcomes": "unreleased"
+      }
+    }
+  }
+}
