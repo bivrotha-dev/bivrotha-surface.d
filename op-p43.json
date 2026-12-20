@@ -1,0 +1,36 @@
+{
+  "features": [
+    {
+      "id": "property-clone",
+      "scope": "server",
+      "name": "Clone a property into an environment with its flags, SDK config, event policy, consent settings and network controls",
+      "route": "POST /api/v1/properties/{id}/clone"
+    },
+    {
+      "id": "property-promote",
+      "scope": "server",
+      "name": "Promote one property's settings onto another: plan with digest, approval-gated, prod needs X-Confirm-Environment",
+      "route": "POST /api/v1/properties/{id}/promote"
+    },
+    {
+      "id": "property-environment-confirm",
+      "scope": "server",
+      "name": "Changing a property's environment or testMode needs X-Confirm-Environment (409 environment_change_unconfirmed)",
+      "route": "PATCH /api/v1/properties/{id}, PUT /api/v1/properties/{id}"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "since": {
+        "property-clone": "unreleased",
+        "property-promote": "unreleased",
+        "property-environment-confirm": "unreleased"
+      },
+      "symbols": {
+        "property-clone": "clone: (",
+        "property-promote": "promote: (",
+        "property-environment-confirm": "o: { confirmEnvironment?: string } = {}"
+      }
+    }
+  }
+}
