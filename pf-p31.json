@@ -15,6 +15,41 @@
       "since": {
         "aspect-mappings": "unreleased"
       }
+    },
+    "py": {
+      "symbols": {
+        "aspect-mappings": "def aspects_set_mapping("
+      }
+    },
+    "go": {
+      "symbols": {
+        "aspect-mappings": "func (c *Client) AspectsSetMapping("
+      }
+    },
+    "ruby": {
+      "symbols": {
+        "aspect-mappings": "def aspects_set_mapping("
+      }
+    },
+    "php": {
+      "symbols": {
+        "aspect-mappings": "public function aspectsSetMapping("
+      }
+    },
+    "java": {
+      "symbols": {
+        "aspect-mappings": "default Object aspectsSetMapping("
+      }
+    },
+    "dotnet": {
+      "symbols": {
+        "aspect-mappings": "AspectsSetMappingAsync("
+      }
+    },
+    "rust": {
+      "symbols": {
+        "aspect-mappings": "pub fn aspects_set_mapping("
+      }
     }
   }
 }

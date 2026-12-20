@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "computed-trait-scope",
+      "scope": "server",
+      "name": "Computed traits scoped to properties and sources (propertyIds, sourceNames), net of refunds (net) and filling a standard aspect (aspect): Admin.computedTraits.update takes them",
+      "route": "PUT /api/v1/computed-traits"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "computed-trait-scope": "sourceNames?: Array<string>;"
+      },
+      "since": {
+        "computed-trait-scope": "unreleased"
+      }
+    }
+  }
+}
