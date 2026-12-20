@@ -221,7 +221,7 @@
         "features": "async function features(",
         "recommend": "async function recommend(",
         "profile": "async function profile(",
-        "preferences": "/preferences?k=",
+        "preferences": "/preferences${path}?k=",
         "visitor-token": "opts.visitorToken",
         "in-app": "markRead(ids: string[]): Promise<number>;",
         "alias-group": "alias(previousId: string): void;",

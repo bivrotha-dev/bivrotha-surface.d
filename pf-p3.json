@@ -16,11 +16,17 @@
     "js": {
       "symbols": {
         "profile-aspects": "export interface AspectValue {"
+      },
+      "since": {
+        "profile-aspects": "unreleased"
       }
     },
     "node": {
       "symbols": {
         "profile-aspects-server": "export interface ProfileAspect {"
+      },
+      "since": {
+        "profile-aspects-server": "unreleased"
       }
     }
   }

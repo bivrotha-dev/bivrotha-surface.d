@@ -17,11 +17,17 @@
     "node": {
       "symbols": {
         "profile-freshness": "export interface ProfileFreshness {"
+      },
+      "since": {
+        "profile-freshness": "unreleased"
       }
     },
     "js": {
       "symbols": {
         "profile-freshness-client": "export interface ProfileFreshness {"
+      },
+      "since": {
+        "profile-freshness-client": "unreleased"
       }
     }
   }

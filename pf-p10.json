@@ -25,6 +25,11 @@
         "event-context-role": "setRole(role?: string): void;",
         "wearers": "wearers: {",
         "recommend-wearer": "wearer?: string;"
+      },
+      "since": {
+        "event-context-role": "unreleased",
+        "wearers": "unreleased",
+        "recommend-wearer": "unreleased"
       }
     },
     "node": {
@@ -32,6 +37,11 @@
         "event-context-role": "recipient?: Recipient;",
         "wearers": "readonly wearers = {",
         "recommend-wearer": "wearerConfidence?: number;"
+      },
+      "since": {
+        "event-context-role": "unreleased",
+        "wearers": "unreleased",
+        "recommend-wearer": "unreleased"
       }
     },
     "react-native": {
@@ -39,6 +49,11 @@
         "event-context-role": "setRole(role?: string): void {",
         "wearers": "readonly wearers = {",
         "recommend-wearer": "wearerConfidence?: number;"
+      },
+      "since": {
+        "event-context-role": "unreleased",
+        "wearers": "unreleased",
+        "recommend-wearer": "unreleased"
       }
     }
   }

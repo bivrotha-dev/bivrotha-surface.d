@@ -18,6 +18,10 @@
       "symbols": {
         "device-identifier": "sharedWith?: number;",
         "alias-guest-expired": "previousGuestExpired?: boolean;"
+      },
+      "since": {
+        "device-identifier": "unreleased",
+        "alias-guest-expired": "unreleased"
       }
     }
   }
