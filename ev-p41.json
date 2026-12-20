@@ -1,0 +1,30 @@
+{
+  "features": [
+    {
+      "id": "event-groups",
+      "name": "Groups on any event: groupId and a groups map (one id per kind), a client-wide group context",
+      "route": "POST /v1/events or /v1/batch",
+      "scope": "client"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "since": {},
+      "symbols": {
+        "event-groups": "setGroupContext(ctx?: GroupContext): void;"
+      }
+    },
+    "node": {
+      "since": {},
+      "symbols": {
+        "event-groups": "groups?: Record<string, string>;"
+      }
+    },
+    "react-native": {
+      "since": {},
+      "symbols": {
+        "event-groups": "setGroupContext(ctx?: { groupId?: string; groups?: Record<string, string> }): void {"
+      }
+    }
+  }
+}
