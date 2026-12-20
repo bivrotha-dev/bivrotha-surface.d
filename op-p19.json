@@ -1,0 +1,26 @@
+{
+  "features": [
+    {
+      "id": "lookalike-waiting-for-data",
+      "name": "Lookalike answers: status waiting_for_data with eligibleProfiles, neededProfiles and blockedBy, and capacity { rows, rowCap, ratio, limitedBy, notIndexed } on site answers (typed in the edge types; a status the SDK does not know carries no numbers)",
+      "route": "POST /v1/lookalike"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "lookalike-waiting-for-data": "status: \"waiting_for_data\";"
+      }
+    },
+    "js": {
+      "symbols": {
+        "lookalike-waiting-for-data": "status: \"waiting_for_data\";"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "lookalike-waiting-for-data": "status: \"waiting_for_data\";"
+      }
+    }
+  }
+}
