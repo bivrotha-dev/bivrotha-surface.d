@@ -1,0 +1,32 @@
+{
+  "features": [
+    {
+      "id": "prediction-scores-list",
+      "name": "Every score of one model, paged, with model version (sort, minScore, minPercentile)",
+      "route": "GET /v1/predictions/{name}/scores",
+      "scope": "server"
+    },
+    {
+      "id": "prediction-score-history",
+      "name": "One person's score history for a model, newest first, paged",
+      "route": "GET /v1/predictions/{name}/scores/history",
+      "scope": "server"
+    },
+    {
+      "id": "profile-change-score-models",
+      "name": "Profile change settings with per-model score thresholds and bands (models)",
+      "route": "PUT /v1/profiles/changes/settings",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "since": {},
+      "symbols": {
+        "prediction-scores-list": "this.paginate<Json>(`/predictions/${enc(name)}/scores`, q),",
+        "prediction-score-history": "this.paginate<Json>(`/predictions/${enc(name)}/scores/history`, { subject, ...q }),",
+        "profile-change-score-models": "models?: Record<string, { scoreDelta?: number; bands?: number[] }>;"
+      }
+    }
+  }
+}

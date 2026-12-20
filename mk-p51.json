@@ -1,0 +1,28 @@
+{
+  "features": [
+    {
+      "id": "embed-mode",
+      "scope": "client",
+      "name": "Storage-free embed mode for a page of another site: createEmbed({key, token}) recommends and reports feedback with an embed token, sets no cookie, reads no storage and sends no id",
+      "route": "POST /v1/recommend, POST /v1/events"
+    },
+    {
+      "id": "embed-tokens-server",
+      "scope": "server",
+      "name": "Embed tokens: embedTokens.mint({origin, group, slots, ttlSeconds}) mints a token for one https origin, the listed slots and one owner group",
+      "route": "POST /v1/embed-tokens"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "embed-mode": { "symbol": "export function createEmbed(", "since": "unreleased" }
+      }
+    },
+    "node": {
+      "symbols": {
+        "embed-tokens-server": { "symbol": "readonly embedTokens = {", "since": "unreleased" }
+      }
+    }
+  }
+}
