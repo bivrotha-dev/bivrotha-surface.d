@@ -1,0 +1,15 @@
+{
+  "features": [
+    {"id": "event-policy-lanes", "scope": "server", "name": "Event policy lanes: events of a named server source kept for analytics, measurement and security without a consent receipt, on a declared basis (contract or legitimate_interest)", "route": "PUT /api/v1/events/policy"},
+    {"id": "event-policy-security-lane", "scope": "server", "name": "Event policy securityLane: security on every event of the property, security-only values readable with purpose=security", "route": "PUT /api/v1/events/policy"}
+  ],
+  "sdks": {
+    "node": {
+      "since": {"event-policy-lanes": "unreleased", "event-policy-security-lane": "unreleased"},
+      "symbols": {
+        "event-policy-lanes": "lanes?: Array<{",
+        "event-policy-security-lane": "securityLane?: boolean;"
+      }
+    }
+  }
+}
