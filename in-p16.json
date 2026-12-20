@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "campaign-community",
+      "scope": "client",
+      "name": "?community= of the landing URL sent as context.campaign.community (the first community a person arrived from)",
+      "route": "POST /v1/batch (context.campaign.community)"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "campaign-community": "[\"community\", \"community\"]"
+      }
+    }
+  }
+}
