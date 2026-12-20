@@ -1,0 +1,27 @@
+{
+  "features": [
+    {
+      "id": "recommend-visit-events",
+      "name": "recommend() sends the last 20 item events of this visit as context.events, only for a visitor who allows personalization (RC-67)",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "since": {
+        "recommend-visit-events": "unreleased"
+      },
+      "symbols": {
+        "recommend-visit-events": "export function noteVisit("
+      }
+    },
+    "react-native": {
+      "since": {
+        "recommend-visit-events": "unreleased"
+      },
+      "symbols": {
+        "recommend-visit-events": "#noteVisit(name: string"
+      }
+    }
+  }
+}
