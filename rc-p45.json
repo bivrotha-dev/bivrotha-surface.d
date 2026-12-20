@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "catalog-triggers",
+      "scope": "server",
+      "name": "Catalog triggers: switch on the five events sent when a catalog item changes (item_price_dropped, item_back_in_stock, item_sold, new_item_from_followed_owner, item_matched) and set who is told and how often: catalog.triggers(), catalog.setTriggers({triggers, subjectCap})",
+      "route": "GET|PUT /api/v1/catalogs/triggers"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "catalog-triggers": "setTriggers"
+      },
+      "since": {
+        "catalog-triggers": "unreleased"
+      }
+    }
+  }
+}
