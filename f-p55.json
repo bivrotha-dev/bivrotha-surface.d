@@ -23,7 +23,7 @@
     "js": {
       "symbols": {
         "app-context": {
-          "symbol": "surface: opts.surface ?? \"web\"",
+          "symbol": "surface: opts.surface ?? (dom ? \"web\" : \"worker\")",
           "since": "unreleased"
         },
         "session-id": {

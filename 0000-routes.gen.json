@@ -39,9 +39,11 @@
     "traitsBatch": "/v1/traits/batch",
     "aliasBatch": "/v1/alias/batch",
     "predictionScoresLookup": "/v1/predictions/scores/lookup",
+    "embedTokens": "/v1/embed-tokens",
     "whoami": "/v1/whoami",
     "profileWearers": "/v1/profiles/{subject}/wearers",
     "profileWearer": "/v1/profiles/{subject}/wearers/{wearer}",
+    "profileFixtures": "/v1/profiles/fixtures",
     "profileWhyNot": "/v1/profiles/{subject}/why-not",
     "recommendBatch": "/v1/recommend/batch"
   }

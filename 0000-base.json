@@ -210,7 +210,7 @@
         "track": "track(",
         "money": "export function money(",
         "batch": "/v1/batch",
-        "offline": "localStorage.setItem(this.key",
+        "offline": "this.backend?.put(this.rec(e))",
         "retry": "err.retryable",
         "revoke": "consent.revoke",
         "identify": "identify(ids: { accountId: string }",

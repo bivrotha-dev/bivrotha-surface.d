@@ -28,7 +28,7 @@
       "symbols": {
         "recommend-recently-updated": "| \"recently_updated\"",
         "catalog-listed-at": "listedAt?: string;",
-        "recommend-attribute-lists": "attributes?: Record<string, string | string[]>;"
+        "recommend-attribute-lists": "attributes?: Record<string, RecommendAttributeMatch>;"
       }
     },
     "react-native": {
