@@ -1,0 +1,36 @@
+{
+  "features": [
+    {
+      "id": "audience-member-read",
+      "name": "Audience membership read at GET /v1/audiences/{id}/members/{subject}: {member, enteredAt, since} (server key; the segments path is deprecated)",
+      "route": "GET /v1/audiences/{id}/members/{subject}",
+      "scope": "server"
+    },
+    {
+      "id": "audience-members-check",
+      "name": "Bulk membership check: checkMembers(audienceId, subjects) in calls of up to 1,000 subjects (one lookup per 100)",
+      "route": "POST /v1/audiences/{id}/members:check",
+      "scope": "server"
+    },
+    {
+      "id": "audience-export",
+      "name": "Audience export with chosen columns: export (up to 50,000 rows), startExport, getExport, waitExport, downloadExport",
+      "route": "POST /api/v1/audiences/{id}/exports",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "audience-member-read": "ROUTES.audienceMember",
+        "audience-members-check": "checkMembers: async (",
+        "audience-export": "startExport: (id: string"
+      },
+      "since": {
+        "audience-member-read": "unreleased",
+        "audience-members-check": "unreleased",
+        "audience-export": "unreleased"
+      }
+    }
+  }
+}
