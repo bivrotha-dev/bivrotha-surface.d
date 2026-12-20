@@ -39,6 +39,26 @@
         "recommend-channels": "unreleased"
       }
     },
+    "go": {
+      "symbols": {
+        "catalog-offers": "func (c *Client) CatalogOffersGet(",
+        "recommend-channels": "`json:\"channels,omitempty\"`"
+      },
+      "since": {
+        "catalog-offers": "unreleased",
+        "recommend-channels": "unreleased"
+      }
+    },
+    "py": {
+      "symbols": {
+        "catalog-offers": "def catalog_offers_get(",
+        "recommend-channels": "channels: list[str]"
+      },
+      "since": {
+        "catalog-offers": "unreleased",
+        "recommend-channels": "unreleased"
+      }
+    },
     "react-native": {
       "symbols": {
         "recommend-channels": "channels?: string[];"
