@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "audience-destination-status",
+      "name": "An audience's destination attachment carries status (state, initialSync, lastSyncedAt, lastReconciledAt, remoteCount, 30-day member counters, lastError) and can be paused with enabled:false",
+      "route": "PATCH /api/v1/audiences/{id}/destinations/{destId}",
+      "scope": "server"
+    },
+    {
+      "id": "audience-destination-detach-remove",
+      "name": "Detaching an audience destination with remove=true sends audience_exited for every current member first (answer: removing, jobId)",
+      "route": "DELETE /api/v1/audiences/{id}/destinations/{destId}",
+      "scope": "server"
+    }
+  ],
+  "sdks": {}
+}
