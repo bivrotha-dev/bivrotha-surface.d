@@ -1,0 +1,28 @@
+{
+  "features": [
+    {
+      "id": "consent-timeline",
+      "scope": "server",
+      "name": "Signed timeline of one person (receipts, opt-outs, requests, disclosures), paged and checked offline",
+      "route": "GET /api/v1/consent/subject/timeline"
+    },
+    {
+      "id": "legal-processing-record",
+      "scope": "server",
+      "name": "The org's record of processing, generated from its live settings",
+      "route": "GET /api/v1/legal/processing-record"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "since": {
+        "consent-timeline": "unreleased",
+        "legal-processing-record": "unreleased"
+      },
+      "symbols": {
+        "consent-timeline": "consentTimeline",
+        "legal-processing-record": "processingRecord"
+      }
+    }
+  }
+}
