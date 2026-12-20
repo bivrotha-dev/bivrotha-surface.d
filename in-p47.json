@@ -1,0 +1,25 @@
+{
+  "features": [
+    {
+      "id": "collaboration-dry-run",
+      "scope": "server",
+      "name": "Clean-room dry run: what a run would do (budget, would suppress) with nothing spent or written",
+      "route": "POST /api/v1/collaborations/{id}/runs"
+    },
+    {
+      "id": "collaboration-sandbox",
+      "scope": "server",
+      "name": "Clean-room sandbox run over synthetic parties: sample true, no budget, an empty ja_sample_ audience",
+      "route": "POST /api/v1/collaborations/{id}/runs"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "since": { "collaboration-dry-run": "unreleased", "collaboration-sandbox": "unreleased" },
+      "symbols": {
+        "collaboration-dry-run": "dryRun: (id: string) =>\n      this.request<CollaborationDryRun>(",
+        "collaboration-sandbox": "sandbox: (id: string) =>\n      this.request<CollaborationRun>("
+      }
+    }
+  }
+}
