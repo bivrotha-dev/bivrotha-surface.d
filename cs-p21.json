@@ -1,0 +1,24 @@
+{
+  "features": [
+    {
+      "id": "rights-policy",
+      "scope": "server",
+      "name": "Read and set how requests that reach the platform directly are handled (mode, window, contact page)",
+      "route": "GET /api/v1/consent/rights-policy"
+    },
+    {
+      "id": "rights-direct-decision",
+      "scope": "server",
+      "name": "Approve, refuse or hold a case routed from a request that reached the platform directly",
+      "route": "POST /api/v1/rights/{id}/decision"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "rights-policy": "putPolicy: (",
+        "rights-direct-decision": "`/rights/${enc(id)}/decision`"
+      }
+    }
+  }
+}

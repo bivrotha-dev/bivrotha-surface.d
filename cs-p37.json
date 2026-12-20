@@ -1,0 +1,15 @@
+{
+  "routes": {},
+  "features": [
+    {"id": "share-links", "scope": "server", "name": "Public report and dashboard links with an expiry and an optional passcode; list and revoke all", "route": "GET /api/v1/analytics/shares"},
+    {"id": "events.delete-range", "scope": "server", "name": "Delete stored events by range (at most 31 days) with the dry-run count as confirm and a second approver", "route": "DELETE /api/v1/events"}
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "share-links": "readonly shares = {",
+        "events.delete-range": "readonly events = {"
+      }
+    }
+  }
+}
