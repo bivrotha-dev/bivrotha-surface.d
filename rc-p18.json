@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "catalog-upsert-unchanged",
+      "scope": "server",
+      "name": "Catalog upsert reports unchanged: items identical to the stored ones are counted in upserted and in unchanged, and are not written",
+      "route": "PUT /api/v1/catalogs/items"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "catalog-upsert-unchanged": "unchanged?: number;"
+      },
+      "since": {
+        "catalog-upsert-unchanged": "unreleased"
+      }
+    }
+  }
+}

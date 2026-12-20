@@ -1,0 +1,28 @@
+{
+  "features": [
+    {
+      "id": "catalog-preview",
+      "scope": "server",
+      "name": "Preview what up to 100 items would be mapped to, with the nodes, weights and rules behind them: catalog.preview(items); nothing is stored",
+      "route": "POST /api/v1/catalogs/items/preview"
+    },
+    {
+      "id": "catalog-remap",
+      "scope": "server",
+      "name": "Map a catalog's items again with the current category map and synonyms, page by page until done: catalog.remap({catalog})",
+      "route": "POST /api/v1/catalogs/remap"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "catalog-preview": "CatalogMapPreview",
+        "catalog-remap": "/api/v1/catalogs/remap"
+      },
+      "since": {
+        "catalog-preview": "unreleased",
+        "catalog-remap": "unreleased"
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "features": [
+    {
+      "id": "rec-anchors-explore",
+      "scope": "client",
+      "name": "recommend itemIds anchors ({id, weight}), filters.excludeAnchors, rules.explore, strategy more_from_owner, reason codes more_from_owner and exploration, item flag exploration",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "rec-anchors-explore-server",
+      "scope": "server",
+      "name": "Server: recommend itemIds anchors ({id, weight}), filters.excludeAnchors, rules.explore, strategy more_from_owner, reason codes more_from_owner and exploration, item flag exploration",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "rec-anchors-explore": {
+          "symbol": "itemIds?: Array<string | { id: string; weight?: number }>",
+          "since": "unreleased"
+        }
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "rec-anchors-explore": {
+          "symbol": "itemIds?: Array<string | { id: string; weight?: number }>",
+          "since": "unreleased"
+        }
+      }
+    },
+    "node": {
+      "symbols": {
+        "rec-anchors-explore-server": {
+          "symbol": "itemIds?: Array<string | { id: string; weight?: number }>",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}
