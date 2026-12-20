@@ -1,0 +1,27 @@
+{
+  "features": [
+    {
+      "id": "profile-aspects",
+      "name": "Profile document sections aspects and affinities: aspect values with source, confidence and expiry, and inferred affinities with via and relation (opt-in; typed rows)",
+      "route": "GET /v1/profiles/{subject}"
+    },
+    {
+      "id": "profile-aspects-server",
+      "scope": "server",
+      "name": "A server profile read can ask for the aspects and affinities sections and gets typed rows (value, source, confidence, expiresAt, from; score, via, relation)",
+      "route": "GET /v1/profiles/{subject}"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "profile-aspects": "export interface AspectValue {"
+      }
+    },
+    "node": {
+      "symbols": {
+        "profile-aspects-server": "export interface ProfileAspect {"
+      }
+    }
+  }
+}
