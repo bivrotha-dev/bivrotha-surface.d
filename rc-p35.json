@@ -1,0 +1,46 @@
+{
+  "features": [
+    {
+      "id": "recommend-saved-searches",
+      "name": "The saved_search_matches strategy: since, savedSearchIds, reason saved_search",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "recommend-saved-searches-next",
+      "name": "The nextSince of a saved_search_matches answer, and no_match when for_query finds nothing",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "recommend-saved-searches": "savedSearchIds?: string[];",
+        "recommend-saved-searches-next": "nextSince?: string;"
+      },
+      "since": {
+        "recommend-saved-searches": "unreleased",
+        "recommend-saved-searches-next": "unreleased"
+      }
+    },
+    "node": {
+      "symbols": {
+        "recommend-saved-searches": "savedSearchIds?: string[];",
+        "recommend-saved-searches-next": "nextSince?: string;"
+      },
+      "since": {
+        "recommend-saved-searches": "unreleased",
+        "recommend-saved-searches-next": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "recommend-saved-searches": "savedSearchIds?: string[];",
+        "recommend-saved-searches-next": "nextSince?: string;"
+      },
+      "since": {
+        "recommend-saved-searches": "unreleased",
+        "recommend-saved-searches-next": "unreleased"
+      }
+    }
+  }
+}
