@@ -1,0 +1,46 @@
+{
+  "features": [
+    {
+      "id": "suggestion-feedback",
+      "name": "Suggestion feedback helpers: suggestions.shown, accepted, edited, rejected and converted send the suggestion_* events the Suggestions report reads",
+      "route": "POST /v1/events or /v1/batch"
+    },
+    {
+      "id": "profile-computed-set",
+      "name": "profile set option: read one installed set of computed traits (listing_priors, conversation_signals) in one narrow call",
+      "route": "GET /v1/profiles/{subject}"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "since": {
+        "suggestion-feedback": "unreleased",
+        "profile-computed-set": "unreleased"
+      },
+      "symbols": {
+        "suggestion-feedback": "suggestionAttrs",
+        "profile-computed-set": "q.set(\"set\", o.set)"
+      }
+    },
+    "node": {
+      "since": {
+        "suggestion-feedback": "unreleased",
+        "profile-computed-set": "unreleased"
+      },
+      "symbols": {
+        "suggestion-feedback": "get suggestions()",
+        "profile-computed-set": "q.set(\"set\", opts.set)"
+      }
+    },
+    "react-native": {
+      "since": {
+        "suggestion-feedback": "unreleased",
+        "profile-computed-set": "unreleased"
+      },
+      "symbols": {
+        "suggestion-feedback": "get suggestions()",
+        "profile-computed-set": "q.push(`set=${o.set}`)"
+      }
+    }
+  }
+}
