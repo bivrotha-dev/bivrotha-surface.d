@@ -50,6 +50,38 @@
         "recommend-sponsored": "unreleased",
         "recommendation-dismissed": "unreleased"
       }
+    },
+    "go": {
+      "symbols": {
+        "recommend-sponsored": "Sponsored map[string]any"
+      },
+      "since": {
+        "recommend-sponsored": "unreleased"
+      }
+    },
+    "swift": {
+      "symbols": {
+        "recommend-sponsored": "public var sponsored: [String: Any]?"
+      },
+      "since": {
+        "recommend-sponsored": "unreleased"
+      }
+    },
+    "kotlin": {
+      "symbols": {
+        "recommend-sponsored": "val sponsored: Map<String, Any?>? = null,"
+      },
+      "since": {
+        "recommend-sponsored": "unreleased"
+      }
+    },
+    "flutter": {
+      "symbols": {
+        "recommend-sponsored": "final Map<String, Object?>? sponsored;"
+      },
+      "since": {
+        "recommend-sponsored": "unreleased"
+      }
     }
   }
 }
