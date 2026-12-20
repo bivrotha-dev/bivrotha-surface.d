@@ -1,0 +1,23 @@
+{
+  "features": [
+    {
+      "id": "profile-computed-meta",
+      "name": "include computed.meta on a profile read: computedMeta, the type, window and first and last event of each computed trait",
+      "route": "GET /v1/profiles/{subject}"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "since": { "profile-computed-meta": "unreleased" },
+      "symbols": { "profile-computed-meta": "\"computed.meta\"" }
+    },
+    "node": {
+      "since": { "profile-computed-meta": "unreleased" },
+      "symbols": { "profile-computed-meta": "s === \"computed.meta\"" }
+    },
+    "react-native": {
+      "since": { "profile-computed-meta": "unreleased" },
+      "symbols": { "profile-computed-meta": "`computed.meta` adds `computedMeta`" }
+    }
+  }
+}
