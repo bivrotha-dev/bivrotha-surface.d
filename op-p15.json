@@ -1,0 +1,21 @@
+{
+  "features": [
+    {
+      "id": "deprecated-calls-report",
+      "scope": "server",
+      "notes": "Server SDKs only: the report of the org's own calls that used something deprecated, by route and token (OP-92). The pin header API-Version is sent by every server SDK already (DX-85).",
+      "name": "Report of deprecated calls: the calls of the last 30 days that used a deprecated route, parameter or field, grouped by route and token (client.requests.deprecated)",
+      "route": "GET /api/v1/requests?deprecated=1"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "deprecated-calls-report": "    deprecated: ({ orgId, since }: { orgId?: string; since?: string } = {}) =>"
+      },
+      "since": {
+        "deprecated-calls-report": "unreleased"
+      }
+    }
+  }
+}
