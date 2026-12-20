@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "status-host",
+      "scope": "server",
+      "name": "Public status reads from the status host that runs apart from the service (statusUrl option or BIVROTHA_STATUS_URL; summary, incidents, maintenance, probes, sloHistory), sent without the management token",
+      "route": "GET /api/v1/status, GET /api/v1/status/incidents, GET /api/v1/status/maintenance, GET /api/v1/status/probes, GET /api/v1/status/slos/{id}/history"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "status-host": {
+          "symbol": "summary: () =>",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}
