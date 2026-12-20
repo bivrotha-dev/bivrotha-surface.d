@@ -1,0 +1,16 @@
+{
+  "features": [
+    {
+      "id": "segment-membership-group",
+      "name": "segments.isMember takes group (the group of a parameterised audience) and returns it",
+      "route": "GET /v1/segments/{id}/membership/{subject}"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "segment-membership-group": "group?: string; timeoutMs?: number"
+      }
+    }
+  }
+}
