@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "region-moves",
+      "scope": "server",
+      "name": "Plan, start, list, cancel and read the signed evidence of a region move of a property or an org (dry run, cut-over time, 409 region_move_required on an edit)",
+      "route": "POST /api/v1/region-moves, GET /api/v1/region-moves, GET /api/v1/region-moves/{id}, POST /api/v1/region-moves/{id}/cancel"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "since": {
+        "region-moves": "unreleased"
+      },
+      "symbols": {
+        "region-moves": "readonly regionMoves = {"
+      }
+    }
+  }
+}
