@@ -1,0 +1,57 @@
+{
+  "features": [
+    {
+      "id": "journey-enrolments",
+      "scope": "server",
+      "name": "Who is in a journey (journeys.enrolments), enrolling a subject by hand (journeys.enrol) and removing one (journeys.unenrol)",
+      "route": "GET /api/v1/journeys/{id}/enrolments"
+    },
+    {
+      "id": "profile-journey-history",
+      "scope": "server",
+      "name": "A person's journey history: every enrolment with its sends, typed reasons and the live journeys they are not in (profiles.journeys)",
+      "route": "GET /api/v1/profiles/journeys"
+    },
+    {
+      "id": "journey-test-send",
+      "scope": "server",
+      "name": "Send one step of a published journey once to an allow-listed person (journeys.testSend) and poll it (journeys.testSendState)",
+      "route": "POST /api/v1/journeys/{id}/test-send"
+    },
+    {
+      "id": "in-app-test-flag",
+      "name": "An in-app message made by a journey test send carries test: true so the app can badge it",
+      "route": "GET /v1/profiles/{subject}/messages"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "journey-enrolments": "enrolments: (id: string, query: Query = {})",
+        "profile-journey-history": "journeys: (subject: string) =>",
+        "journey-test-send": "testSend: ("
+      },
+      "since": {
+        "journey-enrolments": "unreleased",
+        "profile-journey-history": "unreleased",
+        "journey-test-send": "unreleased"
+      }
+    },
+    "js": {
+      "symbols": {
+        "in-app-test-flag": "test?: boolean;"
+      },
+      "since": {
+        "in-app-test-flag": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "in-app-test-flag": "test?: boolean;"
+      },
+      "since": {
+        "in-app-test-flag": "unreleased"
+      }
+    }
+  }
+}
