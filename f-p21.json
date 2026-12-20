@@ -13,6 +13,38 @@
     }
   ],
   "sdks": {
+    "py": {
+      "symbols": {
+        "units-helper": "def units("
+      },
+      "since": {
+        "units-helper": "unreleased"
+      }
+    },
+    "go": {
+      "symbols": {
+        "units-helper": "func NewUnits("
+      },
+      "since": {
+        "units-helper": "unreleased"
+      }
+    },
+    "swift": {
+      "symbols": {
+        "units-helper": "public struct Units"
+      },
+      "since": {
+        "units-helper": "unreleased"
+      }
+    },
+    "kotlin": {
+      "symbols": {
+        "units-helper": "data class Units("
+      },
+      "since": {
+        "units-helper": "unreleased"
+      }
+    },
     "js": {
       "symbols": {
         "units-helper": "export function units("
