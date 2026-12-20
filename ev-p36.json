@@ -1,0 +1,18 @@
+{
+  "features": [
+    {
+      "id": "account-rekey",
+      "name": "Change or merge an account id: rekey(from, to, {merge, dryRun, note}) with account:<id> subjects, and rekeyMany(pairs) for up to 1000 at once. The profile keeps its history under the new id, the old id stays a retired id that still reaches it, a new id that belongs to another profile is a 409 target_exists unless merge is true",
+      "route": "POST /api/v1/identity/rekey (management API), POST /v1/alias {previousAccountId, accountId} (edge, never merges)",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "account-rekey": "rekey: (from: string, to: string, opts: RekeyOptions = {}): Promise<RekeyResult> =>"
+      },
+      "since": { "account-rekey": "unreleased" }
+    }
+  }
+}
