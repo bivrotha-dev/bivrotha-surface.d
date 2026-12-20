@@ -1,0 +1,26 @@
+{
+  "features": [
+    {
+      "id": "import-run-label",
+      "scope": "server",
+      "name": "Name an import run and undo it: PATCH and DELETE /api/v1/imports/{id}; importEvents returns the run's importId",
+      "route": "DELETE /api/v1/imports/{id}"
+    },
+    {
+      "id": "import-source-scope",
+      "scope": "server",
+      "name": "Analytics source=live|backfill|any: leave imported history out of an analysis or keep only it",
+      "route": "GET /api/v1/analytics/series"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "import-run-label": "importEvents(events, { importId }): ImportResult.importId"
+      },
+      "since": {
+        "import-run-label": "unreleased"
+      }
+    }
+  }
+}
