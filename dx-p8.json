@@ -1,0 +1,40 @@
+{
+  "features": [
+    {
+      "id": "endpoint-allow-list",
+      "name": "Remote config endpoint honoured only inside allowedEndpoints (default: the configured endpoint's origin); an outside value is ignored and reported once as onError kind endpoint",
+      "route": "GET /v1/sdk-config"
+    },
+    {
+      "id": "csp-violation-report",
+      "name": "A Content-Security-Policy block of the endpoint or the SDK script is reported as onError kind csp, and the page falls back to its configured endpoint",
+      "route": null
+    },
+    {
+      "id": "debug-overlay-signed-link",
+      "name": "Debug overlay off by default; opened by code, remote config, localStorage or a signed link checked at GET /v1/debug-token",
+      "route": "GET /v1/debug-token"
+    },
+    {
+      "id": "trusted-types-loader",
+      "name": "Loader snippet creates one Trusted Types policy that accepts only the pinned CDN prefix; the overlay and the npm bundle need none",
+      "route": null
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "endpoint-allow-list": "allowedEndpoints?: string[]",
+        "csp-violation-report": "securitypolicyviolation",
+        "debug-overlay-signed-link": "debugOverlay?: boolean | \"signed\"",
+        "trusted-types-loader": "trustedTypesPolicy?: string | false"
+      },
+      "since": {
+        "endpoint-allow-list": "unreleased",
+        "csp-violation-report": "unreleased",
+        "debug-overlay-signed-link": "unreleased",
+        "trusted-types-loader": "unreleased"
+      }
+    }
+  }
+}
