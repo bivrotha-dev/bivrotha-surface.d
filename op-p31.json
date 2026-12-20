@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "audit-stream",
+      "scope": "server",
+      "name": "Continuous audit stream: a log drain of stream audit delivers the audit log in order, at least once, with replay from a seq",
+      "route": "POST /api/v1/log-drains/{id}/replay"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "since": {
+        "audit-stream": "unreleased"
+      },
+      "symbols": {
+        "audit-stream": "replay: (id: string, b: { afterSeq: number }"
+      }
+    }
+  }
+}
