@@ -1,0 +1,28 @@
+{
+  "features": [
+    {
+      "id": "sandbox-seed",
+      "scope": "server",
+      "name": "Fill a development property with realistic, labelled traffic as a job (scenario, subjects, days, seed); 409 not_a_dev_property for any other environment",
+      "route": "POST /api/v1/sandbox/seed"
+    },
+    {
+      "id": "sandbox-clear",
+      "scope": "server",
+      "name": "Remove what the seeds of a development property made: the labelled events and the seeded people",
+      "route": "DELETE /api/v1/sandbox/seed"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "since": {
+        "sandbox-seed": "unreleased",
+        "sandbox-clear": "unreleased"
+      },
+      "symbols": {
+        "sandbox-seed": "seed: (b: SandboxSeedInput",
+        "sandbox-clear": "clear: (propertyId: string"
+      }
+    }
+  }
+}
