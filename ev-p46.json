@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "import-runs",
+      "scope": "server",
+      "name": "Import runs: start a CSV or NDJSON import from a URL or in chunks, follow it, download the rejected rows, cancel or resume it (POST/GET /api/v1/imports)",
+      "route": "POST /api/v1/imports"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "import-runs": "\"imports.create\": \"postImports\""
+      },
+      "since": {
+        "import-runs": "unreleased"
+      }
+    }
+  }
+}
