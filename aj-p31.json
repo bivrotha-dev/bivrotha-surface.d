@@ -1,0 +1,24 @@
+{
+  "features": [
+    {
+      "id": "flag-prerequisites-exclusion",
+      "name": "Flag prerequisites and exclusion groups: a flag serves its default unless the flags it names serve the listed variant, and an exclusion range [lo, hi) of a layer hash keeps one id out of two flags of a group (flags SDK level 4, min_sdk 4)",
+      "route": "GET /v1/flags",
+      "scope": "client"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": { "flag-prerequisites-exclusion": "export function evaluateIn(" },
+      "since": { "flag-prerequisites-exclusion": "unreleased" }
+    },
+    "node": {
+      "symbols": { "flag-prerequisites-exclusion": "export function evaluateIn(" },
+      "since": { "flag-prerequisites-exclusion": "unreleased" }
+    },
+    "react-native": {
+      "symbols": { "flag-prerequisites-exclusion": "export function evaluateIn(" },
+      "since": { "flag-prerequisites-exclusion": "unreleased" }
+    }
+  }
+}
