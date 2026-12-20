@@ -1,0 +1,19 @@
+{
+  "features": [
+    {
+      "id": "signal-keys",
+      "name": "Signal keys: productKey on catalog items, reason.level and signalLevel on a recommend answer, the level attribute of the recommendation events",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "signal-keys": {
+          "symbol": "export type SignalLevel",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}
