@@ -1,0 +1,28 @@
+{
+  "features": [
+    {
+      "id": "catalog-replace-scope",
+      "scope": "server",
+      "name": "Owner-scoped catalog replace and the replace guards: upsert(items, {mode: replace, owner, force, takeover}); a 409 reaches the caller",
+      "route": "POST /api/v1/catalogs/items/replace"
+    },
+    {
+      "id": "catalog-delete",
+      "scope": "server",
+      "name": "Delete catalog items by ids (chunks of 1000) or by filter with dryRun: delete({ids} | {filter, dryRun})",
+      "route": "DELETE /api/v1/catalogs/items"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "catalog-replace-scope": "takeover?: boolean;",
+        "catalog-delete": "wouldDelete?: number"
+      },
+      "since": {
+        "catalog-replace-scope": "unreleased",
+        "catalog-delete": "unreleased"
+      }
+    }
+  }
+}
