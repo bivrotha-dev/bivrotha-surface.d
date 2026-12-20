@@ -1,0 +1,14 @@
+{
+  "features": [
+    {"id": "aspect-proposals", "scope": "server", "name": "Propose a change to the standard aspect map: new aspect, new value, merge, relation", "route": "POST/GET/DELETE /api/v1/aspects/proposals[/{id}]"},
+    {"id": "aspect-question", "scope": "server", "name": "The public question that asks for an aspect: wording, input, options, consent", "route": "GET /api/v1/aspects/questions"},
+    {"id": "aspect-form", "scope": "client", "name": "<bv-aspect-form>: asks for aspects and writes the answers as stated values", "route": null}
+  ],
+  "sdks": {
+    "node": {"symbols": {
+      "aspect-proposals": "proposals: {",
+      "aspect-question": "question: (keys: string | string[]"
+    }},
+    "widgets": {"symbols": {"aspect-form": "define(\"bv-aspect-form\""}}
+  }
+}
