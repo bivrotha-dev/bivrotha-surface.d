@@ -1,0 +1,35 @@
+{
+  "features": [
+    {
+      "id": "journey-status-lifecycle",
+      "scope": "server",
+      "name": "journeys.setStatus takes enrolExisting and onResume (continue, skip_missed, shift) when a journey goes live",
+      "route": "POST /api/v1/journeys/{id}/status"
+    },
+    {
+      "id": "in-app-enrol-key",
+      "name": "An in-app message carries enrolKey, the object a journey enrolled the visitor for (one enrolment per item, order or listing)",
+      "route": "GET /v1/profiles/{subject}/messages"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "in-app-enrol-key": "enrolKey?: string;"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "in-app-enrol-key": "enrolKey?: string;"
+      },
+      "since": {
+        "in-app-enrol-key": "unreleased"
+      }
+    },
+    "node": {
+      "symbols": {
+        "journey-status-lifecycle": "onResume?: \"continue\" | \"skip_missed\" | \"shift\""
+      }
+    }
+  }
+}
