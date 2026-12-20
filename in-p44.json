@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "network-transparency",
+      "scope": "server",
+      "name": "network.ledger, network.contributions, network.privacy and network.retractions read what the org contributed to the network, what was held back and what was taken back",
+      "route": "GET /api/v1/network/ledger"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "network-transparency": "readonly network = {"
+      }
+    }
+  }
+}
