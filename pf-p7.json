@@ -1,0 +1,51 @@
+{
+  "features": [
+    {
+      "id": "profile-why-not",
+      "scope": "server",
+      "name": "Why a key has no value for a subject: every reason (consent, held_out, disabled_aspect, quarantined, type_rejected, decayed, below_threshold, never_observed), the primary first",
+      "route": "GET /v1/profiles/{subject}/why-not"
+    },
+    {
+      "id": "profile-explain-page",
+      "scope": "server",
+      "name": "explainAfter and explainLimit page the evidence of one interest read with explain (explainMath carries the arithmetic and the cursor)",
+      "route": "GET /v1/profiles/{subject}"
+    },
+    {
+      "id": "profile-explain-locale",
+      "name": "explainLocale words reasonText and reasonKind beside the evidence of an explain read",
+      "route": "GET /v1/profiles/{subject}"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "profile-explain-locale": "explainLocale?: string;"
+      },
+      "since": {
+        "profile-explain-locale": "unreleased"
+      }
+    },
+    "node": {
+      "symbols": {
+        "profile-why-not": "async whyNot(",
+        "profile-explain-page": "explainAfter?: string;",
+        "profile-explain-locale": "explainLocale?: string;"
+      },
+      "since": {
+        "profile-why-not": "unreleased",
+        "profile-explain-page": "unreleased",
+        "profile-explain-locale": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "profile-explain-locale": "explainLocale?: string;"
+      },
+      "since": {
+        "profile-explain-locale": "unreleased"
+      }
+    }
+  }
+}
