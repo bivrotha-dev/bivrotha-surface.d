@@ -1,0 +1,46 @@
+{
+  "features": [
+    {
+      "id": "group-relationship",
+      "name": "Read a person's relationship with a group (one, or 1 to 100) and write the traits a group keeps about them",
+      "route": "GET /v1/groups/{group}/subjects/{subject}"
+    },
+    {
+      "id": "group-token",
+      "name": "Mint a group-bound read token (server) and read with it (browser or app)",
+      "route": "POST /v1/group-tokens"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "since": {
+        "group-relationship": "unreleased",
+        "group-token": "unreleased"
+      },
+      "symbols": {
+        "group-relationship": "export function groupClient",
+        "group-token": "export class GroupTokenError"
+      }
+    },
+    "react-native": {
+      "since": {
+        "group-relationship": "unreleased",
+        "group-token": "unreleased"
+      },
+      "symbols": {
+        "group-relationship": "export function groupClient",
+        "group-token": "export class GroupTokenError"
+      }
+    },
+    "node": {
+      "since": {
+        "group-relationship": "unreleased",
+        "group-token": "unreleased"
+      },
+      "symbols": {
+        "group-relationship": "groupSubjects(",
+        "group-token": "mintGroupToken("
+      }
+    }
+  }
+}
