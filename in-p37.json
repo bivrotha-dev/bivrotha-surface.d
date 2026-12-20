@@ -1,0 +1,28 @@
+{
+  "features": [
+    {
+      "id": "identity-token",
+      "scope": "client",
+      "name": "init option identityToken: returns the identity provider's token, sent as X-Bivrotha-Identity so the edge takes accountId from the verified claim; a refused token keeps the events queued",
+      "route": "POST /v1/batch"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "identity-token": "identityToken?: () => string | Promise<string>;"
+      },
+      "since": {
+        "identity-token": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "identity-token": "identityToken?: () => string | Promise<string>;"
+      },
+      "since": {
+        "identity-token": "unreleased"
+      }
+    }
+  }
+}
