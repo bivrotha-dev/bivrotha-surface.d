@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "background-flush",
+      "name": "Flush from a background task with consent re-check",
+      "route": null,
+      "scope": "client"
+    }
+  ],
+  "sdks": {
+    "react-native": {
+      "symbols": {
+        "background-flush": {
+          "symbol": "backgroundFlush(",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}
