@@ -34,6 +34,10 @@
       "symbols": {
         "recommend-ending-soon": "| \"ending_soon\"",
         "recommend-collapse": "| \"collapsed\""
+      },
+      "since": {
+        "recommend-ending-soon": "unreleased",
+        "recommend-collapse": "unreleased"
       }
     },
     "node": {
@@ -43,12 +47,23 @@
         "catalog-item-translations": "translations?: Record<string,",
         "recommend-ending-soon": "| \"ending_soon\"",
         "recommend-collapse": "collapse?: \"groupId\" | \"none\";"
+      },
+      "since": {
+        "catalog-item-variants": "unreleased",
+        "catalog-item-window": "unreleased",
+        "catalog-item-translations": "unreleased",
+        "recommend-ending-soon": "unreleased",
+        "recommend-collapse": "unreleased"
       }
     },
     "react-native": {
       "symbols": {
         "recommend-ending-soon": "| \"ending_soon\"",
         "recommend-collapse": "| \"collapsed\""
+      },
+      "since": {
+        "recommend-ending-soon": "unreleased",
+        "recommend-collapse": "unreleased"
       }
     }
   }

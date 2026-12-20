@@ -10,16 +10,25 @@
     "js": {
       "symbols": {
         "recommend-interacted": "interaction?: \"offered\" | \"saved\" | \"viewed\";"
+      },
+      "since": {
+        "recommend-interacted": "unreleased"
       }
     },
     "node": {
       "symbols": {
         "recommend-interacted": "interactedOnly?: (\"viewed\" | \"saved\" | \"offered\")[];"
+      },
+      "since": {
+        "recommend-interacted": "unreleased"
       }
     },
     "react-native": {
       "symbols": {
         "recommend-interacted": "`interactedOnly`, `seenWithinDays` and `purchasedWithinDays`"
+      },
+      "since": {
+        "recommend-interacted": "unreleased"
       }
     }
   }

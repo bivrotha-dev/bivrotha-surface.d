@@ -22,6 +22,9 @@
     "js": {
       "symbols": {
         "recommend-item-fields": "| \"conditionNote\""
+      },
+      "since": {
+        "recommend-item-fields": "unreleased"
       }
     },
     "node": {
@@ -29,11 +32,19 @@
         "catalog-item-fields": "sizeSystem?: string;",
         "recommend-item-filters": "genders?: CatalogItemGender[];",
         "recommend-item-fields": "| \"conditionNote\""
+      },
+      "since": {
+        "catalog-item-fields": "unreleased",
+        "recommend-item-filters": "unreleased",
+        "recommend-item-fields": "unreleased"
       }
     },
     "react-native": {
       "symbols": {
         "recommend-item-fields": "| \"conditionNote\""
+      },
+      "since": {
+        "recommend-item-fields": "unreleased"
       }
     }
   }

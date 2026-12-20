@@ -11,6 +11,9 @@
     "node": {
       "symbols": {
         "suppression-added-event": "export interface SuppressionAddedEvent {"
+      },
+      "since": {
+        "suppression-added-event": "unreleased"
       }
     }
   }

@@ -10,16 +10,25 @@
     "node": {
       "symbols": {
         "lookalike-waiting-for-data": "status: \"waiting_for_data\";"
+      },
+      "since": {
+        "lookalike-waiting-for-data": "unreleased"
       }
     },
     "js": {
       "symbols": {
         "lookalike-waiting-for-data": "status: \"waiting_for_data\";"
+      },
+      "since": {
+        "lookalike-waiting-for-data": "unreleased"
       }
     },
     "react-native": {
       "symbols": {
         "lookalike-waiting-for-data": "status: \"waiting_for_data\";"
+      },
+      "since": {
+        "lookalike-waiting-for-data": "unreleased"
       }
     }
   }

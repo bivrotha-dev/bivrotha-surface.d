@@ -1,9 +1,24 @@
 {
   "routes": {},
   "features": [
-    {"id": "teams", "scope": "server", "name": "Teams: list, create, rename, delete", "route": "GET|POST /api/v1/teams, GET|PATCH|DELETE /api/v1/teams/{id}"},
-    {"id": "teams.members", "scope": "server", "name": "People in a team", "route": "GET|POST /api/v1/teams/{id}/members, DELETE /api/v1/teams/{id}/members/{userId}"},
-    {"id": "teams.grants", "scope": "server", "name": "Roles a team grants its members", "route": "GET|POST /api/v1/teams/{id}/grants, DELETE /api/v1/teams/{id}/grants/{grantId}"}
+    {
+      "id": "teams",
+      "scope": "server",
+      "name": "Teams: list, create, rename, delete",
+      "route": "GET|POST /api/v1/teams, GET|PATCH|DELETE /api/v1/teams/{id}"
+    },
+    {
+      "id": "teams.members",
+      "scope": "server",
+      "name": "People in a team",
+      "route": "GET|POST /api/v1/teams/{id}/members, DELETE /api/v1/teams/{id}/members/{userId}"
+    },
+    {
+      "id": "teams.grants",
+      "scope": "server",
+      "name": "Roles a team grants its members",
+      "route": "GET|POST /api/v1/teams/{id}/grants, DELETE /api/v1/teams/{id}/grants/{grantId}"
+    }
   ],
   "sdks": {
     "node": {
@@ -11,6 +26,11 @@
         "teams": "getTeams",
         "teams.members": "getTeamsByIdMembers",
         "teams.grants": "getTeamsByIdGrants"
+      },
+      "since": {
+        "teams": "unreleased",
+        "teams.members": "unreleased",
+        "teams.grants": "unreleased"
       }
     }
   }

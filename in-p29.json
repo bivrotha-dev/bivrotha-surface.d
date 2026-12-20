@@ -18,6 +18,10 @@
       "symbols": {
         "warehouse-export-backfill-reset": "resetExport",
         "warehouse-export-datasets-any": "warehouse: {"
+      },
+      "since": {
+        "warehouse-export-backfill-reset": "unreleased",
+        "warehouse-export-datasets-any": "unreleased"
       }
     }
   }

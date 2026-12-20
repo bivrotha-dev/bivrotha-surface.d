@@ -22,6 +22,11 @@
         "recommend-fatigue": "fatigue?: RecommendFatigue;",
         "recommend-sponsored": "| \"sponsored\"",
         "recommendation-dismissed": "dismiss(p: RecommendationDismissedProps): void;"
+      },
+      "since": {
+        "recommend-fatigue": "unreleased",
+        "recommend-sponsored": "unreleased",
+        "recommendation-dismissed": "unreleased"
       }
     },
     "node": {
@@ -29,12 +34,21 @@
         "recommend-fatigue": "fatigue?: { after: number;",
         "recommend-sponsored": "| \"sponsored\"",
         "recommendation-dismissed": "export interface RecommendationDismissedProps {"
+      },
+      "since": {
+        "recommend-fatigue": "unreleased",
+        "recommend-sponsored": "unreleased",
+        "recommendation-dismissed": "unreleased"
       }
     },
     "react-native": {
       "symbols": {
         "recommend-sponsored": "| \"sponsored\"",
         "recommendation-dismissed": "async dismissRecommendation(p: RecommendationDismissedProps): Promise<void> {"
+      },
+      "since": {
+        "recommend-sponsored": "unreleased",
+        "recommendation-dismissed": "unreleased"
       }
     }
   }

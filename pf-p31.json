@@ -11,6 +11,9 @@
     "node": {
       "symbols": {
         "aspect-mappings": "setMapping: (mapping: AspectMappingInput)"
+      },
+      "since": {
+        "aspect-mappings": "unreleased"
       }
     }
   }

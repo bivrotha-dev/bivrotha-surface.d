@@ -16,6 +16,9 @@
     "js": {
       "symbols": {
         "in-app-enrol-key": "enrolKey?: string;"
+      },
+      "since": {
+        "in-app-enrol-key": "unreleased"
       }
     },
     "react-native": {
@@ -29,6 +32,9 @@
     "node": {
       "symbols": {
         "journey-status-lifecycle": "onResume?: \"continue\" | \"skip_missed\" | \"shift\""
+      },
+      "since": {
+        "journey-status-lifecycle": "unreleased"
       }
     }
   }

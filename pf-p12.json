@@ -18,6 +18,10 @@
       "symbols": {
         "group-read-include": "include?: GroupSection[];",
         "group-aspect-traits": "warnings?: GroupWriteWarning[]"
+      },
+      "since": {
+        "group-read-include": "unreleased",
+        "group-aspect-traits": "unreleased"
       }
     }
   }

@@ -16,18 +16,30 @@
       "symbols": {
         "recommend-paging": "recommendPages(o: Omit<RecommendOpts, \"paging\" | \"cursor\">)",
         "recommend-mix": "mix?: RecommendMixEntry[];"
+      },
+      "since": {
+        "recommend-paging": "unreleased",
+        "recommend-mix": "unreleased"
       }
     },
     "node": {
       "symbols": {
         "recommend-paging": "async *recommendPages(",
         "recommend-mix": "mix?: RecommendMixEntry[];"
+      },
+      "since": {
+        "recommend-paging": "unreleased",
+        "recommend-mix": "unreleased"
       }
     },
     "react-native": {
       "symbols": {
         "recommend-paging": "async *recommendationPages(",
         "recommend-mix": "mix?: RecommendMixEntry[];"
+      },
+      "since": {
+        "recommend-paging": "unreleased",
+        "recommend-mix": "unreleased"
       }
     },
     "swift": {

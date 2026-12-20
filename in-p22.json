@@ -9,7 +9,9 @@
   ],
   "sdks": {
     "node": {
-      "since": {},
+      "since": {
+        "signed-envelope-batch": "unreleased"
+      },
       "symbols": {
         "signed-envelope-batch": "export async function sendEnvelopes("
       }

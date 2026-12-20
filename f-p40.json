@@ -18,6 +18,10 @@
       "symbols": {
         "audience-membership-cause": "export type MembershipCause =",
         "audience-members-expiry": "export interface AudienceMembershipEvent {"
+      },
+      "since": {
+        "audience-membership-cause": "unreleased",
+        "audience-members-expiry": "unreleased"
       }
     }
   }

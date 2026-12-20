@@ -10,6 +10,9 @@
     "node": {
       "symbols": {
         "segment-membership-group": "group?: string; timeoutMs?: number"
+      },
+      "since": {
+        "segment-membership-group": "unreleased"
       }
     }
   }

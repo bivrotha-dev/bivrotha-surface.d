@@ -18,6 +18,10 @@
       "symbols": {
         "group-events": "async trackGroup(",
         "group-hierarchy": "parent?: string | null;"
+      },
+      "since": {
+        "group-events": "unreleased",
+        "group-hierarchy": "unreleased"
       }
     }
   }

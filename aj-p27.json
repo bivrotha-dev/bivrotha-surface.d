@@ -21,7 +21,11 @@
   ],
   "sdks": {
     "node": {
-      "since": {},
+      "since": {
+        "prediction-scores-list": "unreleased",
+        "prediction-score-history": "unreleased",
+        "profile-change-score-models": "unreleased"
+      },
       "symbols": {
         "prediction-scores-list": "this.paginate<Json>(`/predictions/${enc(name)}/scores`, q),",
         "prediction-score-history": "this.paginate<Json>(`/predictions/${enc(name)}/scores/history`, { subject, ...q }),",
