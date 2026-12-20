@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "group-own-sections",
+      "scope": "server",
+      "name": "A group's own profile: getGroup(id, { include: [\"computed\", \"interests\", \"audiences\", \"predictions\", \"activity\"] }) answers what the events that name the group built, apart from the member roll-up",
+      "route": "GET /v1/groups/{group}"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "group-own-sections": "computed?: Record<string, unknown>;"
+      },
+      "since": {
+        "group-own-sections": "unreleased"
+      }
+    }
+  }
+}
