@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "change-feed-expiry",
+      "scope": "server",
+      "name": "An expired change-feed cursor is a typed cursor_expired error that carries where to continue; the stream can resync with a gap marker",
+      "route": "GET /v1/profiles/changes (410 cursor_expired), GET /v1/profiles/changes/stream (event cursor_expired)"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "change-feed-expiry": {
+          "symbol": "class CursorExpiredError",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}
