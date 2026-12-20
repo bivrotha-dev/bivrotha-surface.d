@@ -1,0 +1,57 @@
+{
+  "features": [
+    {
+      "id": "ranking-rules-matchers",
+      "name": "recommend rules: boost and bury take values, range or decay; rules.affinity and rules.statedPreference",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "reference-price-filters",
+      "name": "recommend filters priceVsReferenceMin and priceVsReferenceMax; items answer referencePrice and priceVsReference; reason good_price",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "network-interests",
+      "name": "rules.networkInterests false keeps the network out of the ranking; the answer carries networkInterests",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "since": {
+        "ranking-rules-matchers": "unreleased",
+        "reference-price-filters": "unreleased",
+        "network-interests": "unreleased"
+      },
+      "symbols": {
+        "ranking-rules-matchers": "RecommendRuleRange",
+        "reference-price-filters": "priceVsReferenceMax?: number;",
+        "network-interests": "networkInterests?: boolean;"
+      }
+    },
+    "js": {
+      "since": {
+        "ranking-rules-matchers": "unreleased",
+        "reference-price-filters": "unreleased",
+        "network-interests": "unreleased"
+      },
+      "symbols": {
+        "ranking-rules-matchers": "good_price",
+        "reference-price-filters": "priceVsReferenceMax?: number;",
+        "network-interests": "networkInterests?: boolean;"
+      }
+    },
+    "react-native": {
+      "since": {
+        "ranking-rules-matchers": "unreleased",
+        "reference-price-filters": "unreleased",
+        "network-interests": "unreleased"
+      },
+      "symbols": {
+        "ranking-rules-matchers": "good_price",
+        "reference-price-filters": "priceVsReferenceMax?: number;",
+        "network-interests": "networkInterests?: boolean;"
+      }
+    }
+  }
+}
