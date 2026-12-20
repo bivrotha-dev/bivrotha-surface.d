@@ -1,0 +1,35 @@
+{
+  "features": [
+    {
+      "id": "lookalike-score-explain",
+      "name": "lookalikeScore explain option: the dimensions and shared values behind a score",
+      "route": "POST /v1/lookalike/score"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "since": {
+        "lookalike-score-explain": "unreleased"
+      },
+      "symbols": {
+        "lookalike-score-explain": "Also answer `explain` (the closest dimensions) and `explainValues`."
+      }
+    },
+    "node": {
+      "since": {
+        "lookalike-score-explain": "unreleased"
+      },
+      "symbols": {
+        "lookalike-score-explain": "Also answer which dimensions of the subject or context sit closest"
+      }
+    },
+    "react-native": {
+      "since": {
+        "lookalike-score-explain": "unreleased"
+      },
+      "symbols": {
+        "lookalike-score-explain": "Also answer `explain` (the closest dimensions) and `explainValues`."
+      }
+    }
+  }
+}
