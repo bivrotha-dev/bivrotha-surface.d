@@ -1,0 +1,16 @@
+{
+  "features": [
+    {
+      "id": "group-export",
+      "scope": "server",
+      "name": "Stream a group's export file (NDJSON), or one person's rows in it; the file is the hand-over format",
+      "route": "GET /v1/groups/{group}/export"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "since": { "group-export": "unreleased" },
+      "symbols": { "group-export": "exportGroup(" }
+    }
+  }
+}
