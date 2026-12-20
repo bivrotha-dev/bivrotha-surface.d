@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "rate-limit-group",
+      "scope": "server",
+      "name": "A 429 with scope group (one group is over its share of the organisation's rate) is a RateLimitError whose groupLimited is true; other groups are not affected",
+      "route": null
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "rate-limit-group": {
+          "symbol": "get groupLimited()",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}

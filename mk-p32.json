@@ -1,0 +1,62 @@
+{
+  "features": [
+    {
+      "id": "rec-bundle-with",
+      "scope": "client",
+      "name": "bundle_with strategy: more items of one owner (cartItemIds, filters.minItems), the bundle answer and the bundle_with reason code",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "rec-bundle-with-server",
+      "scope": "server",
+      "name": "Server: bundle_with strategy (cartItemIds, filters.minItems), the bundle answer and the bundle_with reason code",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "profile-follows-section",
+      "scope": "client",
+      "name": "The follows section of the profile document, asked for with include=follows",
+      "route": "GET /v1/profiles/{subject}"
+    },
+    {
+      "id": "profile-follows-section-server",
+      "scope": "server",
+      "name": "Server: the follows section of the profile document, asked for with include=follows",
+      "route": "GET /v1/profiles/{subject}"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "rec-bundle-with": {
+          "symbol": "cartItemIds?: string[];",
+          "since": "unreleased"
+        },
+        "profile-follows-section": {
+          "symbol": "\"freshness\" | \"follows\"",
+          "since": "unreleased"
+        }
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "rec-bundle-with": {
+          "symbol": "cartItemIds?: string[];",
+          "since": "unreleased"
+        }
+      }
+    },
+    "node": {
+      "symbols": {
+        "rec-bundle-with-server": {
+          "symbol": "cartItemIds?: string[];",
+          "since": "unreleased"
+        },
+        "profile-follows-section-server": {
+          "symbol": "\"freshness\" | \"follows\"",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "features": [
+    {
+      "id": "group-benchmarks",
+      "name": "Where a group stands among the groups of its kind: its cohort, the cohort's quartiles and its percentile",
+      "route": "GET /v1/groups/{group}/benchmarks"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "since": { "group-benchmarks": "unreleased" },
+      "symbols": { "group-benchmarks": "benchmarks: (opts) =>" }
+    },
+    "node": {
+      "since": { "group-benchmarks": "unreleased" },
+      "symbols": { "group-benchmarks": "benchmarks: (" }
+    }
+  }
+}

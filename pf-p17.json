@@ -1,0 +1,72 @@
+{
+  "features": [
+    {
+      "id": "interest-settings",
+      "scope": "server",
+      "name": "Read and set how the org's interests are built: event weights, private half-lives, what a purchase does to an interest, the event attributes that become private kinds",
+      "route": "GET/PUT /api/v1/interests/settings"
+    },
+    {
+      "id": "profile-change-rules",
+      "scope": "server",
+      "name": "Change-feed thresholds by node-id prefix, per-model score deltas and change kinds switched off",
+      "route": "GET/PUT /api/v1/profiles/changes/settings"
+    },
+    {
+      "id": "property-interest-attributes",
+      "scope": "server",
+      "name": "A property's own list of event attributes that become private interests (null inherits the org's)",
+      "route": "PATCH /api/v1/properties/{id}"
+    },
+    {
+      "id": "profile-network-recency",
+      "scope": "client",
+      "name": "A profile read keeps only network interests with a signal newer than a recency bucket (7d, 30d, 90d); a network interest carries a recency bucket, never a time",
+      "route": "GET /v1/profiles/{subject}"
+    },
+    {
+      "id": "profile-network-recency-server",
+      "scope": "server",
+      "name": "A server profile read keeps only network interests with a signal newer than a recency bucket",
+      "route": "GET /v1/profiles/{subject}"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "profile-network-recency": {
+          "symbol": "networkRecency?: \"7d\" | \"30d\" | \"90d\";",
+          "since": "unreleased"
+        }
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "profile-network-recency": {
+          "symbol": "networkRecency?: \"7d\" | \"30d\" | \"90d\";",
+          "since": "unreleased"
+        }
+      }
+    },
+    "node": {
+      "symbols": {
+        "interest-settings": {
+          "symbol": "export interface InterestSettings {",
+          "since": "unreleased"
+        },
+        "profile-change-rules": {
+          "symbol": "interestRules?: { prefix: string; threshold: number | null }[];",
+          "since": "unreleased"
+        },
+        "property-interest-attributes": {
+          "symbol": "interestAttributes?: InterestAttribute[] | null;",
+          "since": "unreleased"
+        },
+        "profile-network-recency-server": {
+          "symbol": "networkRecency?: \"7d\" | \"30d\" | \"90d\";",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}
