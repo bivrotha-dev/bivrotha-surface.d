@@ -1,0 +1,16 @@
+{
+  "features": [
+    {
+      "id": "formula-scores",
+      "name": "Scores defined by a formula: list, get, put, delete by name, and one subject's score with its band and term contributions",
+      "route": "PUT /v1/scores/{name}",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "since": { "formula-scores": "unreleased" },
+      "symbols": { "formula-scores": "readonly scores = {" }
+    }
+  }
+}
