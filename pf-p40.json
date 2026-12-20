@@ -1,0 +1,30 @@
+{
+  "features": [
+    {
+      "id": "sizes-preference",
+      "scope": "client",
+      "name": "Sizes per garment domain and sizing system (the sizes preference): the SizeEntry type",
+      "route": null
+    },
+    {
+      "id": "sizes-preference-server",
+      "scope": "server",
+      "name": "Sizes per garment domain and sizing system (the sizes preference): the SizeEntry type",
+      "route": null
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": { "sizes-preference": "export interface SizeEntry" },
+      "since": { "sizes-preference": "unreleased" }
+    },
+    "react-native": {
+      "symbols": { "sizes-preference": "export interface SizeEntry" },
+      "since": { "sizes-preference": "unreleased" }
+    },
+    "node": {
+      "symbols": { "sizes-preference-server": "export interface SizeEntry" },
+      "since": { "sizes-preference-server": "unreleased" }
+    }
+  }
+}
