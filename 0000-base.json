@@ -448,7 +448,7 @@
         "lang": "unity"
       },
       "symbols": {
-        "typed-errors": "public sealed class BivrothaException : InvalidOperationException",
+        "typed-errors": "public class BivrothaException : InvalidOperationException",
         "lookalike": "LookalikeAsync(",
         "lookalike-score": "LookalikeScoreAsync(",
         "consent": "SetConsentAsync(",
