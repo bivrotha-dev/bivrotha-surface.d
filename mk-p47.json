@@ -1,0 +1,51 @@
+{
+  "features": [
+    {
+      "id": "catalog-availability",
+      "scope": "server",
+      "name": "catalog.setAvailability: available and stock of items or of one channel's listing, out of recommend from the next call (MK-73)",
+      "route": "POST /v1/catalogs/availability"
+    },
+    {
+      "id": "catalog-signals",
+      "scope": "server",
+      "name": "catalog.putSignals: views and saves another system reported, blended into popular and trending (MK-76)",
+      "route": "PUT /api/v1/catalogs/items/signals"
+    },
+    {
+      "id": "recommend-reason-popular-elsewhere",
+      "name": "RecommendReason code popular_elsewhere: ranked mainly by counts another system reported (MK-76)",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "catalog-availability": "setAvailability: async (",
+        "catalog-signals": "putSignals: async (",
+        "recommend-reason-popular-elsewhere": "| \"popular_elsewhere\";"
+      },
+      "since": {
+        "catalog-availability": "unreleased",
+        "catalog-signals": "unreleased",
+        "recommend-reason-popular-elsewhere": "unreleased"
+      }
+    },
+    "js": {
+      "symbols": {
+        "recommend-reason-popular-elsewhere": "| \"popular_elsewhere\";"
+      },
+      "since": {
+        "recommend-reason-popular-elsewhere": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "recommend-reason-popular-elsewhere": "| \"popular_elsewhere\";"
+      },
+      "since": {
+        "recommend-reason-popular-elsewhere": "unreleased"
+      }
+    }
+  }
+}
