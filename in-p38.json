@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "connector-source-reads",
+      "scope": "server",
+      "name": "A support chat connector source's `reads: [\"panel\"]` (IN-77) and the `preferences` flag of an inbound rule (IN-75) on the connector source settings",
+      "route": "PATCH /api/v1/connectors/{connector}/{sourceKey}"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "connector-source-reads": "reads?: Array<\"panel\">;"
+      },
+      "since": {
+        "connector-source-reads": "unreleased"
+      }
+    }
+  }
+}
