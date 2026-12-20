@@ -1,0 +1,27 @@
+{
+  "features": [
+    {
+      "id": "money-rounding",
+      "name": "money() rounds half to even on the decimal string to the currency's minor unit and accepts any three-letter code (ISO 4217 table from data/currencies.json)",
+      "route": null
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "money-rounding": "export function roundHalfEven("
+      },
+      "since": {
+        "money-rounding": "unreleased"
+      }
+    },
+    "node": {
+      "symbols": {
+        "money-rounding": "export function roundHalfEven("
+      },
+      "since": {
+        "money-rounding": "unreleased"
+      }
+    }
+  }
+}
