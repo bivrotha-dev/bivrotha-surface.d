@@ -1,0 +1,55 @@
+{
+  "features": [
+    {
+      "id": "catalog-item-trust-visibility",
+      "scope": "server",
+      "name": "Catalog items carry kind, authenticity, riskScore, visibleTo and visibleFrom",
+      "route": "PUT /api/v1/catalogs/items"
+    },
+    {
+      "id": "catalog-owners",
+      "scope": "server",
+      "name": "Owner records: catalog.owners.put, list and delete (status, rating, attributes)",
+      "route": "PUT /api/v1/catalogs/owners"
+    },
+    {
+      "id": "recommend-upcoming",
+      "name": "The upcoming and upcoming_for_you strategies, the upcoming reason code and filters.kinds, endsWithinHours, startsWithinHours",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "recommend-trust-filters",
+      "name": "filters.includeFlagged, the attribute comparison object and the owner_inactive, flagged and not_entitled removed reasons",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "recommend-entitlements",
+      "scope": "server",
+      "name": "entitlements: audience ids a server caller vouches for",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "recommend-upcoming": "| \"upcoming\"",
+        "recommend-trust-filters": "includeFlagged?: boolean;"
+      }
+    },
+    "node": {
+      "symbols": {
+        "catalog-item-trust-visibility": "visibleFrom?: Record<string, string> | null;",
+        "catalog-owners": "owners: {",
+        "recommend-upcoming": "| \"upcoming_for_you\"",
+        "recommend-trust-filters": "includeFlagged?: boolean;",
+        "recommend-entitlements": "entitlements?: string[];"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "recommend-upcoming": "| \"upcoming\"",
+        "recommend-trust-filters": "includeFlagged?: boolean;"
+      }
+    }
+  }
+}
