@@ -1,0 +1,57 @@
+{
+  "features": [
+    {
+      "id": "profile-min-confidence",
+      "name": "A confidence floor on a profile read (minConfidence, 0..1), checked before the call",
+      "route": "GET /v1/profiles/{subject}"
+    },
+    {
+      "id": "next-questions",
+      "name": "The aspects worth asking a person next, ranked by what the answer adds (domain, set, exclude, limit)",
+      "route": "GET /v1/profiles/{subject}/next-questions"
+    },
+    {
+      "id": "aspect-correction-clear",
+      "name": "Remove one corrected or unknown aspect entry from the aspects preference (back to letting the data decide)",
+      "route": "DELETE /v1/profiles/{subject}/preferences"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "since": {
+        "profile-min-confidence": "unreleased",
+        "next-questions": "unreleased",
+        "aspect-correction-clear": "unreleased"
+      },
+      "symbols": {
+        "profile-min-confidence": "applyProfileOptions",
+        "next-questions": "applyNextQuestionsOptions",
+        "aspect-correction-clear": "aspect?: string"
+      }
+    },
+    "node": {
+      "since": {
+        "profile-min-confidence": "unreleased",
+        "next-questions": "unreleased",
+        "aspect-correction-clear": "unreleased"
+      },
+      "symbols": {
+        "profile-min-confidence": "minConfidence?: number",
+        "next-questions": "nextQuestionsParams",
+        "aspect-correction-clear": "aspect?: string"
+      }
+    },
+    "react-native": {
+      "since": {
+        "profile-min-confidence": "unreleased",
+        "next-questions": "unreleased",
+        "aspect-correction-clear": "unreleased"
+      },
+      "symbols": {
+        "profile-min-confidence": "minConfidence?: number",
+        "next-questions": "async nextQuestions(",
+        "aspect-correction-clear": "aspect?: string"
+      }
+    }
+  }
+}
