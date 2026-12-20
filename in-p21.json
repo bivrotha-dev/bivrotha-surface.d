@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "pulls",
+      "scope": "server",
+      "name": "Pull sources: scheduled vendor API (a connector of the catalog) and bucket (s3, gcs, azure, r2) fetches with a cursor, a 5,000 record and 60 second cap per run, and run history",
+      "route": "GET|POST /api/v1/sources/pulls, GET|PATCH|DELETE /api/v1/sources/pulls/{id}, POST /api/v1/sources/pulls/{id}/run, GET /api/v1/sources/pulls/{id}/runs"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "pulls": "readonly pulls = {"
+      },
+      "since": {
+        "pulls": "unreleased"
+      }
+    }
+  }
+}
