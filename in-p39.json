@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "profile-relations",
+      "scope": "server",
+      "name": "Record a directed relation between two people (referred_by); the name is checked before the call",
+      "route": "PUT /v1/profiles/{subject}/relations/{name}"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "profile-relations": {
+          "symbol": "get relations()",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}
