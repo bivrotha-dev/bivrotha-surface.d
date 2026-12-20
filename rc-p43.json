@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "recommend-links",
+      "scope": "server",
+      "name": "recommend() takes links (true or {onUnavailable, fallbackUrl, ttlDays, image}); items carry clickUrl and imageUrl, the answer carries links.expiresAt",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "recommend-links": {
+          "symbol": "links?: boolean | RecommendLinks;",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}
