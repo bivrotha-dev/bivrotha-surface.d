@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "external-subject",
+      "scope": "server",
+      "name": "subject.external as {namespace, id, scope}: a profile for a person known only by an id of another system, never merged by id alone",
+      "route": "POST /v1/events"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "external-subject": "external?: ExternalSubject;"
+      },
+      "since": {
+        "external-subject": "unreleased"
+      }
+    }
+  }
+}
