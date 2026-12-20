@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "list-envelope",
+      "scope": "server",
+      "name": "List calls ask for the {items, total, nextCursor} envelope (Accept: application/vnd.bivrotha.list+json) and follow nextCursor (DX-87)",
+      "route": null
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "list-envelope": {
+          "symbol": "const LIST_ACCEPT",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}
