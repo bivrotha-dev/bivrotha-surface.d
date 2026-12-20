@@ -30,6 +30,62 @@
       "since": {
         "recommend-complements": "unreleased"
       }
+    },
+    "go": {
+      "symbols": {
+        "recommend-complements": "const StrategyComplements = \"complements\""
+      },
+      "since": {
+        "recommend-complements": "unreleased"
+      }
+    },
+    "py": {
+      "symbols": {
+        "recommend-complements": "def catalogs_complements_get("
+      },
+      "since": {
+        "recommend-complements": "unreleased"
+      }
+    },
+    "ruby": {
+      "symbols": {
+        "recommend-complements": "def catalogs_complements_get("
+      },
+      "since": {
+        "recommend-complements": "unreleased"
+      }
+    },
+    "php": {
+      "symbols": {
+        "recommend-complements": "function catalogsComplementsGet("
+      },
+      "since": {
+        "recommend-complements": "unreleased"
+      }
+    },
+    "java": {
+      "symbols": {
+        "recommend-complements": "Object catalogsComplementsGet("
+      },
+      "since": {
+        "recommend-complements": "unreleased"
+      }
+    },
+    "dotnet": {
+      "symbols": {
+        "recommend-complements": "CatalogsComplementsGetAsync("
+      },
+      "since": {
+        "recommend-complements": "unreleased"
+      }
+    },
+    "rust": {
+      "symbols": {
+        "recommend-complements": "fn catalogs_complements_get("
+      },
+      "since": {
+        "recommend-complements": "unreleased"
+      }
     }
   }
 }
