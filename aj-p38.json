@@ -1,0 +1,36 @@
+{
+  "features": [
+    {
+      "id": "analytics-active-read",
+      "name": "Active people and stickiness: analyticsRead('active') returns daily, weekly and monthly active people per day, the DAU/MAU ratios and the days-active histogram",
+      "route": "GET /api/v1/analytics/active",
+      "scope": "server"
+    },
+    {
+      "id": "analytics-funnel-options",
+      "name": "Funnel options through analyticsRead('funnel'): up to 10 steps, stepWindows, order, exclude, matchOn, interval and countBy session or group",
+      "route": "GET /api/v1/analytics/funnel",
+      "scope": "server"
+    },
+    {
+      "id": "analytics-paths-graph",
+      "name": "Paths with exclude, label, withinSeconds and format graph through analyticsRead('paths')",
+      "route": "GET /api/v1/analytics/paths",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "analytics-active-read": "and monthly active people with their ratios, AJ-94",
+        "analytics-funnel-options": "a funnel's `order`,",
+        "analytics-paths-graph": "a path's `exclude`, `label` and `format: \"graph\"`"
+      },
+      "since": {
+        "analytics-active-read": "unreleased",
+        "analytics-funnel-options": "unreleased",
+        "analytics-paths-graph": "unreleased"
+      }
+    }
+  }
+}
