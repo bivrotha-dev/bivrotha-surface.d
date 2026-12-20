@@ -1,0 +1,37 @@
+{
+  "features": [
+    {
+      "id": "explain-display",
+      "name": "Profile reads: explain=display returns one sentence per value (reasonText) and a locale picks its language",
+      "route": "GET /v1/profiles/{subject}"
+    },
+    {
+      "id": "recommend-locale",
+      "name": "Recommend call takes a locale that words reason.text",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "since": { "explain-display": "unreleased", "recommend-locale": "unreleased" },
+      "symbols": {
+        "explain-display": "explain?: boolean | \"display\";",
+        "recommend-locale": "locale?: string;"
+      }
+    },
+    "node": {
+      "since": { "explain-display": "unreleased", "recommend-locale": "unreleased" },
+      "symbols": {
+        "explain-display": "explain?: boolean | \"display\";",
+        "recommend-locale": "locale?: string;"
+      }
+    },
+    "react-native": {
+      "since": { "explain-display": "unreleased", "recommend-locale": "unreleased" },
+      "symbols": {
+        "explain-display": "explain?: boolean | \"display\";",
+        "recommend-locale": "locale?: string;"
+      }
+    }
+  }
+}
