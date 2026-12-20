@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "webhook-rotate",
+      "scope": "server",
+      "name": "Rotate a management webhook's signing secret with an overlap (two v1 values until it ends)",
+      "route": "POST /api/v1/webhooks/{id}/rotate"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "webhook-rotate": "postWebhooksByIdRotate:"
+      },
+      "since": {
+        "webhook-rotate": "unreleased"
+      }
+    }
+  }
+}
