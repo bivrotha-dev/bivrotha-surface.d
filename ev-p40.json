@@ -1,0 +1,28 @@
+{
+  "features": [
+    {
+      "id": "group-proposals",
+      "scope": "server",
+      "name": "List the groups proposed from a shared address or payment fingerprint, and accept or dismiss one (listGroupProposals, decideGroupProposal)",
+      "route": "GET /v1/groups/proposals, POST /v1/groups/proposals/{id}"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "group-proposals": {
+          "symbol": "listGroupProposals(",
+          "since": "unreleased"
+        }
+      }
+    },
+    "py": {
+      "symbols": {
+        "group-proposals": {
+          "symbol": "def list_group_proposals(",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}
