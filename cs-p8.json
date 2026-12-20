@@ -1,0 +1,42 @@
+{
+  "features": [
+    {
+      "id": "consent-notice-versions",
+      "scope": "server",
+      "name": "The person-level reconsent and pendingNotice on consent.get, and expired, expiredAt, expiresAt, expiresInDays, reconsent and pendingNotice per purpose, from notice versions and region maxAgeDays",
+      "route": "GET /v1/consent/{subject}"
+    },
+    {
+      "id": "consent-current-notice",
+      "scope": "client",
+      "name": "The notice version in force for the property, served in the remote config as consent.currentNotice",
+      "route": "GET /v1/sdk-config"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "consent-notice-versions": "reconsent?: { required: boolean; byVersion?: string; since?: string };"
+      },
+      "since": {
+        "consent-notice-versions": "unreleased"
+      }
+    },
+    "js": {
+      "symbols": {
+        "consent-current-notice": "consent?: { currentNotice?: string };"
+      },
+      "since": {
+        "consent-current-notice": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "consent-current-notice": "consent?: { currentNotice?: string };"
+      },
+      "since": {
+        "consent-current-notice": "unreleased"
+      }
+    }
+  }
+}
