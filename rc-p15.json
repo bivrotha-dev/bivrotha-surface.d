@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "catalog-delete-purge-signals",
+      "scope": "server",
+      "name": "catalog.delete takes purgeSignals: the co-visit, co-buy, popularity and interaction rows of the deleted ids go too, and the answer carries purged",
+      "route": "DELETE /api/v1/catalogs/items"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "catalog-delete-purge-signals": "purgeSignals?: boolean"
+      },
+      "since": {
+        "catalog-delete-purge-signals": "unreleased"
+      }
+    }
+  }
+}
