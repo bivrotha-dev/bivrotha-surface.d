@@ -1,0 +1,55 @@
+{
+  "features": [
+    {
+      "id": "catalog-item-variants",
+      "scope": "server",
+      "name": "Catalog items carry groupId (the variation group), images (up to 10), imageWidth and imageHeight",
+      "route": "PUT /api/v1/catalogs/items"
+    },
+    {
+      "id": "catalog-item-window",
+      "scope": "server",
+      "name": "Catalog items carry availableFrom and availableUntil; recommend never returns an item outside its window",
+      "route": "PUT /api/v1/catalogs/items"
+    },
+    {
+      "id": "catalog-item-translations",
+      "scope": "server",
+      "name": "Catalog items carry translations per BCP 47 tag; recommend with locale serves the matching one",
+      "route": "PUT /api/v1/catalogs/items"
+    },
+    {
+      "id": "recommend-ending-soon",
+      "name": "The ending_soon strategy, its reason code and the collapsed and not_live removed reasons",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "recommend-collapse",
+      "name": "rules.collapse: one member per variation group",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "recommend-ending-soon": "| \"ending_soon\"",
+        "recommend-collapse": "| \"collapsed\""
+      }
+    },
+    "node": {
+      "symbols": {
+        "catalog-item-variants": "imageHeight?: number;",
+        "catalog-item-window": "availableUntil?: string | null;",
+        "catalog-item-translations": "translations?: Record<string,",
+        "recommend-ending-soon": "| \"ending_soon\"",
+        "recommend-collapse": "collapse?: \"groupId\" | \"none\";"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "recommend-ending-soon": "| \"ending_soon\"",
+        "recommend-collapse": "| \"collapsed\""
+      }
+    }
+  }
+}
