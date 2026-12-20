@@ -1,0 +1,24 @@
+{
+  "features": [
+    {
+      "id": "aspect-domain-switch",
+      "scope": "server",
+      "name": "Switch a whole aspect domain off for the org (PUT and DELETE /aspects/domains/{domain}/override); GET /aspects/domains reports disabled",
+      "route": "PUT /api/v1/aspects/domains/{domain}/override"
+    },
+    {
+      "id": "aspect-collisions",
+      "scope": "server",
+      "name": "Fields you send that share a name with an aspect key or domain, and whether your schema shields them (GET /aspects/collisions)",
+      "route": "GET /api/v1/aspects/collisions"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "aspect-domain-switch": "setDomain: (domain: string",
+        "aspect-collisions": "collisions: () => this.request"
+      }
+    }
+  }
+}
