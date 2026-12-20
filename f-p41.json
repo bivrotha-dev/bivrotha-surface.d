@@ -67,6 +67,18 @@
         "push-subscribed": "unreleased",
         "push-opened": "unreleased"
       }
+    },
+    "unity": {
+      "symbols": {
+        "push-registration": "SetPushTokenAsync(",
+        "push-subscribed": "SetPushSubscribedAsync(",
+        "push-opened": "TrackPushOpenedAsync("
+      },
+      "since": {
+        "push-registration": "unreleased",
+        "push-subscribed": "unreleased",
+        "push-opened": "unreleased"
+      }
     }
   }
 }

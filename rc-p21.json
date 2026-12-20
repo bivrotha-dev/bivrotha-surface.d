@@ -29,6 +29,36 @@
         "recommend-paging": "async *recommendationPages(",
         "recommend-mix": "mix?: RecommendMixEntry[];"
       }
+    },
+    "swift": {
+      "symbols": {
+        "recommend-paging": "func recommendationPages(",
+        "recommend-mix": "public var mix: [MixEntry]?"
+      },
+      "since": {
+        "recommend-paging": "unreleased",
+        "recommend-mix": "unreleased"
+      }
+    },
+    "kotlin": {
+      "symbols": {
+        "recommend-paging": "fun recommendationPages(",
+        "recommend-mix": "val mix: List<RecommendMixEntry>? = null,"
+      },
+      "since": {
+        "recommend-paging": "unreleased",
+        "recommend-mix": "unreleased"
+      }
+    },
+    "flutter": {
+      "symbols": {
+        "recommend-paging": "recommendationPages([RecommendRequest",
+        "recommend-mix": "final List<RecommendMixEntry>? mix;"
+      },
+      "since": {
+        "recommend-paging": "unreleased",
+        "recommend-mix": "unreleased"
+      }
     }
   }
 }
