@@ -1,0 +1,12 @@
+{
+  "features": [
+    {"id": "revenue-streams", "scope": "server", "name": "Revenue streams (EV-51): GET /events/revenue with stream and by=stream, GET /events/revenue/streams, the stream of GET /analytics/ltv and of the revenue measures, ltvStream of the lookalike config", "route": "GET /api/v1/events/revenue/streams"},
+    {"id": "revenue-stream-codegen", "name": "Generated event types say which revenue stream a tagged money field counts toward (x-bv-revenue)", "route": null}
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {"revenue-stream-codegen": "\"x-bv-revenue\"?: { stream: string }"},
+      "since": {"revenue-stream-codegen": "unreleased"}
+    }
+  }
+}
