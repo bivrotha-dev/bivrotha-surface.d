@@ -1,0 +1,36 @@
+{
+  "features": [
+    {
+      "id": "webhook-redelivery",
+      "scope": "server",
+      "name": "Send a management webhook delivery again (single and bulk after an outage) and read one delivery with its payload (OP-86)",
+      "route": null
+    },
+    {
+      "id": "delivery-log",
+      "scope": "server",
+      "name": "The typed delivery log of every source and its per-target stats (OP-87)",
+      "route": null
+    },
+    {
+      "id": "outbound-addresses",
+      "scope": "server",
+      "name": "The published outbound addresses and an announced change (OP-87)",
+      "route": null
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "webhook-redelivery": "redeliverMany: (",
+        "delivery-log": "readonly deliveryLog = {",
+        "outbound-addresses": "outboundAddresses: () =>"
+      },
+      "since": {
+        "webhook-redelivery": "unreleased",
+        "delivery-log": "unreleased",
+        "outbound-addresses": "unreleased"
+      }
+    }
+  }
+}
