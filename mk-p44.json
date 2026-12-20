@@ -1,0 +1,44 @@
+{
+  "features": [
+    {
+      "id": "events-retract",
+      "scope": "server",
+      "name": "Retract an event of your property (events.retract(id, { replacedBy, reason }), events.retractMany(ids); DELETE /v1/events/{id}, POST /v1/events/retract): it leaves revenue, lifetime value and attribution, and the id stays dead",
+      "route": "DELETE /v1/events/{id}"
+    },
+    {
+      "id": "events-revision",
+      "scope": "server",
+      "name": "Revise an event by sending the same eventId with a higher revision (SendOptions.revision): the receipt says revised, the highest revision wins and a lower one is dropped as stale_revision",
+      "route": "POST /v1/events"
+    },
+    {
+      "id": "order-cancelled",
+      "scope": "client",
+      "name": "Cancel an order from the browser SDK (commerce(h).orderCancelled(orderId, { reason, cancelledBy })): sends order_cancelled and the order's conversions leave revenue, attribution and recommendation signals",
+      "route": "POST /v1/events"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "events-retract": {
+          "symbol": "retractMany: async (",
+          "since": "unreleased"
+        },
+        "events-revision": {
+          "symbol": "revision?: number;",
+          "since": "unreleased"
+        }
+      }
+    },
+    "js": {
+      "symbols": {
+        "order-cancelled": {
+          "symbol": "orderCancelled: (",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}
