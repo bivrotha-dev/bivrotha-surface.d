@@ -1,0 +1,36 @@
+{
+  "features": [
+    {
+      "id": "destination-sync",
+      "scope": "server",
+      "name": "Send the current members of a bound audience to its destination again",
+      "route": "POST /api/v1/destinations/{id}/bindings/{bindingId}/sync"
+    },
+    {
+      "id": "destination-job",
+      "scope": "server",
+      "name": "Progress of a destination replay, sync or reconcile job",
+      "route": "GET /api/v1/destinations/{id}/jobs/{jobId}"
+    },
+    {
+      "id": "destination-replays",
+      "scope": "server",
+      "name": "List a destination's replays and read one's progress",
+      "route": "GET /api/v1/destinations/{id}/replays"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "destination-sync": "syncBinding: (id: string, bindingId: string)",
+        "destination-job": "job: (id: string, jobId: string)",
+        "destination-replays": "replays: (id: string)"
+      },
+      "since": {
+        "destination-sync": "unreleased",
+        "destination-job": "unreleased",
+        "destination-replays": "unreleased"
+      }
+    }
+  }
+}
