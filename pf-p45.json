@@ -1,0 +1,35 @@
+{
+  "features": [
+    {
+      "id": "profile-prediction-names",
+      "name": "Each entry of a profile's predictions says the trait it is read under (predicted.<model>) and the standard aspect the model fills (aspect)",
+      "route": "GET /v1/profiles/{subject}"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "profile-prediction-names": "aspect?: string | null;"
+      },
+      "since": {
+        "profile-prediction-names": "unreleased"
+      }
+    },
+    "node": {
+      "symbols": {
+        "profile-prediction-names": "aspect?: string | null;"
+      },
+      "since": {
+        "profile-prediction-names": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "profile-prediction-names": "aspect?: string | null;"
+      },
+      "since": {
+        "profile-prediction-names": "unreleased"
+      }
+    }
+  }
+}
