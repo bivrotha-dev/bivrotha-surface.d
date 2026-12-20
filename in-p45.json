@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "network-benchmarks",
+      "scope": "server",
+      "name": "benchmarks.get (with series), benchmarks.csv, benchmarks.contribute, benchmarks.metrics and benchmarks.proposeMetric read the network benchmarks, choose the niche and propose a metric",
+      "route": "GET /api/v1/network-insights/benchmarks"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "network-benchmarks": "readonly benchmarks = {"
+      },
+      "since": {
+        "network-benchmarks": "unreleased"
+      }
+    }
+  }
+}
