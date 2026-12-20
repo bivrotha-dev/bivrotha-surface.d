@@ -18,6 +18,10 @@
       "symbols": {
         "profile-state-rules": "readonly profileStateRules = {",
         "profile-state-section": "export interface ProfileStateValue<V extends string> {"
+      },
+      "since": {
+        "profile-state-rules": "unreleased",
+        "profile-state-section": "unreleased"
       }
     }
   }

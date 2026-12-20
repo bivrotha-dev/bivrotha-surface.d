@@ -1,8 +1,20 @@
 {
   "features": [
-    {"id": "custom-aspects", "scope": "server", "name": "Org-defined aspects x.<name>: create, replace, change, delete", "route": "POST/GET/PUT/PATCH/DELETE /api/v1/aspects/custom[/{key}]"}
+    {
+      "id": "custom-aspects",
+      "scope": "server",
+      "name": "Org-defined aspects x.<name>: create, replace, change, delete",
+      "route": "POST/GET/PUT/PATCH/DELETE /api/v1/aspects/custom[/{key}]"
+    }
   ],
   "sdks": {
-    "node": {"symbols": {"custom-aspects": "put: (key: string, aspect: CustomAspectInput)"}}
+    "node": {
+      "symbols": {
+        "custom-aspects": "put: (key: string, aspect: CustomAspectInput)"
+      },
+      "since": {
+        "custom-aspects": "unreleased"
+      }
+    }
   }
 }

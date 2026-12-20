@@ -23,16 +23,27 @@
         "profile-conditional": "readonly #docs = new Map<string, { etag: string; doc: Profile }>();",
         "profile-after-event": "afterEvent?: string;",
         "profile-batch-chunking": "async profiles(subjects: string[], opts: ProfileOptions = {})"
+      },
+      "since": {
+        "profile-conditional": "unreleased",
+        "profile-after-event": "unreleased",
+        "profile-batch-chunking": "unreleased"
       }
     },
     "js": {
       "symbols": {
         "profile-after-event": "afterEvent?: string;"
+      },
+      "since": {
+        "profile-after-event": "unreleased"
       }
     },
     "react-native": {
       "symbols": {
         "profile-after-event": "afterEvent?: string;"
+      },
+      "since": {
+        "profile-after-event": "unreleased"
       }
     }
   }

@@ -1,15 +1,50 @@
 {
   "features": [
-    {"id": "aspects-search", "scope": "server", "name": "Ranked, explained search over the standard aspect map (score and reason per hit)", "route": "GET /api/v1/aspects/search"},
-    {"id": "aspects-filters", "scope": "server", "name": "Aspect list filters: type, sources, purposes, pii, explicitConsent, overridden, enabled; fields and relations", "route": "GET /api/v1/aspects"},
-    {"id": "aspects-typed-values", "scope": "client", "name": "Typed aspect keys and values per domain (import type { ApparelAspects } from \"@bivrotha/sdk/aspects/apparel\")", "route": null}
+    {
+      "id": "aspects-search",
+      "scope": "server",
+      "name": "Ranked, explained search over the standard aspect map (score and reason per hit)",
+      "route": "GET /api/v1/aspects/search"
+    },
+    {
+      "id": "aspects-filters",
+      "scope": "server",
+      "name": "Aspect list filters: type, sources, purposes, pii, explicitConsent, overridden, enabled; fields and relations",
+      "route": "GET /api/v1/aspects"
+    },
+    {
+      "id": "aspects-typed-values",
+      "scope": "client",
+      "name": "Typed aspect keys and values per domain (import type { ApparelAspects } from \"@bivrotha/sdk/aspects/apparel\")",
+      "route": null
+    }
   ],
   "sdks": {
-    "node": {"symbols": {
-      "aspects-search": "search: (q: string, o: AspectSearchQuery",
-      "aspects-filters": "export type AspectQuery = {"
-    }},
-    "js": {"symbols": {"aspects-typed-values": "export type AspectValues ="}},
-    "react-native": {"symbols": {"aspects-typed-values": "export type AspectValues ="}}
+    "node": {
+      "symbols": {
+        "aspects-search": "search: (q: string, o: AspectSearchQuery",
+        "aspects-filters": "export type AspectQuery = {"
+      },
+      "since": {
+        "aspects-search": "unreleased",
+        "aspects-filters": "unreleased"
+      }
+    },
+    "js": {
+      "symbols": {
+        "aspects-typed-values": "export type AspectValues ="
+      },
+      "since": {
+        "aspects-typed-values": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "aspects-typed-values": "export type AspectValues ="
+      },
+      "since": {
+        "aspects-typed-values": "unreleased"
+      }
+    }
   }
 }
