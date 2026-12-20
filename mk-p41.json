@@ -1,0 +1,6 @@
+{
+  "features": [
+    {"id": "sales-volume", "scope": "server", "name": "Sales volume apart from revenue (MK-64): the standard event sale_made with its money gmv, GET /events/gmv and GET /analytics/gmv, the gmv_report MCP tool and bivrotha events gmv", "route": "GET /api/v1/events/gmv"},
+    {"id": "sales-channel", "scope": "server", "name": "channel as a standard optional field and built-in dimension (MK-74): channel and groupBy=channel on GET /events/revenue and GET /events/gmv, the channel parameter of GET /analytics/ltv and GET /analytics/attribution, the lookalike outcome sales_channels", "route": "GET /api/v1/events/revenue"}
+  ]
+}
