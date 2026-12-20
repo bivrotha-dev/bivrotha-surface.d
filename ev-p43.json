@@ -1,0 +1,31 @@
+{
+  "features": [
+    {
+      "id": "group-batch",
+      "scope": "server",
+      "name": "Write up to 1,000 groups in one call, each with its own result (setGroups)",
+      "route": "POST /v1/groups/batch"
+    },
+    {
+      "id": "group-rekey",
+      "scope": "server",
+      "name": "Rename a group id, keeping its traits, members and history (rekeyGroup)",
+      "route": "POST /v1/groups/rekey"
+    },
+    {
+      "id": "group-trait-history",
+      "scope": "server",
+      "name": "What was written to a group's traits, when and by whom (groupTraitHistory)",
+      "route": "GET /v1/groups/{group}/traits/history"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "group-batch": { "symbol": "setGroups(", "since": "unreleased" },
+        "group-rekey": { "symbol": "rekeyGroup(", "since": "unreleased" },
+        "group-trait-history": { "symbol": "groupTraitHistory(", "since": "unreleased" }
+      }
+    }
+  }
+}
