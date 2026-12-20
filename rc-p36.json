@@ -1,0 +1,39 @@
+{
+  "features": [
+    {
+      "id": "recommend-reason-anchor",
+      "name": "reason.anchor {id, title, image, url}, reason.field and reason.value on every recommended item",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "recommend-locale-default",
+      "name": "recommendLocale: the locale of recommend() calls that name none (a tag, or browser for navigator.language)",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "recommend-explain",
+      "scope": "server",
+      "name": "recommend explain and whyNot (server credentials): stage counters, score components, rule hits and the stage that left each named item out",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "recommend-reason-anchor": "anchor?: { id: string;",
+        "recommend-locale-default": "recommendLocale?: string;"
+      }
+    },
+    "node": {
+      "symbols": {
+        "recommend-reason-anchor": "anchor?: RecommendReasonAnchor;",
+        "recommend-explain": "whyNot?: string[];"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "recommend-reason-anchor": "anchor?: { id: string;"
+      }
+    }
+  }
+}
