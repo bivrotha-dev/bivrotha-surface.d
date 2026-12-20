@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "audience-leaves-aj-p2",
+      "scope": "server",
+      "name": "Audience rule types for event aggregates and first-time events, text computed traits, filtered and matched sequences (steps, match_on) and audience references (AudiencePredicate, AudienceStep)",
+      "route": "PUT /api/v1/audiences/{id}"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "audience-leaves-aj-p2": "export interface AudienceStep {"
+      },
+      "since": {
+        "audience-leaves-aj-p2": "unreleased"
+      }
+    }
+  }
+}
