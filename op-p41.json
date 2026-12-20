@@ -1,0 +1,36 @@
+{
+  "features": [
+    {
+      "id": "property-move-org",
+      "scope": "server",
+      "name": "Move a property to another org: the target's owner accepts, the key and domains stay",
+      "route": "POST /api/v1/properties/{id}/move, POST /api/v1/properties/moves/{moveId}/accept"
+    },
+    {
+      "id": "property-region-move",
+      "scope": "server",
+      "name": "Move a property's data to another region's cell (409 region_not_live while it has none)",
+      "route": "POST /api/v1/properties/{id}/region-move"
+    },
+    {
+      "id": "org-region-migration",
+      "scope": "server",
+      "name": "Dry run and request of an org's migration to another region",
+      "route": "GET /api/v1/orgs/{id}/region-migration, POST /api/v1/orgs/{id}/region-migration"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "since": {
+        "property-move-org": "unreleased",
+        "property-region-move": "unreleased",
+        "org-region-migration": "unreleased"
+      },
+      "symbols": {
+        "property-move-org": "moveStatus: (id: string, o: { orgId?: string } = {})",
+        "property-region-move": "regionMoveStatus: (id: string, o: { orgId?: string } = {})",
+        "org-region-migration": "regionMigrationReport: (to:"
+      }
+    }
+  }
+}
