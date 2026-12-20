@@ -1,0 +1,40 @@
+{
+  "features": [
+    {
+      "id": "catalog-item-fields",
+      "scope": "server",
+      "name": "Catalog items carry description, condition, conditionNote, size, sizeSystem, color, material, department and gender (all optional); an unknown item key is a 400 unknown_field",
+      "route": "PUT /api/v1/catalogs/items"
+    },
+    {
+      "id": "recommend-item-filters",
+      "scope": "server",
+      "name": "recommend filters conditions, sizes (with sizeSystem), colors, materials, departments and genders (any-of), and the item fields as rule fields",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "recommend-item-fields",
+      "name": "The item fields description, condition, conditionNote, size, sizeSystem, color, material, department and gender as selectable recommend fields",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "recommend-item-fields": "| \"conditionNote\""
+      }
+    },
+    "node": {
+      "symbols": {
+        "catalog-item-fields": "sizeSystem?: string;",
+        "recommend-item-filters": "genders?: CatalogItemGender[];",
+        "recommend-item-fields": "| \"conditionNote\""
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "recommend-item-fields": "| \"conditionNote\""
+      }
+    }
+  }
+}
