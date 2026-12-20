@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "suppression-added-event",
+      "name": "Suppression lists: the suppression_added webhook body (SuppressionAddedEvent) and the channels (SuppressionChannel)",
+      "route": "POST /api/v1/suppressions/{channel}",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "suppression-added-event": "export interface SuppressionAddedEvent {"
+      }
+    }
+  }
+}
