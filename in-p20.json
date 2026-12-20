@@ -1,0 +1,24 @@
+{
+  "features": [
+    {
+      "id": "connectors-test",
+      "scope": "server",
+      "name": "Connector dry run: what a sample request to a source would become, without ingesting it (POST /connectors/{connector}/{sourceKey}/test)",
+      "route": "POST /api/v1/connectors/{connector}/{sourceKey}/test"
+    },
+    {
+      "id": "connectors-stats",
+      "scope": "server",
+      "name": "Connector source diagnosis: counts per outcome, unmapped types and the last example of each refusal (GET /connectors/{connector}/{sourceKey}/stats)",
+      "route": "GET /api/v1/connectors/{connector}/{sourceKey}/stats"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "connectors-test": "test: (connector: string, sourceKey: string, body: ConnectorTestRequest)",
+        "connectors-stats": "stats: (connector: string, sourceKey: string, days?: number)"
+      }
+    }
+  }
+}
