@@ -15,16 +15,116 @@
   ],
   "sdks": {
     "js": {
-      "symbols": { "sizes-preference": "export interface SizeEntry" },
-      "since": { "sizes-preference": "unreleased" }
+      "symbols": {
+        "sizes-preference": "export interface SizeEntry"
+      },
+      "since": {
+        "sizes-preference": "unreleased"
+      }
     },
     "react-native": {
-      "symbols": { "sizes-preference": "export interface SizeEntry" },
-      "since": { "sizes-preference": "unreleased" }
+      "symbols": {
+        "sizes-preference": "export interface SizeEntry"
+      },
+      "since": {
+        "sizes-preference": "unreleased"
+      }
     },
     "node": {
-      "symbols": { "sizes-preference-server": "export interface SizeEntry" },
-      "since": { "sizes-preference-server": "unreleased" }
+      "symbols": {
+        "sizes-preference-server": "export interface SizeEntry"
+      },
+      "since": {
+        "sizes-preference-server": "unreleased"
+      }
+    },
+    "swift": {
+      "symbols": {
+        "sizes-preference": "public struct SizeEntry"
+      },
+      "since": {
+        "sizes-preference": "unreleased"
+      }
+    },
+    "kotlin": {
+      "symbols": {
+        "sizes-preference": "data class SizeEntry"
+      },
+      "since": {
+        "sizes-preference": "unreleased"
+      }
+    },
+    "flutter": {
+      "symbols": {
+        "sizes-preference": "class SizeEntry"
+      },
+      "since": {
+        "sizes-preference": "unreleased"
+      }
+    },
+    "unity": {
+      "symbols": {
+        "sizes-preference": "public sealed class SizeEntry"
+      },
+      "since": {
+        "sizes-preference": "unreleased"
+      }
+    },
+    "dotnet": {
+      "symbols": {
+        "sizes-preference-server": "public sealed class SizeEntry"
+      },
+      "since": {
+        "sizes-preference-server": "unreleased"
+      }
+    },
+    "go": {
+      "symbols": {
+        "sizes-preference-server": "type SizeEntry struct"
+      },
+      "since": {
+        "sizes-preference-server": "unreleased"
+      }
+    },
+    "py": {
+      "symbols": {
+        "sizes-preference-server": "class SizeEntry(TypedDict"
+      },
+      "since": {
+        "sizes-preference-server": "unreleased"
+      }
+    },
+    "rust": {
+      "symbols": {
+        "sizes-preference-server": "pub struct SizeEntry"
+      },
+      "since": {
+        "sizes-preference-server": "unreleased"
+      }
+    },
+    "java": {
+      "symbols": {
+        "sizes-preference-server": "public final class SizeEntry"
+      },
+      "since": {
+        "sizes-preference-server": "unreleased"
+      }
+    },
+    "php": {
+      "symbols": {
+        "sizes-preference-server": "final class SizeEntry"
+      },
+      "since": {
+        "sizes-preference-server": "unreleased"
+      }
+    },
+    "ruby": {
+      "symbols": {
+        "sizes-preference-server": "SizeEntry = Struct.new"
+      },
+      "since": {
+        "sizes-preference-server": "unreleased"
+      }
     }
   }
 }

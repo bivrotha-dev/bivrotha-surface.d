@@ -1,0 +1,45 @@
+{
+  "features": [],
+  "sdks": {
+    "go": {
+      "symbols": {
+        "recommend-visually-similar": "const StrategyVisuallySimilar = \"visually_similar\"",
+        "catalog-item-vectors": "func ItemWithVectors("
+      },
+      "since": {
+        "recommend-visually-similar": "unreleased",
+        "catalog-item-vectors": "unreleased"
+      }
+    },
+    "swift": {
+      "symbols": {
+        "saved-searches": "func savedSearches(",
+        "recommend-visually-similar": "public var vector: [String: Any]?"
+      },
+      "since": {
+        "saved-searches": "unreleased",
+        "recommend-visually-similar": "unreleased"
+      }
+    },
+    "kotlin": {
+      "symbols": {
+        "saved-searches": "fun savedSearches(",
+        "recommend-visually-similar": "val vector: Map<String, Any?>? = null"
+      },
+      "since": {
+        "saved-searches": "unreleased",
+        "recommend-visually-similar": "unreleased"
+      }
+    },
+    "flutter": {
+      "symbols": {
+        "saved-searches": "Future<List<Map<String, dynamic>>> savedSearches(",
+        "recommend-visually-similar": "final Map<String, Object?>? vector;"
+      },
+      "since": {
+        "saved-searches": "unreleased",
+        "recommend-visually-similar": "unreleased"
+      }
+    }
+  }
+}
