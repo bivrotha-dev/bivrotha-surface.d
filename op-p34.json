@@ -1,0 +1,36 @@
+{
+  "features": [
+    {
+      "id": "token-rotate",
+      "scope": "server",
+      "name": "Rotate one of your access tokens with an overlap: the new token carries the same scopes and the old one keeps working for overlapHours (OP-31)",
+      "route": null
+    },
+    {
+      "id": "service-account-token-rotate",
+      "scope": "server",
+      "name": "List, revoke and rotate a service account's tokens, with last use and expiry in the list (OP-31)",
+      "route": null
+    },
+    {
+      "id": "token-last-used",
+      "scope": "server",
+      "name": "Access tokens list lastUsedAt, lastUsedIp, expiresAt and rotatedTo (OP-31)",
+      "route": null
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "token-rotate": "readonly tokens = {",
+        "service-account-token-rotate": "serviceAccount: {",
+        "token-last-used": "lastUsedIp: string | null;"
+      },
+      "since": {
+        "token-rotate": "unreleased",
+        "service-account-token-rotate": "unreleased",
+        "token-last-used": "unreleased"
+      }
+    }
+  }
+}
