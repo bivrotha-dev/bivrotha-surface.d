@@ -1,0 +1,30 @@
+{
+  "features": [
+    {
+      "id": "billing-profile",
+      "scope": "server",
+      "name": "Billing details invoices are made out to (company, email, address, tax id, PO number), read and replaced",
+      "route": "GET /api/v1/billing/profile, PUT /api/v1/billing/profile"
+    },
+    {
+      "id": "billing-portal",
+      "scope": "server",
+      "name": "A one-visit link to the payment provider's portal (payment methods, tax ids, provider invoices)",
+      "route": "GET /api/v1/billing/portal"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "billing-profile": {
+          "symbol": "setProfile: (p: Partial<BillingProfile>)",
+          "since": "unreleased"
+        },
+        "billing-portal": {
+          "symbol": "portal: () => this.request<{ url: string }>",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}
