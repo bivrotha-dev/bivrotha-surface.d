@@ -1,0 +1,40 @@
+{
+  "features": [
+    {
+      "id": "billing-usage-export",
+      "scope": "server",
+      "name": "Usage and cost of an invoice split by property, property group, label or org for rebilling, as JSON or CSV",
+      "route": "GET /api/v1/billing/usage-export"
+    },
+    {
+      "id": "sender-domains",
+      "scope": "server",
+      "name": "Sender domains: add, read the DNS records, verify and remove the domains privacy mail is sent from",
+      "route": "GET /api/v1/sender-domains, POST /api/v1/sender-domains, POST /api/v1/sender-domains/{domain}/verify, DELETE /api/v1/sender-domains/{domain}"
+    },
+    {
+      "id": "analytics-embeds",
+      "scope": "server",
+      "name": "Scoped, read-only dashboard embeds held to one property or property group and framed by allowed origins",
+      "route": "POST /api/v1/analytics/embeds, GET /api/v1/analytics/embeds, DELETE /api/v1/analytics/embeds/{id}"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "billing-usage-export": {
+          "symbol": "usageExport: (q: { period?: string; groupBy?: string } = {})",
+          "since": "unreleased"
+        },
+        "sender-domains": {
+          "symbol": "readonly senderDomains = {",
+          "since": "unreleased"
+        },
+        "analytics-embeds": {
+          "symbol": "readonly embeds = {",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}
