@@ -1,0 +1,19 @@
+{
+  "features": [
+    {
+      "id": "value-types",
+      "name": "quantity(value, unit) and duration(seconds or ISO 8601) build values for quantity and duration schema fields",
+      "route": null
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": { "value-types": "export function quantity(" },
+      "since": { "value-types": "unreleased" }
+    },
+    "node": {
+      "symbols": { "value-types": "export function quantity(" },
+      "since": { "value-types": "unreleased" }
+    }
+  }
+}
