@@ -1,0 +1,35 @@
+{
+  "features": [
+    {
+      "id": "lookalike-score-exclude",
+      "name": "lookalikeScore answers similarity and excludeSimilarity for a seed with an exclude group",
+      "route": "POST /v1/lookalike/score"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "since": {
+        "lookalike-score-exclude": "unreleased"
+      },
+      "symbols": {
+        "lookalike-score-exclude": "Seeds with an exclude group (RC-102) also answer `similarity` and `excludeSimilarity`"
+      }
+    },
+    "node": {
+      "since": {
+        "lookalike-score-exclude": "unreleased"
+      },
+      "symbols": {
+        "lookalike-score-exclude": "Seeds with an exclude group (RC-102) also answer `similarity` and `excludeSimilarity`"
+      }
+    },
+    "react-native": {
+      "since": {
+        "lookalike-score-exclude": "unreleased"
+      },
+      "symbols": {
+        "lookalike-score-exclude": "Seeds with an exclude group (RC-102) also answer `similarity` and `excludeSimilarity`"
+      }
+    }
+  }
+}
