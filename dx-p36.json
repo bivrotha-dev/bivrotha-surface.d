@@ -1,0 +1,13 @@
+{
+  "features": [
+    {
+      "id": "admin-api-by-name",
+      "scope": "server",
+      "name": "Every management operation by readable name: admin.api.<group>.<method> (DX-84)",
+      "route": null
+    }
+  ],
+  "sdks": {
+    "node": { "symbols": { "admin-api-by-name": "get api(): AdminApi" } }
+  }
+}

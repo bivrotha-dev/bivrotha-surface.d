@@ -1,0 +1,35 @@
+{
+  "features": [
+    {
+      "id": "receipt-trace-url",
+      "name": "Receipt traceUrl: opens the event in the dashboard debugger (DX-95)",
+      "route": "POST /v1/events (receipts[].traceUrl)",
+      "scope": "server"
+    },
+    {
+      "id": "test-fixtures",
+      "name": "Recorded fixtures in tests: loadFixture, replay and memoryEdge().load (DX-96)",
+      "route": null,
+      "scope": "server"
+    },
+    {
+      "id": "overlay-trace-links",
+      "name": "Debug overlay links each event to its trace (debugOverlay.traceLinks, DX-95)",
+      "route": "GET /v1/sdk-config (debuggerUrl)",
+      "scope": "client"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "receipt-trace-url": "traceUrl?: string;",
+        "test-fixtures": "export function loadFixture"
+      }
+    },
+    "js": {
+      "symbols": {
+        "overlay-trace-links": "debugOverlay?: boolean | { traceLinks?: boolean };"
+      }
+    }
+  }
+}

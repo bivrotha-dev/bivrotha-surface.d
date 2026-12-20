@@ -1,0 +1,12 @@
+{
+  "sdks": {
+    "node": {
+      "symbols": {
+        "offline": {
+          "symbol": "export function fileQueueStore(",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}
