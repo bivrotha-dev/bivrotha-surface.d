@@ -1,0 +1,5 @@
+{
+  "features": [
+    {"id": "platform-revenue", "scope": "server", "name": "Platform revenue as a third measure (MK-113): gmv, fees and takeRate on every currency row of GET /events/revenue, beside gross and never added to it", "route": "GET /api/v1/events/revenue"}
+  ]
+}
