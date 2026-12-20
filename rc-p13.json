@@ -1,0 +1,35 @@
+{
+  "features": [
+    {
+      "id": "feedback-catalog",
+      "name": "The catalog of a recommend answer (`catalog`) rides on the recommendation_shown and recommendation_clicked events, so item ids that two catalogs share are counted in the right catalog",
+      "route": "POST /v1/events"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "feedback-catalog": {
+          "symbol": "The catalog the props' item ids belong to (RC-28)",
+          "since": "unreleased"
+        }
+      }
+    },
+    "node": {
+      "symbols": {
+        "feedback-catalog": {
+          "symbol": "The catalog the props' item ids belong to (RC-28)",
+          "since": "unreleased"
+        }
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "feedback-catalog": {
+          "symbol": "The catalog the props' item ids belong to (RC-28)",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}
