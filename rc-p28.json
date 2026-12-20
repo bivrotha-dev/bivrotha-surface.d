@@ -1,0 +1,43 @@
+{
+  "features": [
+    {
+      "id": "recommend-visually-similar",
+      "name": "The visually_similar strategy, request vector, weights.vectors and rules.vectorBlend",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "catalog-item-vectors",
+      "scope": "server",
+      "name": "Catalog items carry vectors per declared vector space (client, computed or endpoint spaces; PUT /catalogs vectors)",
+      "route": "PUT /api/v1/catalogs/items"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "recommend-visually-similar": "| \"visually_similar\""
+      },
+      "since": {
+        "recommend-visually-similar": "unreleased"
+      }
+    },
+    "node": {
+      "symbols": {
+        "recommend-visually-similar": "| \"visually_similar\"",
+        "catalog-item-vectors": "vectors?: Record<string, number[] | null>;"
+      },
+      "since": {
+        "recommend-visually-similar": "unreleased",
+        "catalog-item-vectors": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "recommend-visually-similar": "| \"visually_similar\""
+      },
+      "since": {
+        "recommend-visually-similar": "unreleased"
+      }
+    }
+  }
+}
