@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "profile-at",
+      "scope": "server",
+      "name": "Read a profile as it was at a past time (management API)",
+      "route": "GET /api/v1/profiles?at=, POST /api/v1/profiles/lookup"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "profile-at": "lookupAt: ("
+      },
+      "since": {
+        "profile-at": "unreleased"
+      }
+    }
+  }
+}
