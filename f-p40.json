@@ -1,0 +1,24 @@
+{
+  "features": [
+    {
+      "id": "audience-membership-cause",
+      "name": "Audience membership changes say why (cause, eventId in a change's detail; MembershipCause and AudienceMembershipEvent types)",
+      "route": "GET /api/v1/profiles/changes",
+      "scope": "server"
+    },
+    {
+      "id": "audience-members-expiry",
+      "scope": "server",
+      "name": "Members of an audience may be added with expiresAt, from a file (import), to a static audience",
+      "route": "POST /api/v1/audiences/{id}/members"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "audience-membership-cause": "export type MembershipCause =",
+        "audience-members-expiry": "export interface AudienceMembershipEvent {"
+      }
+    }
+  }
+}
