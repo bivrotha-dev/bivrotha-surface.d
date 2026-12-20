@@ -1,0 +1,78 @@
+{
+  "features": [
+    {
+      "id": "handoff-first-party",
+      "scope": "client",
+      "name": "First-party handoff: a link between two properties of one organisation carries a token (bv_h) that joins the anonymous ids on arrival, when the person has agreed to personalization there",
+      "route": "POST /v1/handoff/issue, POST /v1/handoff/redeem"
+    },
+    {
+      "id": "handoff-first-party-server",
+      "scope": "server",
+      "name": "First-party handoff token for a link in an email or message: handoff.issue(subject, audienceProperty, ttlSeconds)",
+      "route": "POST /v1/handoff/issue"
+    },
+    {
+      "id": "surface",
+      "scope": "client",
+      "name": "Surface as a dimension: context.surface is any word of 1 to 32 characters (a-z, 0-9, _ and -), settable at init and per call, and sent on recommend requests",
+      "route": "POST /v1/batch, POST /v1/recommend"
+    },
+    {
+      "id": "spatial-events",
+      "scope": "client",
+      "name": "Spatial events (space_entered, space_left, object_inspected, try_on) from a 3D or game client, with context.surface world",
+      "route": "POST /v1/batch"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "handoff-first-party": {
+          "symbol": "export function createFirstPartyHandoff(",
+          "since": "unreleased"
+        },
+        "surface": {
+          "symbol": "to?.surface ? { surface: to.surface }",
+          "since": "unreleased"
+        }
+      }
+    },
+    "node": {
+      "symbols": {
+        "handoff-first-party-server": {
+          "symbol": "readonly handoff = {",
+          "since": "unreleased"
+        },
+        "surface": {
+          "symbol": "export type Surface = string;",
+          "since": "unreleased"
+        }
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "handoff-first-party": {
+          "symbol": "export function createFirstPartyHandoff(",
+          "since": "unreleased"
+        },
+        "surface": {
+          "symbol": "if (to?.surface) context.surface = to.surface;",
+          "since": "unreleased"
+        }
+      }
+    },
+    "unity": {
+      "symbols": {
+        "surface": {
+          "symbol": "string? surface = null",
+          "since": "unreleased"
+        },
+        "spatial-events": {
+          "symbol": "public Task SpaceEntered(",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}

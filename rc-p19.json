@@ -1,0 +1,34 @@
+{
+  "features": [
+    {
+      "id": "recommend-batch",
+      "name": "recommendBatch(): several rails in one call, one lookup, one answer per rail in order",
+      "route": "POST /v1/recommend/batch"
+    },
+    {
+      "id": "recommend-fallbacks",
+      "name": "recommend() takes fallbacks, minItems and topUp; the answer carries toppedUp, available and fallback below_min; each topped-up item has fallback: true",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "recommend-batch": "async function recommendBatch(",
+        "recommend-fallbacks": "fallbacks?: RecommendFallback[];"
+      }
+    },
+    "node": {
+      "symbols": {
+        "recommend-batch": "recommendBatch(req: RecommendBatchRequest)",
+        "recommend-fallbacks": "fallbacks?: RecommendFallback[];"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "recommend-batch": "async recommendBatch(",
+        "recommend-fallbacks": "fallbacks?: RecommendFallback[];"
+      }
+    }
+  }
+}

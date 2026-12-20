@@ -1,0 +1,40 @@
+{
+  "features": [
+    {
+      "id": "recommend-recently-updated",
+      "name": "The recently_updated strategy (newest now ranks by listedAt) in the strategy and reason-code types, and listedAt as a selectable item field",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "catalog-listed-at",
+      "scope": "server",
+      "name": "Catalog items carry listedAt (createdAt is its write alias); an update that leaves it out never moves it",
+      "route": "PUT /api/v1/catalogs/items"
+    },
+    {
+      "id": "recommend-attribute-lists",
+      "scope": "server",
+      "name": "recommend filters.attributes values are a string or a list (any-of); catalog attributes may be lists of up to 32 strings",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "recommend-recently-updated": "| \"recently_updated\""
+      }
+    },
+    "node": {
+      "symbols": {
+        "recommend-recently-updated": "| \"recently_updated\"",
+        "catalog-listed-at": "listedAt?: string;",
+        "recommend-attribute-lists": "attributes?: Record<string, string | string[]>;"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "recommend-recently-updated": "| \"recently_updated\""
+      }
+    }
+  }
+}
