@@ -1,0 +1,28 @@
+{
+  "features": [
+    {
+      "id": "audience-absent-values",
+      "scope": "server",
+      "name": "Audience definitions carry absent (match_ne or unknown), the known and unknown comparisons and if_absent on a condition; the preview answers unknown",
+      "route": "POST /api/v1/audiences"
+    },
+    {
+      "id": "audience-trait-time-and-reference",
+      "scope": "server",
+      "name": "A trait leaf takes a * path with match any or all, held_for_days, and value_from with factor; an event leaf and a computed trait take a window (calendar_month, period, rolling)",
+      "route": "POST /api/v1/audiences"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "audience-absent-values": "absent?: \"match_ne\" | \"unknown\";",
+        "audience-trait-time-and-reference": "held_for_days?: { gte?: number; lte?: number };"
+      },
+      "since": {
+        "audience-absent-values": "unreleased",
+        "audience-trait-time-and-reference": "unreleased"
+      }
+    }
+  }
+}
