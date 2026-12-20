@@ -1,0 +1,34 @@
+{
+  "features": [
+    {
+      "id": "profile-value-section",
+      "scope": "client",
+      "name": "The value section of the profile document (include=value): orders, gross, refunded and net per currency",
+      "route": "GET /v1/profiles/{subject}"
+    },
+    {
+      "id": "profile-value-section-server",
+      "scope": "server",
+      "name": "Server: the value section of the profile document (include=value): orders, gross, refunded and net per currency",
+      "route": "GET /v1/profiles/{subject}"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "profile-value-section": {
+          "symbol": "| \"value\";",
+          "since": "unreleased"
+        }
+      }
+    },
+    "node": {
+      "symbols": {
+        "profile-value-section-server": {
+          "symbol": "| \"value\";",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}
