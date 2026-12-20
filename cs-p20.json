@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "dsr-recipients",
+      "scope": "server",
+      "name": "Recipients in the evidence of an erasure or restriction, and the subject_erased / subject_suppressed webhook types",
+      "route": "GET /api/v1/dsr/{id} (evidence.recipients), webhooks subject_erased and subject_suppressed"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "dsr-recipients": {
+          "symbol": "export interface DsrRecipient",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}
