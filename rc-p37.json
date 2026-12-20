@@ -1,0 +1,57 @@
+{
+  "features": [
+    {
+      "id": "recommend-failure-rule",
+      "name": "recommend() makes one attempt with its own timeout and resolves an empty list with fallback unavailable (and error) on 429, 5xx, timeout and network failure; 400, 401, 403, 404, 413 and 421 throw",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "recommend-throw-on-error",
+      "name": "throwOnError (client option and per call): recommend() throws on every failure again",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "recommend-timeout",
+      "name": "recommendTimeoutMs and per-call timeoutMs: the SDK's own wait; the request carries timeoutMs 50 ms shorter so the edge answers first",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "recommend-failure-rule": "fallback: \"unavailable\",",
+        "recommend-throw-on-error": "throwOnError?: boolean;",
+        "recommend-timeout": "recommendTimeoutMs?: number;"
+      },
+      "since": {
+        "recommend-failure-rule": "unreleased",
+        "recommend-throw-on-error": "unreleased",
+        "recommend-timeout": "unreleased"
+      }
+    },
+    "node": {
+      "symbols": {
+        "recommend-failure-rule": "fallback: \"unavailable\",",
+        "recommend-throw-on-error": "throwOnError?: boolean;",
+        "recommend-timeout": "recommendTimeoutMs?: number;"
+      },
+      "since": {
+        "recommend-failure-rule": "unreleased",
+        "recommend-throw-on-error": "unreleased",
+        "recommend-timeout": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "recommend-failure-rule": "fallback: \"unavailable\",",
+        "recommend-throw-on-error": "throwOnError?: boolean;",
+        "recommend-timeout": "recommendTimeoutMs?: number;"
+      },
+      "since": {
+        "recommend-failure-rule": "unreleased",
+        "recommend-throw-on-error": "unreleased",
+        "recommend-timeout": "unreleased"
+      }
+    }
+  }
+}
