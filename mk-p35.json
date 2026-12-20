@@ -1,0 +1,19 @@
+{
+  "features": [
+    {"id": "event-sensitive-terms", "scope": "server", "name": "Sensitive-term list with the descriptor-field rule (title, name, category, description; brand never scanned under keep)", "route": "GET /api/v1/events/sensitive-terms"},
+    {"id": "sensitivity-check-batch", "scope": "server", "name": "Batch verdict for events, catalog items and texts under the property's sensitiveItems and sensitiveAllow", "route": "POST /api/v1/events/sensitivity-check"},
+    {"id": "catalog-sensitivity", "scope": "server", "name": "Catalog items that hold a sensitive term in a descriptor field: counts and rescan", "route": "GET/POST /api/v1/catalogs/sensitivity"},
+    {"id": "sensitivity-health", "scope": "server", "name": "Per-day events kept as sensitive_item and events quarantined for a term", "route": "GET /api/v1/data-health/sensitivity"}
+  ],
+  "sdks": {
+    "node": {
+      "since": {"event-sensitive-terms": "unreleased", "sensitivity-check-batch": "unreleased", "catalog-sensitivity": "unreleased", "sensitivity-health": "unreleased"},
+      "symbols": {
+        "event-sensitive-terms": "eventSensitiveTerms(o?: { version?: number })",
+        "sensitivity-check-batch": "checkSensitivityBatch(b: SensitivityBatchBody)",
+        "catalog-sensitivity": "catalogSensitivity(o?: { catalog?: string })",
+        "sensitivity-health": "sensitivityHealth(o?: { days?: number; propertyId?: string })"
+      }
+    }
+  }
+}
