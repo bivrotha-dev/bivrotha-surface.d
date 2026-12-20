@@ -1,0 +1,35 @@
+{
+  "features": [
+    {
+      "id": "trace-propagation",
+      "name": "Trace propagation: a server SDK attaches the active OpenTelemetry span's traceparent to every event; the browser and mobile SDKs do so only with propagateTrace: true",
+      "route": "POST /v1/events"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "trace-propagation": {
+          "symbol": "export function activeTraceparent(",
+          "since": "unreleased"
+        }
+      }
+    },
+    "node": {
+      "symbols": {
+        "trace-propagation": {
+          "symbol": "export function activeTraceparent(",
+          "since": "unreleased"
+        }
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "trace-propagation": {
+          "symbol": "export function activeTraceparent(",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}
