@@ -1,0 +1,22 @@
+{
+  "features": [
+    {
+      "id": "analytics-subscriptions",
+      "scope": "server",
+      "name": "analyticsSubscriptions: subscription metrics from the subscription events (recurring revenue and its movements per month or week, trial conversion, paid churn per cohort, per currency, optionally per plan or channel)",
+      "route": "GET /api/v1/analytics/subscriptions"
+    },
+    {
+      "id": "analytics-subjects",
+      "scope": "server",
+      "name": "analyticsSubjects: how many people, and a sample of identifiers, are in one cell of a report (a funnel step, a retention cell, a cohort, a breakdown or path row), withheld under kMin",
+      "route": "POST /api/v1/analytics/subjects"
+    },
+    {
+      "id": "audiences-from-report",
+      "scope": "server",
+      "name": "audiencesFromReport: save the people in one cell of a report as an audience (a static snapshot of those who granted the purpose, or a funnel step as a live rule)",
+      "route": "POST /api/v1/audiences/from-report"
+    }
+  ]
+}
