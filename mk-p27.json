@@ -4,6 +4,11 @@
       "id": "product-group",
       "name": "Product group: productKey as the group of a catalog item, pairLevel on a catalog, level on lookalike next items",
       "route": "POST /v1/recommend (fields: productKey)"
+    },
+    {
+      "id": "group-fallback",
+      "name": "groupFallback on a catalog: the key of an item without a productKey, per catalog",
+      "route": "PUT /api/v1/catalogs (groupFallback)"
     }
   ],
   "sdks": {
@@ -11,6 +16,10 @@
       "symbols": {
         "product-group": {
           "symbol": "productKey?: string;",
+          "since": "unreleased"
+        },
+        "group-fallback": {
+          "symbol": "groupFallback?:",
           "since": "unreleased"
         }
       }
