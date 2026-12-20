@@ -1,0 +1,23 @@
+{
+  "features": [
+    {
+      "id": "preference-keys",
+      "name": "Read stored preferences by key (keys): a short name or an aspect key names the same entry, one record per fact",
+      "route": "GET /v1/profiles/{subject}/preferences"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "since": { "preference-keys": "unreleased" },
+      "symbols": { "preference-keys": "preferenceKeysParam" }
+    },
+    "node": {
+      "since": { "preference-keys": "unreleased" },
+      "symbols": { "preference-keys": "keys?: string[] }" }
+    },
+    "react-native": {
+      "since": { "preference-keys": "unreleased" },
+      "symbols": { "preference-keys": "keys?: string[]" }
+    }
+  }
+}
