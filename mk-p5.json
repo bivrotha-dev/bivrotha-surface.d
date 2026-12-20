@@ -1,0 +1,43 @@
+{
+  "features": [
+    {
+      "id": "profile-interest-context",
+      "scope": "client",
+      "name": "Profile reads take interestContext buy (default), sell, source or all, checked before the call; each interest says its context",
+      "route": "GET /v1/profiles/{subject}"
+    },
+    {
+      "id": "profile-property-scope",
+      "scope": "server",
+      "name": "A server profile read can name a property of the org (property) and read the person as that property sees it",
+      "route": "GET /v1/profiles/{subject}"
+    },
+    {
+      "id": "recommend-interest-context",
+      "scope": "client",
+      "name": "Recommendations take interestContext (buy by default) so a seller's listings do not raise a buyer's brand affinity",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "profile-interest-context": "fail('interestContext is \"buy\", \"sell\", \"source\" or \"all\"')",
+        "recommend-interest-context": "interestContext?: \"buy\" | \"sell\" | \"source\";"
+      }
+    },
+    "node": {
+      "symbols": {
+        "profile-interest-context": "out.push([\"interestContext\", o.interestContext])",
+        "profile-property-scope": "out.push([\"property\", o.property])",
+        "recommend-interest-context": "interestContext?: \"buy\" | \"sell\" | \"source\";"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "profile-interest-context": "if (o.interestContext) q.push(`interestContext=${o.interestContext}`)",
+        "recommend-interest-context": "interestContext?: \"buy\" | \"sell\" | \"source\";"
+      }
+    }
+  }
+}
