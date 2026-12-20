@@ -1,0 +1,28 @@
+{
+  "features": [
+    {
+      "id": "destination-oauth-start",
+      "scope": "server",
+      "name": "Start connecting a destination's vendor account (hosted OAuth flow)",
+      "route": "POST /api/v1/destinations/{id}/oauth/start"
+    },
+    {
+      "id": "destination-oauth-disconnect",
+      "scope": "server",
+      "name": "Disconnect a destination's vendor account",
+      "route": "DELETE /api/v1/destinations/{id}/oauth"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "destination-oauth-start": "oauthStart: (",
+        "destination-oauth-disconnect": "oauthDisconnect: (id: string)"
+      },
+      "since": {
+        "destination-oauth-start": "unreleased",
+        "destination-oauth-disconnect": "unreleased"
+      }
+    }
+  }
+}
