@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "region-purpose-basis",
+      "scope": "client",
+      "name": "A purpose the region's policy row runs on legitimate interest or contract counts as granted in the browser SDK until the visitor denies it; the SDK reads purposeBasis from the consent block of GET /v1/sdk-config",
+      "route": "GET /v1/sdk-config (consent)"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "region-purpose-basis": "purposeBasis?: Record<string, \"legitimate_interest\" | \"contract\">;"
+      },
+      "since": {
+        "region-purpose-basis": "unreleased"
+      }
+    }
+  }
+}
