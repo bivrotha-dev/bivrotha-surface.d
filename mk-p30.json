@@ -11,13 +11,20 @@
       "scope": "server",
       "name": "catalog.upsert and catalog.import take effects (all, profile_only, none): quiet changes start no journey",
       "route": "PUT /api/v1/catalogs/items"
+    },
+    {
+      "id": "catalog-delete-reason",
+      "scope": "server",
+      "name": "catalog.delete takes reason (removed, sold): a sold delete is logged as a sale",
+      "route": "DELETE /api/v1/catalogs/items"
     }
   ],
   "sdks": {
     "node": {
       "symbols": {
         "catalog-changes": "changes: (",
-        "catalog-effects": "effects?: CatalogEffects;"
+        "catalog-effects": "effects?: CatalogEffects;",
+        "catalog-delete-reason": "reason?: \"removed\" | \"sold\";"
       }
     }
   }
