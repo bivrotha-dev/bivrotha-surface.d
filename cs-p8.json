@@ -24,7 +24,7 @@
     },
     "js": {
       "symbols": {
-        "consent-current-notice": "consent?: { currentNotice?: string };"
+        "consent-current-notice": "currentNotice?: string;"
       },
       "since": {
         "consent-current-notice": "unreleased"
