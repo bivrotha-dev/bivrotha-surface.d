@@ -1,0 +1,11 @@
+{
+  "features": [
+    {
+      "id": "network-received",
+      "scope": "server",
+      "name": "network.received answers what the org received from the network: profiles and first sessions with a network interest, coverage by branch, and what the org's and other members' lists left out",
+      "route": "GET /api/v1/network/received"
+    }
+  ],
+  "sdks": {}
+}
