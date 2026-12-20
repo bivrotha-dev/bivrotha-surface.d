@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "status-maintenance",
+      "scope": "server",
+      "name": "Scheduled maintenance windows, whether a status incident touched the org, and a status subscription test delivery (maintenance, incidentImpact, testSubscription)",
+      "route": "GET /api/v1/status/maintenance, GET /api/v1/status/incidents/{id}/impact, POST /api/v1/status/subscriptions/{id}/test"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "status-maintenance": {
+          "symbol": "incidentImpact: (id: string) =>",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}
