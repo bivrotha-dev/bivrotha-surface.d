@@ -1,0 +1,12 @@
+{
+  "features": [
+    {"id": "aspects-computed", "scope": "server", "name": "Aspect list filters computed (rule, event, none) and filled=auto: which aspects the platform computes or fills from events", "route": "GET /api/v1/aspects"},
+    {"id": "aspects-folds", "scope": "server", "name": "Every standard event fill (which events fill which aspects with no set-up), public", "route": "GET /api/v1/aspects/folds"}
+  ],
+  "sdks": {
+    "node": {"symbols": {
+      "aspects-computed": "computed?: OneOrMany;",
+      "aspects-folds": "folds: () => this.request<AspectFolds>"
+    }}
+  }
+}
