@@ -1,0 +1,36 @@
+{
+  "features": [
+    {
+      "id": "property-reset-seed",
+      "scope": "server",
+      "name": "Reset and seed a non-production property (job status, dry run)",
+      "route": "POST /api/v1/properties/{id}/reset, POST /api/v1/properties/{id}/seed"
+    },
+    {
+      "id": "property-restore",
+      "scope": "server",
+      "name": "Delete with 30 days to restore (properties and orgs)",
+      "route": "POST /api/v1/properties/{id}/restore, POST /api/v1/orgs/{id}/restore"
+    },
+    {
+      "id": "deletion-record",
+      "scope": "server",
+      "name": "Signed deletion record of a purged property, verified offline",
+      "route": "GET /api/v1/properties/{id}/deletion-record"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "since": {
+        "property-reset-seed": "unreleased",
+        "property-restore": "unreleased",
+        "deletion-record": "unreleased"
+      },
+      "symbols": {
+        "property-reset-seed": "resetStatus: (id: string, o: { orgId?: string } = {})",
+        "property-restore": "restore: (id: string, o: { orgId?: string } = {})",
+        "deletion-record": "deletionRecord: (id: string, o: { orgId?: string } = {})"
+      }
+    }
+  }
+}
