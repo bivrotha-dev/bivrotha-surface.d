@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "region-signal-removes",
+      "scope": "client",
+      "name": "GPC and DNT remove the purposes the region's policy row names (default advertising, clean_room, research); the browser SDK reads them from the consent block of GET /v1/sdk-config, and regionConsent lets an opt-out region collect before the banner is answered",
+      "route": "GET /v1/sdk-config (consent)"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "region-signal-removes": "export function setDntPolicy("
+      }
+    }
+  }
+}
