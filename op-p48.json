@@ -1,0 +1,28 @@
+{
+  "features": [
+    {
+      "id": "legal-compliance",
+      "scope": "server",
+      "name": "Compliance evidence: which audits and penetration tests exist or are planned and where the self-assessed security questionnaire can be downloaded (public feed)",
+      "route": "GET /api/v1/legal/compliance"
+    },
+    {
+      "id": "legal-dpa-pdf",
+      "scope": "server",
+      "name": "Download the org's signed data processing agreement of one version as a PDF with the customer's signature and Bivrotha's counter-signature",
+      "route": "GET /api/v1/legal/dpa/<version>.pdf"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "legal-compliance": "compliance: () => this.request<ComplianceFeed>",
+        "legal-dpa-pdf": "dpaPdf: async (version: string"
+      },
+      "since": {
+        "legal-compliance": "unreleased",
+        "legal-dpa-pdf": "unreleased"
+      }
+    }
+  }
+}
