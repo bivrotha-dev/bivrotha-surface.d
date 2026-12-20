@@ -30,6 +30,94 @@
       "since": {
         "quota-stop": "unreleased"
       }
+    },
+    "py": {
+      "symbols": {
+        "quota-stop": "self.resets_at"
+      },
+      "since": {
+        "quota-stop": "unreleased"
+      }
+    },
+    "go": {
+      "symbols": {
+        "quota-stop": "ResetsAt string"
+      },
+      "since": {
+        "quota-stop": "unreleased"
+      }
+    },
+    "ruby": {
+      "symbols": {
+        "quota-stop": ":resets_at"
+      },
+      "since": {
+        "quota-stop": "unreleased"
+      }
+    },
+    "php": {
+      "symbols": {
+        "quota-stop": "public readonly ?string $resetsAt"
+      },
+      "since": {
+        "quota-stop": "unreleased"
+      }
+    },
+    "java": {
+      "symbols": {
+        "quota-stop": "public String resetsAt()"
+      },
+      "since": {
+        "quota-stop": "unreleased"
+      }
+    },
+    "dotnet": {
+      "symbols": {
+        "quota-stop": "public string? ResetsAt"
+      },
+      "since": {
+        "quota-stop": "unreleased"
+      }
+    },
+    "rust": {
+      "symbols": {
+        "quota-stop": "pub fn resets_at("
+      },
+      "since": {
+        "quota-stop": "unreleased"
+      }
+    },
+    "swift": {
+      "symbols": {
+        "quota-stop": "public let resetsAt"
+      },
+      "since": {
+        "quota-stop": "unreleased"
+      }
+    },
+    "kotlin": {
+      "symbols": {
+        "quota-stop": "val resetsAt"
+      },
+      "since": {
+        "quota-stop": "unreleased"
+      }
+    },
+    "flutter": {
+      "symbols": {
+        "quota-stop": "final String? resetsAt"
+      },
+      "since": {
+        "quota-stop": "unreleased"
+      }
+    },
+    "unity": {
+      "symbols": {
+        "quota-stop": "public string ResetsAt"
+      },
+      "since": {
+        "quota-stop": "unreleased"
+      }
     }
   }
 }
