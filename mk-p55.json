@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "aspect-domain-purposes",
+      "scope": "server",
+      "name": "Set the purposes of a whole aspect domain and opt a restricted domain into personalisation (PUT /aspects/domains/{domain}/override with purposes and personalization); GET /aspects/domains reports restricted",
+      "route": "PUT /api/v1/aspects/domains/{domain}/override"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "aspect-domain-purposes": "personalization?: boolean"
+      },
+      "since": {
+        "aspect-domain-purposes": "unreleased"
+      }
+    }
+  }
+}
