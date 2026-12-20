@@ -17,7 +17,7 @@
     "js": {
       "symbols": {
         "profile-value-section": {
-          "symbol": "| \"value\";",
+          "symbol": "| \"value\"",
           "since": "unreleased"
         }
       }
@@ -25,7 +25,7 @@
     "node": {
       "symbols": {
         "profile-value-section-server": {
-          "symbol": "| \"value\";",
+          "symbol": "| \"value\"",
           "since": "unreleased"
         }
       }
