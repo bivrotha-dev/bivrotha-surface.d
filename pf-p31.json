@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "aspect-mappings",
+      "scope": "server",
+      "name": "Suggest standard aspects for your own fields and store field-to-aspect mappings",
+      "route": "POST /api/v1/aspects/suggest, GET/PUT/DELETE /api/v1/aspects/mappings"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "aspect-mappings": "setMapping: (mapping: AspectMappingInput)"
+      }
+    }
+  }
+}
