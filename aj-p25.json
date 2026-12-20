@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "journey-templates",
+      "scope": "server",
+      "name": "Journey templates: the list with their default definitions (journeys.templates) and a journey built from one (journeys.create with a template)",
+      "route": "GET /api/v1/journeys/templates"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "journey-templates": "templates: () =>"
+      },
+      "since": {
+        "journey-templates": "unreleased"
+      }
+    }
+  }
+}
