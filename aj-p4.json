@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "audience-property-scope",
+      "scope": "server",
+      "name": "Audience property scope: propertyIds on create and update, property_id on event and sequence rules, in_audience on group rules (AudiencePredicate)",
+      "route": "POST /api/v1/audiences"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "audience-property-scope": "AJ-12: count the events of this property only (a property id)."
+      },
+      "since": {
+        "audience-property-scope": "unreleased"
+      }
+    }
+  }
+}
