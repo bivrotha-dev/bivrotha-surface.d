@@ -37,6 +37,11 @@
         "push-registration": "func setPushToken(",
         "push-subscribed": "func setPushSubscribed(",
         "push-opened": "func trackPushOpened("
+      },
+      "since": {
+        "push-registration": "unreleased",
+        "push-subscribed": "unreleased",
+        "push-opened": "unreleased"
       }
     },
     "kotlin": {
@@ -44,6 +49,11 @@
         "push-registration": "fun setPushToken(",
         "push-subscribed": "fun setPushSubscribed(",
         "push-opened": "fun trackPushOpened("
+      },
+      "since": {
+        "push-registration": "unreleased",
+        "push-subscribed": "unreleased",
+        "push-opened": "unreleased"
       }
     },
     "flutter": {
@@ -51,6 +61,11 @@
         "push-registration": "Future<void> setPushToken(",
         "push-subscribed": "Future<void> setPushSubscribed(",
         "push-opened": "Future<bool> trackPushOpened("
+      },
+      "since": {
+        "push-registration": "unreleased",
+        "push-subscribed": "unreleased",
+        "push-opened": "unreleased"
       }
     }
   }
