@@ -1,0 +1,16 @@
+{
+  "features": [
+    {
+      "id": "address-identifiers",
+      "name": "Address identifiers (AJ-48): setAddress(profileId, {network, id}) sets a person's chat handle, listAddresses and removeAddress read and remove it; the id is sealed, never returned, and released only to a destination whose driver declares it needs the kind",
+      "route": "PUT /api/v1/profiles/{id}/addresses",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": { "address-identifiers": "setAddress: (" },
+      "since": { "address-identifiers": "unreleased" }
+    }
+  }
+}
