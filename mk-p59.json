@@ -1,0 +1,35 @@
+{
+  "features": [
+    {
+      "id": "lookalike-incentive-outcome",
+      "name": "Lookalike outcome incentive_responsiveness; the answer's incentiveResponsiveness, one number per incentive type",
+      "route": "POST /v1/lookalike"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "lookalike-incentive-outcome": "incentiveResponsiveness?:"
+      },
+      "since": {
+        "lookalike-incentive-outcome": "unreleased"
+      }
+    },
+    "node": {
+      "symbols": {
+        "lookalike-incentive-outcome": "incentiveResponsiveness?:"
+      },
+      "since": {
+        "lookalike-incentive-outcome": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "lookalike-incentive-outcome": "incentiveResponsiveness?:"
+      },
+      "since": {
+        "lookalike-incentive-outcome": "unreleased"
+      }
+    }
+  }
+}
