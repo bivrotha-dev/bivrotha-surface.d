@@ -1,0 +1,28 @@
+{
+  "features": [
+    {
+      "id": "egress-addresses",
+      "scope": "server",
+      "name": "The published egress addresses in the status answer (GET /status egress: region, cidrs, nextChange) (IN-56)",
+      "route": "GET /api/v1/status"
+    },
+    {
+      "id": "warehouse-ssh-tunnel",
+      "scope": "server",
+      "name": "A warehouse connection through an SSH bastion: sshTunnel and egressCidrs on the connection, and the bastion step of a connection test (IN-56)",
+      "route": "GET /api/v1/warehouse/connections/{id}"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "egress-addresses": "egress?: {",
+        "warehouse-ssh-tunnel": "connection: (id: string) =>"
+      },
+      "since": {
+        "egress-addresses": "unreleased",
+        "warehouse-ssh-tunnel": "unreleased"
+      }
+    }
+  }
+}
