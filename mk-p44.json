@@ -11,6 +11,12 @@
       "scope": "server",
       "name": "Revise an event by sending the same eventId with a higher revision (SendOptions.revision): the receipt says revised, the highest revision wins and a lower one is dropped as stale_revision",
       "route": "POST /v1/events"
+    },
+    {
+      "id": "order-cancelled",
+      "scope": "client",
+      "name": "Cancel an order from the browser SDK (commerce(h).orderCancelled(orderId, { reason, cancelledBy })): sends order_cancelled and the order's conversions leave revenue, attribution and recommendation signals",
+      "route": "POST /v1/events"
     }
   ],
   "sdks": {
@@ -22,6 +28,14 @@
         },
         "events-revision": {
           "symbol": "revision?: number;",
+          "since": "unreleased"
+        }
+      }
+    },
+    "js": {
+      "symbols": {
+        "order-cancelled": {
+          "symbol": "orderCancelled: (",
           "since": "unreleased"
         }
       }
