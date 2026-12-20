@@ -1,0 +1,16 @@
+{
+  "features": [
+    {
+      "id": "analytics-explain",
+      "scope": "server",
+      "name": "analyticsExplain: why a report's figure changed between two periods, split by the values of each dimension (contributors with their share of the change, the top two dimensions crossed, what is left unexplained)",
+      "route": "POST /api/v1/analytics/explain"
+    },
+    {
+      "id": "assistant-report-drafts",
+      "scope": "server",
+      "name": "assistantDrafts.draftReport and decide: a plain-language description becomes a draft saved report (names only reach the model), approved by a person into a saved report",
+      "route": "POST /api/v1/assistant/drafts"
+    }
+  ]
+}
