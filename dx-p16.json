@@ -1,0 +1,38 @@
+{
+  "features": [
+    {
+      "id": "client-interface",
+      "name": "One client contract (BivrothaClient) shared by the browser, React Native and Node SDKs",
+      "route": null
+    },
+    {
+      "id": "hooks",
+      "name": "React hooks (useFlag, useProfile, useRecommendations, useConsent) for web and React Native",
+      "route": null,
+      "scope": "client"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "client-interface": { "symbol": "BivrothaClient<E>", "since": "unreleased" }
+      }
+    },
+    "node": {
+      "symbols": {
+        "client-interface": { "symbol": "BivrothaClient<E>", "since": "unreleased" }
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "client-interface": { "symbol": "BivrothaClient<E>", "since": "unreleased" },
+        "hooks": { "symbol": "useFlag(", "since": "unreleased" }
+      }
+    },
+    "react": {
+      "symbols": {
+        "hooks": { "symbol": "export function useFlag(", "since": "0.3.0" }
+      }
+    }
+  }
+}
