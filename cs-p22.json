@@ -1,0 +1,13 @@
+{
+  "routes": {},
+  "features": [
+    {"id": "rights.view-token", "scope": "server", "name": "A signed-in link to the hosted preference centre for one subject, scoped to the org (viewToken, expiresAt, url)", "route": "POST /api/v1/rights/view-token"}
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "rights.view-token": "viewToken: (b: {"
+      }
+    }
+  }
+}
