@@ -37,13 +37,13 @@
     "js": {
       "since": {},
       "symbols": {
-        "preference-clear-source": "clear: (o: { source?: string } = {})"
+        "preference-clear-source": "clear: (o: { source?: string; aspect?: string } = {})"
       }
     },
     "react-native": {
       "since": {},
       "symbols": {
-        "preference-clear-source": "clear: (o: { source?: string } = {})"
+        "preference-clear-source": "clear: (o: { source?: string; aspect?: string } = {})"
       }
     }
   }
