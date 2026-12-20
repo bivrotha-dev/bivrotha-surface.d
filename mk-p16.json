@@ -10,7 +10,7 @@
   "sdks": {
     "node": {
       "symbols": {
-        "actions-catalog": "export interface ActionItem"
+        "actions-catalog": "listActions: async ("
       },
       "since": {
         "actions-catalog": "unreleased"
