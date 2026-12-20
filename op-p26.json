@@ -1,0 +1,36 @@
+{
+  "features": [
+    {
+      "id": "request-log-search",
+      "scope": "server",
+      "name": "Request log: filters (route, key, property, status class, duration), keyset paging and 5-minute aggregates",
+      "route": "GET /api/v1/requests and GET /api/v1/requests/stats"
+    },
+    {
+      "id": "log-drains",
+      "scope": "server",
+      "name": "Log drains: ship the request, delivery, alert and audit streams to an HTTPS intake or an S3-compatible bucket",
+      "route": "/api/v1/log-drains"
+    },
+    {
+      "id": "org-metrics",
+      "scope": "server",
+      "name": "Per-org metrics as OpenMetrics text or JSON",
+      "route": "GET /api/v1/observability/metrics"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "since": {
+        "request-log-search": "unreleased",
+        "log-drains": "unreleased",
+        "org-metrics": "unreleased"
+      },
+      "symbols": {
+        "request-log-search": "readonly requests = {",
+        "log-drains": "readonly logDrains = {",
+        "org-metrics": "readonly metrics = {"
+      }
+    }
+  }
+}
