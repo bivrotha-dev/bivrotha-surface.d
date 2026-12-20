@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "recommend-bulk",
+      "scope": "server",
+      "name": "Asynchronous bulk recommend runs for an audience or a list of subjects (bulk.create, get, list, cancel, download, wait)",
+      "route": "POST|GET /api/v1/recommend/bulk, GET|DELETE /api/v1/recommend/bulk/{id}, GET /api/v1/recommend/bulk/{id}/results"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "recommend-bulk": {
+          "symbol": "/recommend/bulk",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}
