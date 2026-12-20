@@ -1,0 +1,16 @@
+{
+  "features": [
+    {
+      "id": "external-scores",
+      "name": "Scores you compute yourself: define an external model, upload up to 1,000 scored subjects per call, remove one",
+      "route": "PUT /v1/predictions/{name}/scores",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "since": { "external-scores": "unreleased" },
+      "symbols": { "external-scores": "putExternal:" }
+    }
+  }
+}
