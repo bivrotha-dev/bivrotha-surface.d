@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "actions-catalog",
+      "scope": "server",
+      "name": "Catalogs of actions: eligibleWhen, doneWhen and goal on an item, and the measured lift of each action",
+      "route": "PUT /api/v1/catalogs/items (kind actions); GET /api/v1/catalogs/actions"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "actions-catalog": "export interface ActionItem"
+      },
+      "since": {
+        "actions-catalog": "unreleased"
+      }
+    }
+  }
+}
