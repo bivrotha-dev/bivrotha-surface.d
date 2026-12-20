@@ -1,0 +1,19 @@
+{
+  "features": [
+    {
+      "id": "org-sub-limit",
+      "name": "A child org of an org group that used its own monthly cap (quotaCaps) is refused with quota_exceeded, scope org_sub_limit, while its payer and siblings still answer (OP-101)",
+      "route": null
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": { "org-sub-limit": "`org_sub_limit` (an org of an" },
+      "since": { "org-sub-limit": "unreleased" }
+    },
+    "react-native": {
+      "symbols": { "org-sub-limit": "org_sub_limit for a cap the org set" },
+      "since": { "org-sub-limit": "unreleased" }
+    }
+  }
+}
