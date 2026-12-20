@@ -31,6 +31,7 @@
     "visitorTokensRevoke": "/v1/visitor-tokens/revoke",
     "appChallenge": "/v1/app-tokens/challenge",
     "appTokens": "/v1/app-tokens",
+    "consentSelf": "/v1/consent/self",
     "status": "/v1/status",
     "eventFates": "/v1/events/fates",
     "rules": "/v1/rules",
@@ -39,6 +40,8 @@
     "aliasBatch": "/v1/alias/batch",
     "predictionScoresLookup": "/v1/predictions/scores/lookup",
     "whoami": "/v1/whoami",
+    "profileWearers": "/v1/profiles/{subject}/wearers",
+    "profileWearer": "/v1/profiles/{subject}/wearers/{wearer}",
     "recommendBatch": "/v1/recommend/batch"
   }
 }

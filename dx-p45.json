@@ -28,7 +28,7 @@
     },
     "js": {
       "symbols": {
-        "overlay-trace-links": "debugOverlay?: boolean | { traceLinks?: boolean };"
+        "overlay-trace-links": "debugOverlay?: boolean | \"signed\" | { traceLinks?: boolean };"
       }
     }
   }
