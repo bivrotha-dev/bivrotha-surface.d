@@ -1,0 +1,19 @@
+{
+  "features": [
+    {
+      "id": "product-group",
+      "name": "Product group: groupId on catalog items and on recommend items (fields), pairLevel on a catalog, level on lookalike next items",
+      "route": "POST /v1/recommend (fields: groupId)"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "product-group": {
+          "symbol": "groupId?: string;",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}
