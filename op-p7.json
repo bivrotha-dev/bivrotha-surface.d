@@ -1,0 +1,123 @@
+{
+  "features": [
+    {
+      "id": "quota-stop",
+      "name": "A 429 quota_exceeded is never retried and its error exposes meter, scope, limit, used, resetsAt and upgradeUrl (OP-45)",
+      "route": null
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "quota-stop": "quotaPaused"
+      },
+      "since": {
+        "quota-stop": "unreleased"
+      }
+    },
+    "node": {
+      "symbols": {
+        "quota-stop": "export class QuotaExceededError"
+      },
+      "since": {
+        "quota-stop": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "quota-stop": "export function quotaStopOf("
+      },
+      "since": {
+        "quota-stop": "unreleased"
+      }
+    },
+    "py": {
+      "symbols": {
+        "quota-stop": "self.resets_at"
+      },
+      "since": {
+        "quota-stop": "unreleased"
+      }
+    },
+    "go": {
+      "symbols": {
+        "quota-stop": "ResetsAt string"
+      },
+      "since": {
+        "quota-stop": "unreleased"
+      }
+    },
+    "ruby": {
+      "symbols": {
+        "quota-stop": ":resets_at"
+      },
+      "since": {
+        "quota-stop": "unreleased"
+      }
+    },
+    "php": {
+      "symbols": {
+        "quota-stop": "public readonly ?string $resetsAt"
+      },
+      "since": {
+        "quota-stop": "unreleased"
+      }
+    },
+    "java": {
+      "symbols": {
+        "quota-stop": "public String resetsAt()"
+      },
+      "since": {
+        "quota-stop": "unreleased"
+      }
+    },
+    "dotnet": {
+      "symbols": {
+        "quota-stop": "public string? ResetsAt"
+      },
+      "since": {
+        "quota-stop": "unreleased"
+      }
+    },
+    "rust": {
+      "symbols": {
+        "quota-stop": "pub fn resets_at("
+      },
+      "since": {
+        "quota-stop": "unreleased"
+      }
+    },
+    "swift": {
+      "symbols": {
+        "quota-stop": "public let resetsAt"
+      },
+      "since": {
+        "quota-stop": "unreleased"
+      }
+    },
+    "kotlin": {
+      "symbols": {
+        "quota-stop": "val resetsAt"
+      },
+      "since": {
+        "quota-stop": "unreleased"
+      }
+    },
+    "flutter": {
+      "symbols": {
+        "quota-stop": "final String? resetsAt"
+      },
+      "since": {
+        "quota-stop": "unreleased"
+      }
+    },
+    "unity": {
+      "symbols": {
+        "quota-stop": "public string ResetsAt"
+      },
+      "since": {
+        "quota-stop": "unreleased"
+      }
+    }
+  }
+}
