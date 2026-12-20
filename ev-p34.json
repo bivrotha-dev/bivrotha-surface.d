@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "retired-profile-id",
+      "scope": "server",
+      "name": "A profile read by the id of a merged-away profile answers the kept profile with mergedInto, requestedProfileId and mergedFrom",
+      "route": "GET /v1/profiles/{subject}"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "retired-profile-id": "mergedInto?: string;"
+      },
+      "since": {
+        "retired-profile-id": "unreleased"
+      }
+    }
+  }
+}
