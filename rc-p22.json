@@ -1,0 +1,56 @@
+{
+  "features": [
+    {
+      "id": "rec-filters-typed",
+      "scope": "client",
+      "name": "Typed recommend filters (RecommendFilters): attributes as a value, an any-of list or a number range; excludeAttributes, excludeOwners, excludeBrands, excludeCategories, createdSince, hasImage; a category also covers the ones below it",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "rec-filters-typed-server",
+      "scope": "server",
+      "name": "Server: typed recommend filters (RecommendFilters) and rules that name a stated preference (RecommendPreferenceListRule)",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "pref-owner-lists",
+      "scope": "client",
+      "name": "Hide an owner (hidden_owners) and follow or unfollow owners, brands and categories (followed_owners, followed_brands, followed_categories): hideOwner(), follow(), unfollow()",
+      "route": "PATCH /v1/profiles/{subject}/preferences"
+    },
+    {
+      "id": "rec-from-followed",
+      "scope": "client",
+      "name": "from_followed strategy and the followed_owner reason code with reason.owner",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "rec-from-followed-server",
+      "scope": "server",
+      "name": "Server: from_followed strategy and the followed_owner reason code with reason.owner",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "rec-filters-typed": { "symbol": "export interface RecommendFilters", "since": "unreleased" },
+        "pref-owner-lists": { "symbol": "hideOwner: (", "since": "unreleased" },
+        "rec-from-followed": { "symbol": "\"followed_owner\"", "since": "unreleased" }
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "rec-filters-typed": { "symbol": "export interface RecommendFilters", "since": "unreleased" },
+        "pref-owner-lists": { "symbol": "hideOwner: (", "since": "unreleased" },
+        "rec-from-followed": { "symbol": "\"followed_owner\"", "since": "unreleased" }
+      }
+    },
+    "node": {
+      "symbols": {
+        "rec-filters-typed-server": { "symbol": "export interface RecommendFilters", "since": "unreleased" },
+        "rec-from-followed-server": { "symbol": "\"followed_owner\"", "since": "unreleased" }
+      }
+    }
+  }
+}
