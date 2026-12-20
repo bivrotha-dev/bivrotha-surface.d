@@ -1,0 +1,76 @@
+{
+  "features": [
+    {
+      "id": "auto-lifecycle",
+      "name": "App life-cycle events sent by the SDK itself (option autoLifecycle, default true; false leaves them to attachLifecycle): app_opened (cold on start, again on every return to the foreground), app_backgrounded, deep_link_opened, and context.app filled from the app's bundle",
+      "route": "POST /v1/batch (app_opened, app_backgrounded, deep_link_opened)",
+      "scope": "client"
+    },
+    {
+      "id": "install-update",
+      "name": "app_installed on the first start of an install and app_updated {previous_version, previous_build} when the version or build changed, from a version kept in the SDK's own store",
+      "route": "POST /v1/batch (app_installed, app_updated)",
+      "scope": "client"
+    },
+    {
+      "id": "push-received",
+      "name": "pushReceived(payload) reports push_received with the message, campaign and journey ids read from the notification data",
+      "route": "POST /v1/batch (push_received)",
+      "scope": "client"
+    },
+    {
+      "id": "push-opened-app",
+      "name": "pushOpened(payload, action) reports push_opened with the message, campaign and journey ids and then app_opened {from: push}",
+      "route": "POST /v1/batch (push_opened, app_opened)",
+      "scope": "client"
+    }
+  ],
+  "sdks": {
+    "react-native": {
+      "symbols": {
+        "auto-lifecycle": "autoLifecycle?: boolean;",
+        "install-update": "export async function trackInstallOrUpdate(",
+        "push-received": "export async function pushReceived(",
+        "push-opened-app": "export async function pushOpened("
+      },
+      "since": {
+        "auto-lifecycle": "unreleased",
+        "install-update": "unreleased",
+        "push-received": "unreleased",
+        "push-opened-app": "unreleased"
+      }
+    },
+    "swift": {
+      "symbols": {
+        "auto-lifecycle": "autoLifecycle",
+        "install-update": "func trackInstallOrUpdate(",
+        "push-received": "func pushReceived(",
+        "push-opened-app": "func pushOpened("
+      }
+    },
+    "kotlin": {
+      "symbols": {
+        "auto-lifecycle": "autoLifecycle",
+        "install-update": "fun trackInstallOrUpdate(",
+        "push-received": "fun pushReceived(",
+        "push-opened-app": "fun pushOpened("
+      }
+    },
+    "flutter": {
+      "symbols": {
+        "auto-lifecycle": "autoLifecycle",
+        "install-update": "Future<void> trackInstallOrUpdate(",
+        "push-received": "Future<bool> pushReceived(",
+        "push-opened-app": "Future<bool> pushOpened("
+      }
+    },
+    "unity": {
+      "symbols": {
+        "auto-lifecycle": "autoLifecycle",
+        "install-update": "TrackInstallOrUpdateAsync(",
+        "push-received": "PushReceivedAsync(",
+        "push-opened-app": "PushOpenedAsync("
+      }
+    }
+  }
+}

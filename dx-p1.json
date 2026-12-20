@@ -2,9 +2,9 @@
   "packages": [
     {
       "dir": "react",
-      "label": "React",
+      "label": "React (web and React Native)",
       "name": "@bivrotha/react",
-      "install": "npm i @bivrotha/sdk @bivrotha/react (install @bivrotha/sdk as a peer, see [one copy of the SDK](#one-copy-of-the-sdk))",
+      "install": "web: npm i @bivrotha/sdk @bivrotha/react (install @bivrotha/sdk as a peer, see [one copy of the SDK](#one-copy-of-the-sdk)); React Native: npm i @bivrotha/react-native @bivrotha/react",
       "registryKind": "npm",
       "registryUrl": "https://registry.npmjs.org/@bivrotha%2Freact"
     },
