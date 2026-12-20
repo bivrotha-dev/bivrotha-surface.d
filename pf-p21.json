@@ -1,0 +1,25 @@
+{
+  "features": [
+    {
+      "id": "profile-limit-warning",
+      "scope": "client",
+      "name": "Read the profile limits a receipt's warnings say the subject is at (profile.limit_reached:<limit>)",
+      "route": "POST /v1/events"
+    },
+    {
+      "id": "profile-limit-warning-server",
+      "scope": "server",
+      "name": "Server: read the profile limits a receipt's warnings say the subject is at (profile.limit_reached:<limit>)",
+      "route": "POST /v1/events"
+    }
+  ],
+  "sdks": {
+    "js": { "symbols": { "profile-limit-warning": { "symbol": "profileLimitsOf", "since": "unreleased" } } },
+    "react-native": {
+      "symbols": { "profile-limit-warning": { "symbol": "profileLimitsOf", "since": "unreleased" } }
+    },
+    "node": {
+      "symbols": { "profile-limit-warning-server": { "symbol": "profileLimitsOf", "since": "unreleased" } }
+    }
+  }
+}
