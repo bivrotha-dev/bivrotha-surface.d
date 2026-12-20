@@ -5,6 +5,18 @@
       "scope": "server",
       "name": "Import runs: start a CSV or NDJSON import from a URL or in chunks, follow it, download the rejected rows, cancel or resume it (POST/GET /api/v1/imports)",
       "route": "POST /api/v1/imports"
+    },
+    {
+      "id": "import-run-rows",
+      "scope": "server",
+      "name": "Send one chunk (up to 1,000 rows or 5 MiB, with its offset) of an upload import run: imports.sendRows",
+      "route": "POST /v1/imports/{id}/rows"
+    },
+    {
+      "id": "import-run-complete",
+      "scope": "server",
+      "name": "Close an upload import run once every chunk is sent: imports.complete",
+      "route": "POST /v1/imports/{id}/complete"
     }
   ],
   "sdks": {
