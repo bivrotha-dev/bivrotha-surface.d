@@ -1,0 +1,28 @@
+{
+  "features": [
+    {
+      "id": "identity-rules-preview",
+      "scope": "server",
+      "name": "Preview identity rules against stored data: previewRules({priority, limits}, {days}) answers how many existing merges the rules would not have made and how many refused links they would have made, with up to 20 samples of each; nothing is saved",
+      "route": "POST /api/v1/identity/rules/preview (management API)"
+    },
+    {
+      "id": "identity-rules-reapply",
+      "scope": "server",
+      "name": "Re-apply the active identity rules: reapplyRules({days, dryRun, limit}) counts (default) or, with dryRun false, starts a job that splits the existing merges the rules forbid, and reapplyStatus(jobId) follows it. It only splits, never merges",
+      "route": "POST /api/v1/identity/rules/reapply, GET /api/v1/identity/rules/reapply/{jobId} (management API)"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "identity-rules-preview": "previewRules: (",
+        "identity-rules-reapply": "reapplyRules: (opts: ReapplyOptions = {}): Promise<RulesPreview | ReapplyJob> =>"
+      },
+      "since": {
+        "identity-rules-preview": "unreleased",
+        "identity-rules-reapply": "unreleased"
+      }
+    }
+  }
+}
