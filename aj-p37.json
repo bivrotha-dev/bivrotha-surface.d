@@ -1,0 +1,34 @@
+{
+  "features": [
+    {
+      "id": "analytics-time-zone",
+      "scope": "server",
+      "name": "analyticsSettings.set takes tz and weekStart: the org's analytics time zone and first day of the week; analyticsRead and the query body take tz (an IANA zone) and date-only ranges are that zone's midnight",
+      "route": "PUT /api/v1/analytics/settings"
+    },
+    {
+      "id": "analytics-person-key",
+      "scope": "server",
+      "name": "countBy (person or subject) on analytics reads and queries: uniques, funnels, retention, paths and ltv count one per profile by default",
+      "route": "POST /api/v1/analytics/query"
+    },
+    {
+      "id": "analytics-point-in-time",
+      "scope": "server",
+      "name": "traitAt and segmentAt (event or latest): trait and segment dimensions and filters read as they were at each event",
+      "route": "POST /api/v1/analytics/query"
+    },
+    {
+      "id": "analytics-measures",
+      "scope": "server",
+      "name": "query measures min, max, median, p99, distinct, per_person, p90 and ratio; compareTo (previous_period or previous_year) and cumulative",
+      "route": "POST /api/v1/analytics/query"
+    },
+    {
+      "id": "analytics-currency",
+      "scope": "server",
+      "name": "attribution and ltv answer one block per currency (currencies, warnings mixed_currencies) and take currency to read one",
+      "route": "GET /api/v1/analytics/attribution"
+    }
+  ]
+}
