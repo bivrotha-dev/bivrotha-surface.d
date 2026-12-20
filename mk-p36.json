@@ -1,0 +1,23 @@
+{
+  "features": [
+    {
+      "id": "touch",
+      "name": "touch(type, id, {campaign}): a named touch by a partner, a code or a creator link (a declared touch type)",
+      "route": "POST /v1/events or /v1/batch"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "since": { "touch": "unreleased" },
+      "symbols": { "touch": "export const touch = (" }
+    },
+    "node": {
+      "since": { "touch": "unreleased" },
+      "symbols": { "touch": "async touch(" }
+    },
+    "react-native": {
+      "since": { "touch": "unreleased" },
+      "symbols": { "touch": "async touch(" }
+    }
+  }
+}
