@@ -1,0 +1,17 @@
+{
+  "features": [
+    {
+      "id": "event-restore",
+      "scope": "server",
+      "name": "Restore: list the event deletions that can still be undone and put their events back within 7 days, list and read deleted configuration in the trash and clear an entry",
+      "route": "GET /api/v1/events/deletions, POST /api/v1/events/restore, GET /api/v1/trash, GET|DELETE /api/v1/trash/{id}"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "event-restore": "readonly eventDeletions = {"
+      }
+    }
+  }
+}
