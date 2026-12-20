@@ -1,0 +1,32 @@
+{
+  "routes": {},
+  "features": [
+    {
+      "id": "operator-access.list",
+      "scope": "server",
+      "name": "List the requests Bivrotha staff made for access to the org, with their status",
+      "route": "GET /api/v1/operator-access"
+    },
+    {
+      "id": "operator-access.decide",
+      "scope": "server",
+      "name": "Approve, deny or revoke a staff access grant",
+      "route": "POST /api/v1/operator-access/{id}/approve"
+    },
+    {
+      "id": "orgs.support-access",
+      "scope": "server",
+      "name": "The org setting that says whether staff may ask for access (allowed, on_approval, never)",
+      "route": "PATCH /api/v1/orgs/{id}"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "operator-access.list": "readonly operatorAccess = {",
+        "operator-access.decide": "/approve`",
+        "orgs.support-access": "supportAccess?: SupportAccess;"
+      }
+    }
+  }
+}
