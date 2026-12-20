@@ -1,0 +1,51 @@
+{
+  "features": [
+    {
+      "id": "recommend-diversity-list",
+      "name": "recommend rules.diversity as a list of up to 5 {field, max?, minGap?}",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "recommend-slot-exposure",
+      "name": "recommend answer exposure {field, capped, explored} of a slot's exposure rule, and exploredItemIds on recommendation_shown",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "recommend-exposure-report",
+      "name": "Admin recommend.exposureReport: GET /recommend/report/exposure",
+      "route": "GET /api/v1/recommend/report/exposure"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "recommend-diversity-list": "diversity?: RecommendDiversity | RecommendDiversity[];",
+        "recommend-slot-exposure": "exploredItemIds?: string[];"
+      },
+      "since": {
+        "recommend-diversity-list": "unreleased",
+        "recommend-slot-exposure": "unreleased"
+      }
+    },
+    "node": {
+      "symbols": {
+        "recommend-diversity-list": "diversity?: RecommendDiversity | RecommendDiversity[];",
+        "recommend-slot-exposure": "exploredItemIds?: string[];",
+        "recommend-exposure-report": "exposureReport: (q: ExposureReportQuery = {}) =>"
+      },
+      "since": {
+        "recommend-diversity-list": "unreleased",
+        "recommend-slot-exposure": "unreleased",
+        "recommend-exposure-report": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "recommend-slot-exposure": "exploredItemIds?: string[];"
+      },
+      "since": {
+        "recommend-slot-exposure": "unreleased"
+      }
+    }
+  }
+}
