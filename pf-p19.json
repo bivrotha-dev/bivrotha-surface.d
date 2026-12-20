@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "profile-export",
+      "scope": "server",
+      "name": "Walk a profile export by change, audience and section (management API)",
+      "route": "GET /api/v1/profiles/export"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "profile-export": "exportProfiles: ("
+      },
+      "since": {
+        "profile-export": "unreleased"
+      }
+    }
+  }
+}
