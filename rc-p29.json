@@ -1,0 +1,35 @@
+{
+  "features": [
+    {
+      "id": "recommend-complements",
+      "name": "The complements strategy and rules.complements.weights",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "recommend-complements": "| \"complements\""
+      },
+      "since": {
+        "recommend-complements": "unreleased"
+      }
+    },
+    "node": {
+      "symbols": {
+        "recommend-complements": "| \"complements\""
+      },
+      "since": {
+        "recommend-complements": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "recommend-complements": "| \"complements\""
+      },
+      "since": {
+        "recommend-complements": "unreleased"
+      }
+    }
+  }
+}
