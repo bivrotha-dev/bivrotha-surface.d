@@ -1,0 +1,26 @@
+{
+  "features": [
+    {
+      "id": "lookalike-budget",
+      "name": "Lookalike answers: budget_exhausted with retryAfter, noise, cached and indexBuiltAt (typed in the edge types; the management budget route has no SDK method of its own, the CLI and MCP read it)",
+      "route": "POST /v1/lookalike"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "lookalike-budget": "status: \"budget_exhausted\";"
+      }
+    },
+    "js": {
+      "symbols": {
+        "lookalike-budget": "status: \"budget_exhausted\";"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "lookalike-budget": "status: \"budget_exhausted\";"
+      }
+    }
+  }
+}
