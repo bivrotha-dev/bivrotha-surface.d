@@ -1,0 +1,20 @@
+{
+  "features": [
+    {
+      "id": "property-groups",
+      "scope": "server",
+      "name": "Property groups: label selectors over properties, a grant scope, a usage dimension, an alert filter and optional isolated identity spaces",
+      "route": "/api/v1/property-groups"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "since": {
+        "property-groups": "unreleased"
+      },
+      "symbols": {
+        "property-groups": "readonly propertyGroups = "
+      }
+    }
+  }
+}
