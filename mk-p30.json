@@ -1,0 +1,24 @@
+{
+  "features": [
+    {
+      "id": "catalog-changes",
+      "scope": "server",
+      "name": "catalog.changes: the changes the catalog log detected (created, price_dropped, back_in_stock, sold, ...), paged by changeId",
+      "route": "GET /api/v1/catalogs/changes"
+    },
+    {
+      "id": "catalog-effects",
+      "scope": "server",
+      "name": "catalog.upsert and catalog.import take effects (all, profile_only, none): quiet changes start no journey",
+      "route": "PUT /api/v1/catalogs/items"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "catalog-changes": "changes: (",
+        "catalog-effects": "effects?: CatalogEffects;"
+      }
+    }
+  }
+}
