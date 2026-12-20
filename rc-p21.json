@@ -1,0 +1,34 @@
+{
+  "features": [
+    {
+      "id": "recommend-paging",
+      "name": "recommendPages(): pages through one ranked list with paging and the cursor, up to 1000 items",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "recommend-mix",
+      "name": "recommend() takes mix (2 to 5 weighted strategies); the answer carries mix and each item's strategy",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "recommend-paging": "recommendPages(o: Omit<RecommendOpts, \"paging\" | \"cursor\">)",
+        "recommend-mix": "mix?: RecommendMixEntry[];"
+      }
+    },
+    "node": {
+      "symbols": {
+        "recommend-paging": "async *recommendPages(",
+        "recommend-mix": "mix?: RecommendMixEntry[];"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "recommend-paging": "async *recommendationPages(",
+        "recommend-mix": "mix?: RecommendMixEntry[];"
+      }
+    }
+  }
+}
