@@ -1,0 +1,36 @@
+{
+  "features": [
+    {
+      "id": "analytics-jobs",
+      "scope": "server",
+      "name": "Asynchronous analytics queries: queue a query as a job (up to the org's retention and 1,000,000 rows), wait for it and download the gzip CSV or NDJSON file",
+      "route": "POST /api/v1/analytics/query"
+    },
+    {
+      "id": "analytics-query-pages",
+      "scope": "server",
+      "name": "Page through an events query with the cursor of the previous page",
+      "route": "POST /api/v1/analytics/query"
+    },
+    {
+      "id": "share-embed-options",
+      "scope": "server",
+      "name": "Public link options: a fixed end (expiresAt), the https origins that may frame the page and the seconds a result is cached",
+      "route": "POST /api/v1/analytics/reports/{id}/share"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "analytics-jobs": "readonly analyticsJobs = {",
+        "analytics-query-pages": "readonly analyticsQuery = {",
+        "share-embed-options": "frameAncestors?: string[];"
+      },
+      "since": {
+        "analytics-jobs": "unreleased",
+        "analytics-query-pages": "unreleased",
+        "share-embed-options": "unreleased"
+      }
+    }
+  }
+}
