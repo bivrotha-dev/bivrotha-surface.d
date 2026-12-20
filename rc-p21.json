@@ -62,6 +62,16 @@
         "recommend-mix": "unreleased"
       }
     },
+    "go": {
+      "symbols": {
+        "recommend-paging": "func (c *Client) RecommendPages(",
+        "recommend-mix": "Mix []RecommendMixEntry"
+      },
+      "since": {
+        "recommend-paging": "unreleased",
+        "recommend-mix": "unreleased"
+      }
+    },
     "flutter": {
       "symbols": {
         "recommend-paging": "recommendationPages([RecommendRequest",
