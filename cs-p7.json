@@ -1,0 +1,36 @@
+{
+  "features": [
+    {
+      "id": "consent-batch",
+      "scope": "server",
+      "name": "Bulk consent write: setConsentBatch(rows), chunked at 1,000 rows, rows refused for the rate retried",
+      "route": "POST /v1/consent/batch"
+    },
+    {
+      "id": "consent-lookup",
+      "scope": "server",
+      "name": "Bulk consent read: lookupConsent(subjects), chunked at 1,000 subjects, in the order asked",
+      "route": "POST /v1/consent/lookup"
+    },
+    {
+      "id": "consent-proof",
+      "scope": "server",
+      "name": "Signed proof of one person's consent history, checked offline",
+      "route": "GET /api/v1/consent/subject/proof"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "since": {
+        "consent-batch": "unreleased",
+        "consent-lookup": "unreleased",
+        "consent-proof": "unreleased"
+      },
+      "symbols": {
+        "consent-batch": "setConsentBatch",
+        "consent-lookup": "lookupConsent",
+        "consent-proof": "proofConsentSubject"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "features": [
+    {
+      "id": "alert-kinds",
+      "scope": "server",
+      "name": "Alert kinds: the catalog of every kind with severity, scope, category, default rule and an example payload",
+      "route": "GET /api/v1/observability/alert-kinds"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "since": { "alert-kinds": "unreleased" },
+      "symbols": { "alert-kinds": "readonly alertKinds = {" }
+    }
+  }
+}
