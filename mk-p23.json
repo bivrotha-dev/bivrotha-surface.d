@@ -1,0 +1,16 @@
+{
+  "features": [
+    {
+      "id": "analytics-search-gaps",
+      "scope": "server",
+      "name": "analyticsSearchGaps: unmet demand, the searches that found few results by category, brand and size, each row about at least k distinct people",
+      "route": "GET /api/v1/analytics/search-gaps"
+    },
+    {
+      "id": "analytics-compare-groups",
+      "scope": "server",
+      "name": "analyticsCompareGroups: two groups side by side, the events of each group's members per member, a side with too few members suppressed",
+      "route": "POST /api/v1/analytics/groups/compare"
+    }
+  ]
+}
