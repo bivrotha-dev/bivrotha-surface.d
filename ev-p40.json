@@ -15,14 +15,6 @@
           "since": "unreleased"
         }
       }
-    },
-    "py": {
-      "symbols": {
-        "group-proposals": {
-          "symbol": "def list_group_proposals(",
-          "since": "unreleased"
-        }
-      }
     }
   }
 }
