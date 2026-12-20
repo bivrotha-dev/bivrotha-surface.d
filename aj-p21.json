@@ -2,13 +2,19 @@
   "features": [
     {
       "id": "in-app-outcomes",
-      "name": "In-app message outcomes (shown, clicked, dismissed) and the unread count; a message carries its data, priority and expiry",
+      "name": "In-app message outcomes (shown, clicked, dismissed) and the unread count; a message carries its data, priority and expiry. Every SDK with in-app messages implements track(ids, outcome), taking an array of message ids, and count(), as in the JS SDK",
       "route": "GET /v1/profiles/{subject}/messages/count, POST /v1/profiles/{subject}/messages/read (outcome)",
       "scope": "client"
     }
   ],
   "sdks": {
-    "js": { "symbols": { "in-app-outcomes": "async track(ids: string[], outcome: MessageOutcome): Promise<number> {" } },
-    "react-native": { "symbols": { "in-app-outcomes": "track: async (ids: string[], outcome: \"shown\" | \"clicked\" | \"dismissed\"): Promise<number> => {" } }
+    "js": {
+      "symbols": { "in-app-outcomes": "async track(ids: string[], outcome: MessageOutcome): Promise<number> {" },
+      "since": { "in-app-outcomes": "unreleased" }
+    },
+    "react-native": {
+      "symbols": { "in-app-outcomes": "track: async (ids: string[], outcome: \"shown\" | \"clicked\" | \"dismissed\"): Promise<number> => {" },
+      "since": { "in-app-outcomes": "unreleased" }
+    }
   }
 }
