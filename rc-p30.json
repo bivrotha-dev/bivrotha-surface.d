@@ -36,7 +36,7 @@
         "network-interests": "unreleased"
       },
       "symbols": {
-        "ranking-rules-matchers": "good_price",
+        "ranking-rules-matchers": "RecommendRuleRange",
         "reference-price-filters": "priceVsReferenceMax?: number;",
         "network-interests": "networkInterests?: boolean;"
       }
@@ -48,7 +48,7 @@
         "network-interests": "unreleased"
       },
       "symbols": {
-        "ranking-rules-matchers": "good_price",
+        "ranking-rules-matchers": "RecommendRuleRange",
         "reference-price-filters": "priceVsReferenceMax?: number;",
         "network-interests": "networkInterests?: boolean;"
       }
