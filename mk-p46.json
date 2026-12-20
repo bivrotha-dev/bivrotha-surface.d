@@ -1,0 +1,51 @@
+{
+  "features": [
+    {
+      "id": "catalog-item-offers",
+      "scope": "server",
+      "name": "Catalog items carry offers: one live listing per channel with its own url, price, currency, availability, listedAt and externalId (MK-72)",
+      "route": "PUT /api/v1/catalogs/items"
+    },
+    {
+      "id": "catalog-offers",
+      "scope": "server",
+      "name": "catalog.offers: get, put, delete and channels of one item's listings",
+      "route": "PUT /api/v1/catalogs/offers"
+    },
+    {
+      "id": "recommend-channels",
+      "name": "filters.channels keeps items listed on a channel and returns the matching offer; fields offer and offers",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "recommend-channels": "channels?: string[];"
+      },
+      "since": {
+        "recommend-channels": "unreleased"
+      }
+    },
+    "node": {
+      "symbols": {
+        "catalog-item-offers": "offers?: CatalogOffer[] | null;",
+        "catalog-offers": "export interface CatalogItemOffers {",
+        "recommend-channels": "channels?: string[];"
+      },
+      "since": {
+        "catalog-item-offers": "unreleased",
+        "catalog-offers": "unreleased",
+        "recommend-channels": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "recommend-channels": "channels?: string[];"
+      },
+      "since": {
+        "recommend-channels": "unreleased"
+      }
+    }
+  }
+}
