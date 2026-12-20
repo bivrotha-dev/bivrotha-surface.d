@@ -1,0 +1,16 @@
+{
+  "features": [
+    {
+      "id": "aspects-usage",
+      "scope": "server",
+      "name": "Which fields of your events were read as which aspects, and what became of their values (GET /aspects/usage), with a scan of stored events (POST /aspects/usage/scan)",
+      "route": "GET /api/v1/aspects/usage"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": { "aspects-usage": "usage: (q: AspectUsageQuery = {})" },
+      "since": { "aspects-usage": "unreleased" }
+    }
+  }
+}
