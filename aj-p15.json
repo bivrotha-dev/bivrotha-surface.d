@@ -18,6 +18,14 @@
         "in-app-enrol-key": "enrolKey?: string;"
       }
     },
+    "react-native": {
+      "symbols": {
+        "in-app-enrol-key": "enrolKey?: string;"
+      },
+      "since": {
+        "in-app-enrol-key": "unreleased"
+      }
+    },
     "node": {
       "symbols": {
         "journey-status-lifecycle": "onResume?: \"continue\" | \"skip_missed\" | \"shift\""
