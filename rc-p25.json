@@ -1,0 +1,26 @@
+{
+  "features": [
+    {
+      "id": "recommend-interacted",
+      "name": "recommend() filters.interactedOnly, seenWithinDays and purchasedWithinDays (only what the person viewed, saved or made an offer on, and how far back it counts); reason.interaction on back_in_stock and price_dropped",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "recommend-interacted": "interaction?: \"offered\" | \"saved\" | \"viewed\";"
+      }
+    },
+    "node": {
+      "symbols": {
+        "recommend-interacted": "interactedOnly?: (\"viewed\" | \"saved\" | \"offered\")[];"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "recommend-interacted": "`interactedOnly`, `seenWithinDays` and `purchasedWithinDays`"
+      }
+    }
+  }
+}
