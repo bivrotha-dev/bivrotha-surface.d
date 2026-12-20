@@ -1,0 +1,10 @@
+{
+  "features": [
+    {
+      "id": "lookalike-wide-schema",
+      "scope": "server",
+      "name": "Lookalike vector schema (RC-97): schema of PUT /lookalike/config (lk.v1 or the wide lk.v2), the schema and the per-range collisions of GET /lookalike/index, and the schema an edge lookalike answer reports",
+      "route": "PUT /api/v1/lookalike/config"
+    }
+  ]
+}
