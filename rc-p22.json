@@ -34,22 +34,102 @@
   "sdks": {
     "js": {
       "symbols": {
-        "rec-filters-typed": { "symbol": "export interface RecommendFilters", "since": "unreleased" },
-        "pref-owner-lists": { "symbol": "hideOwner: (", "since": "unreleased" },
-        "rec-from-followed": { "symbol": "\"followed_owner\"", "since": "unreleased" }
+        "rec-filters-typed": {
+          "symbol": "export interface RecommendFilters",
+          "since": "unreleased"
+        },
+        "pref-owner-lists": {
+          "symbol": "hideOwner: (",
+          "since": "unreleased"
+        },
+        "rec-from-followed": {
+          "symbol": "\"followed_owner\"",
+          "since": "unreleased"
+        }
       }
     },
     "react-native": {
       "symbols": {
-        "rec-filters-typed": { "symbol": "export interface RecommendFilters", "since": "unreleased" },
-        "pref-owner-lists": { "symbol": "hideOwner: (", "since": "unreleased" },
-        "rec-from-followed": { "symbol": "\"followed_owner\"", "since": "unreleased" }
+        "rec-filters-typed": {
+          "symbol": "export interface RecommendFilters",
+          "since": "unreleased"
+        },
+        "pref-owner-lists": {
+          "symbol": "hideOwner: (",
+          "since": "unreleased"
+        },
+        "rec-from-followed": {
+          "symbol": "\"followed_owner\"",
+          "since": "unreleased"
+        }
       }
     },
     "node": {
       "symbols": {
-        "rec-filters-typed-server": { "symbol": "export interface RecommendFilters", "since": "unreleased" },
-        "rec-from-followed-server": { "symbol": "\"followed_owner\"", "since": "unreleased" }
+        "rec-filters-typed-server": {
+          "symbol": "export interface RecommendFilters",
+          "since": "unreleased"
+        },
+        "rec-from-followed-server": {
+          "symbol": "\"followed_owner\"",
+          "since": "unreleased"
+        }
+      }
+    },
+    "go": {
+      "symbols": {
+        "rec-filters-typed": {
+          "symbol": "type RecommendFilters struct",
+          "since": "unreleased"
+        },
+        "pref-owner-lists": {
+          "symbol": "func (c *Client) HideOwner(",
+          "since": "unreleased"
+        },
+        "rec-from-followed": {
+          "symbol": "// By names the stated list behind the reason",
+          "since": "unreleased"
+        }
+      }
+    },
+    "py": {
+      "symbols": {
+        "rec-filters-typed": {
+          "symbol": "class RecommendFilters(TypedDict",
+          "since": "unreleased"
+        },
+        "pref-owner-lists": {
+          "symbol": "def hide_owner(",
+          "since": "unreleased"
+        },
+        "rec-from-followed": {
+          "symbol": "strategy=\"from_followed\" ranks",
+          "since": "unreleased"
+        }
+      }
+    },
+    "kotlin": {
+      "symbols": {
+        "rec-from-followed": {
+          "symbol": "val owner: String? = null",
+          "since": "unreleased"
+        }
+      }
+    },
+    "swift": {
+      "symbols": {
+        "rec-from-followed": {
+          "symbol": "public var code, text, itemId, owner: String?",
+          "since": "unreleased"
+        }
+      }
+    },
+    "flutter": {
+      "symbols": {
+        "rec-from-followed": {
+          "symbol": "reasonOwner",
+          "since": "unreleased"
+        }
       }
     }
   }
