@@ -1,0 +1,74 @@
+{
+  "features": [
+    {
+      "id": "flag-usage-report",
+      "name": "Count the flag variants served and report the counts at most once a minute (no subject, no attribute); a browser or app only with the analytics purpose",
+      "route": "POST /v1/flags/usage",
+      "scope": "client"
+    },
+    {
+      "id": "flag-usage-off",
+      "name": "Turn usage reporting off (usage: false)",
+      "route": "POST /v1/flags/usage",
+      "scope": "server"
+    },
+    {
+      "id": "flag-rollout-plan",
+      "name": "Staged rollout plan on a flag (rolloutPlan: pct and holdSecs steps; read-only rolloutStep and rolloutStepAt)",
+      "route": "PUT /api/v1/flags/{key}",
+      "scope": "server"
+    },
+    {
+      "id": "flag-history",
+      "name": "History of a flag: who changed what, newest first (limit, cursor)",
+      "route": "GET /api/v1/flags/{key}/history",
+      "scope": "server"
+    },
+    {
+      "id": "flag-stats",
+      "name": "Evaluations and exposures per variant of a flag over the last days",
+      "route": "GET /api/v1/flags/{key}/stats",
+      "scope": "server"
+    },
+    {
+      "id": "flag-stale",
+      "name": "Stale flags: read-only stale and staleReason on a flag, and the stale and staleDays filters of the list",
+      "route": "GET /api/v1/flags",
+      "scope": "server"
+    },
+    {
+      "id": "flag-copy",
+      "name": "Copy a flag to another property of the org (toPropertyId, enabled, overwrite)",
+      "route": "POST /api/v1/flags/{key}/copy",
+      "scope": "server"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "flag-usage-report": "export const FLAGS_USAGE_FLUSH_MS = 60_000;"
+      },
+      "since": {
+        "flag-usage-report": "unreleased"
+      }
+    },
+    "node": {
+      "symbols": {
+        "flag-usage-report": "export class FlagUsage {",
+        "flag-usage-off": "usage?: boolean;"
+      },
+      "since": {
+        "flag-usage-report": "unreleased",
+        "flag-usage-off": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "flag-usage-report": "async flushFlagUsage(): Promise<void> {"
+      },
+      "since": {
+        "flag-usage-report": "unreleased"
+      }
+    }
+  }
+}
