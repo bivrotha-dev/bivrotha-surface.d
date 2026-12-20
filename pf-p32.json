@@ -1,0 +1,18 @@
+{
+  "features": [
+    {
+      "id": "aspects-coverage",
+      "scope": "server",
+      "name": "Which aspects the org holds: profiles with a live value by source, median confidence and the events dropped in 30 days, k-gated (GET /aspects/coverage), and a run now (POST /aspects/coverage/refresh)",
+      "route": "GET /api/v1/aspects/coverage"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "aspects-coverage": "coverage: (q: AspectCoverageQuery = {})"
+      },
+      "since": { "aspects-coverage": "unreleased" }
+    }
+  }
+}
