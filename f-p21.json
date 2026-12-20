@@ -1,0 +1,35 @@
+{
+  "features": [
+    {
+      "id": "units-helper",
+      "name": "units(amount, unit) builds the {amount, unit} value of a schema field of type units (points, credits, tokens): the unit code is upper-cased, the amount is a decimal string the edge rounds to the unit's registered decimals",
+      "route": null
+    },
+    {
+      "id": "reporting-currency",
+      "name": "The org's reportingCurrency, the revenue report's total and units, and the registered units (PUT /events/units)",
+      "scope": "server",
+      "route": "PATCH /api/v1/orgs/{id}"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "symbols": {
+        "units-helper": "export function units("
+      },
+      "since": {
+        "units-helper": "unreleased"
+      }
+    },
+    "node": {
+      "symbols": {
+        "units-helper": "export function units(",
+        "reporting-currency": "units:unregistered"
+      },
+      "since": {
+        "units-helper": "unreleased",
+        "reporting-currency": "unreleased"
+      }
+    }
+  }
+}
