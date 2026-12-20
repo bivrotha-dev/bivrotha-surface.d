@@ -1,0 +1,43 @@
+{
+  "features": [
+    {
+      "id": "return-dispute-events",
+      "name": "returnRequestedAttrs, returnResolvedAttrs, disputeOpenedAttrs and disputeClosedAttrs build the attributes of the return and dispute events; RETURN_EVENTS names them",
+      "route": "POST /v1/events or /v1/batch"
+    },
+    {
+      "id": "lookalike-dispute-rate",
+      "scope": "server",
+      "name": "The lookalike answer carries disputeRate beside returnRate (released with it)",
+      "route": "POST /v1/lookalike"
+    }
+  ],
+  "sdks": {
+    "js": {
+      "since": {
+        "return-dispute-events": "unreleased"
+      },
+      "symbols": {
+        "return-dispute-events": "export function returnRequestedAttrs("
+      }
+    },
+    "node": {
+      "since": {
+        "return-dispute-events": "unreleased",
+        "lookalike-dispute-rate": "unreleased"
+      },
+      "symbols": {
+        "return-dispute-events": "export function returnRequestedAttrs(",
+        "lookalike-dispute-rate": "disputeRate?: number;"
+      }
+    },
+    "react-native": {
+      "since": {
+        "return-dispute-events": "unreleased"
+      },
+      "symbols": {
+        "return-dispute-events": "export function returnRequestedAttrs("
+      }
+    }
+  }
+}
