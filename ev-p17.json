@@ -46,6 +46,12 @@
         "install-update": "func trackInstallOrUpdate(",
         "push-received": "func pushReceived(",
         "push-opened-app": "func pushOpened("
+      },
+      "since": {
+        "auto-lifecycle": "unreleased",
+        "install-update": "unreleased",
+        "push-received": "unreleased",
+        "push-opened-app": "unreleased"
       }
     },
     "kotlin": {
@@ -54,6 +60,12 @@
         "install-update": "fun trackInstallOrUpdate(",
         "push-received": "fun pushReceived(",
         "push-opened-app": "fun pushOpened("
+      },
+      "since": {
+        "auto-lifecycle": "unreleased",
+        "install-update": "unreleased",
+        "push-received": "unreleased",
+        "push-opened-app": "unreleased"
       }
     },
     "flutter": {
@@ -62,6 +74,12 @@
         "install-update": "Future<void> trackInstallOrUpdate(",
         "push-received": "Future<bool> pushReceived(",
         "push-opened-app": "Future<bool> pushOpened("
+      },
+      "since": {
+        "auto-lifecycle": "unreleased",
+        "install-update": "unreleased",
+        "push-received": "unreleased",
+        "push-opened-app": "unreleased"
       }
     },
     "unity": {
@@ -70,6 +88,12 @@
         "install-update": "TrackInstallOrUpdateAsync(",
         "push-received": "PushReceivedAsync(",
         "push-opened-app": "PushOpenedAsync("
+      },
+      "since": {
+        "auto-lifecycle": "unreleased",
+        "install-update": "unreleased",
+        "push-received": "unreleased",
+        "push-opened-app": "unreleased"
       }
     }
   }
