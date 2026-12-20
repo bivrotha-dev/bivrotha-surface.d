@@ -1,0 +1,42 @@
+{
+  "features": [
+    {
+      "id": "recommend-simulate",
+      "name": "Recommend for a simulated person (simulate: interests, preferences, viewed, purchased), server keys on dev and test-mode properties; the answer says simulated",
+      "route": "POST /v1/recommend"
+    },
+    {
+      "id": "recommend-exposure",
+      "name": "Recommend answer carries flagKey and exposed, so a client can send $exposure once per answer (also for the none holdout arm)",
+      "route": "POST /v1/recommend"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "recommend-simulate": "simulate?: RecommendSimulate;",
+        "recommend-exposure": "exposed?: boolean;"
+      },
+      "since": {
+        "recommend-simulate": "unreleased",
+        "recommend-exposure": "unreleased"
+      }
+    },
+    "js": {
+      "symbols": {
+        "recommend-exposure": "exposed?: boolean;"
+      },
+      "since": {
+        "recommend-exposure": "unreleased"
+      }
+    },
+    "react-native": {
+      "symbols": {
+        "recommend-exposure": "exposed?: boolean;"
+      },
+      "since": {
+        "recommend-exposure": "unreleased"
+      }
+    }
+  }
+}
