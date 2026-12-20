@@ -1,0 +1,34 @@
+{
+  "features": [
+    {
+      "id": "tracking-plan-offline",
+      "scope": "server",
+      "name": "The tracking plan checked offline: a test client that holds events and traits to a saved plan (throws or records)",
+      "route": null
+    },
+    {
+      "id": "typed-traits",
+      "scope": "client",
+      "name": "Traits typed by the plan: the generated Traits type and Register traits, read from the plan bundle",
+      "route": "GET /schemas/bundle"
+    }
+  ],
+  "sdks": {
+    "node": {
+      "symbols": {
+        "tracking-plan-offline": {
+          "symbol": "export class PlanViolationError",
+          "since": "unreleased"
+        }
+      }
+    },
+    "js": {
+      "symbols": {
+        "typed-traits": {
+          "symbol": "export const TRAITS_TITLE",
+          "since": "unreleased"
+        }
+      }
+    }
+  }
+}
